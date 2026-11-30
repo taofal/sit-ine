@@ -1,0 +1,131 @@
+# Entrega — INE — 2026-11-30
+
+- **Enviado por:** API JSON do INE (extração própria, script 3_scripts/extrair_ine.py)
+- **Recebido em:** 2026-11-30
+- **Data de extração (da fonte):** campo `DataExtracao` de cada ficheiro
+- **Âmbito:** ver extrações abaixo
+- **Contrato / base legal:** 
+- **Ficheiros:** `<varcd>_dados_<hash>.json` (resposta de dados, exatamente como devolvida) e `<varcd>_meta.json` (metadados)
+- **Notas da ficha técnica:** ver `MetaInfUrl` em cada ficheiro de dados
+- **Restrições de reutilização:** 
+
+## Extração — 2026-11-30 11:56 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0013428** Produto interno bruto (B.1*g) a preços correntes (Base 2021 - €) — 127 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte
+    - `0013428_dados_dd9aec0c31.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013428&lang=PT&Dim1=S5A19951,S5A19952,S5A19953,S5A19954,S5A19961,S5A19962,S5A19963,S5A19964,S5A19971,S5A19972,S5A19973,S5A19974,S5A19981,S5A19982,S5A19983,S5A19984,S5A19991,S5A19992,S5A19993,S5A19994,S5A20001,S5A20002,S5A20003,S5A20004,S5A20011,S5A20012,S5A20013,S5A20014,S5A20021,S5A20022,S5A20023,S5A20024,S5A20031,S5A20032,S5A20033,S5A20034,S5A20041,S5A20042,S5A20043,S5A20044,S5A20051,S5A20052,S5A20053,S5A20054,S5A20061,S5A20062,S5A20063,S5A20064,S5A20071,S5A20072,S5A20073,S5A20074,S5A20081,S5A20082,S5A20083,S5A20084,S5A20091,S5A20092,S5A20093,S5A20094,S5A20101,S5A20102,S5A20103,S5A20104,S5A20111,S5A20112,S5A20113,S5A20114,S5A20121,S5A20122,S5A20123,S5A20124,S5A20131,S5A20132,S5A20133,S5A20134,S5A20141,S5A20142,S5A20143,S5A20144,S5A20151,S5A20152,S5A20153,S5A20154,S5A20161,S5A20162,S5A20163,S5A20164,S5A20171,S5A20172,S5A20173,S5A20174,S5A20181,S5A20182,S5A20183,S5A20184,S5A20191,S5A20192,S5A20193,S5A20194,S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234,S5A20241,S5A20242,S5A20243,S5A20244&Dim2=PT
+    - `0013428_dados_8d6c1642d5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013428&lang=PT&Dim1=S5A20251,S5A20252,S5A20253,S5A20254,S5A20261,S5A20262,S5A20263&Dim2=PT
+- **0013429** Produto interno bruto (B.1*g) a preços correntes (Taxa de variação homóloga - Base 2021 - %) — 123 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte
+    - `0013429_dados_8a9678a4cc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013429&lang=PT&Dim1=S5A19961,S5A19962,S5A19963,S5A19964,S5A19971,S5A19972,S5A19973,S5A19974,S5A19981,S5A19982,S5A19983,S5A19984,S5A19991,S5A19992,S5A19993,S5A19994,S5A20001,S5A20002,S5A20003,S5A20004,S5A20011,S5A20012,S5A20013,S5A20014,S5A20021,S5A20022,S5A20023,S5A20024,S5A20031,S5A20032,S5A20033,S5A20034,S5A20041,S5A20042,S5A20043,S5A20044,S5A20051,S5A20052,S5A20053,S5A20054,S5A20061,S5A20062,S5A20063,S5A20064,S5A20071,S5A20072,S5A20073,S5A20074,S5A20081,S5A20082,S5A20083,S5A20084,S5A20091,S5A20092,S5A20093,S5A20094,S5A20101,S5A20102,S5A20103,S5A20104,S5A20111,S5A20112,S5A20113,S5A20114,S5A20121,S5A20122,S5A20123,S5A20124,S5A20131,S5A20132,S5A20133,S5A20134,S5A20141,S5A20142,S5A20143,S5A20144,S5A20151,S5A20152,S5A20153,S5A20154,S5A20161,S5A20162,S5A20163,S5A20164,S5A20171,S5A20172,S5A20173,S5A20174,S5A20181,S5A20182,S5A20183,S5A20184,S5A20191,S5A20192,S5A20193,S5A20194,S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234,S5A20241,S5A20242,S5A20243,S5A20244,S5A20251,S5A20252,S5A20253,S5A20254&Dim2=PT
+    - `0013429_dados_a2462accad.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013429&lang=PT&Dim1=S5A20261,S5A20262,S5A20263&Dim2=PT
+- **0013430** Produto interno bruto dados encadeados em volume (B.1*g) (Base 2021 - €) — 127 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte
+    - `0013430_dados_95669ccf5c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&lang=PT&Dim1=S5A19951,S5A19952,S5A19953,S5A19954,S5A19961,S5A19962,S5A19963,S5A19964,S5A19971,S5A19972,S5A19973,S5A19974,S5A19981,S5A19982,S5A19983,S5A19984,S5A19991,S5A19992,S5A19993,S5A19994,S5A20001,S5A20002,S5A20003,S5A20004,S5A20011,S5A20012,S5A20013,S5A20014,S5A20021,S5A20022,S5A20023,S5A20024,S5A20031,S5A20032,S5A20033,S5A20034,S5A20041,S5A20042,S5A20043,S5A20044,S5A20051,S5A20052,S5A20053,S5A20054,S5A20061,S5A20062,S5A20063,S5A20064,S5A20071,S5A20072,S5A20073,S5A20074,S5A20081,S5A20082,S5A20083,S5A20084,S5A20091,S5A20092,S5A20093,S5A20094,S5A20101,S5A20102,S5A20103,S5A20104,S5A20111,S5A20112,S5A20113,S5A20114,S5A20121,S5A20122,S5A20123,S5A20124,S5A20131,S5A20132,S5A20133,S5A20134,S5A20141,S5A20142,S5A20143,S5A20144,S5A20151,S5A20152,S5A20153,S5A20154,S5A20161,S5A20162,S5A20163,S5A20164,S5A20171,S5A20172,S5A20173,S5A20174,S5A20181,S5A20182,S5A20183,S5A20184,S5A20191,S5A20192,S5A20193,S5A20194,S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234,S5A20241,S5A20242,S5A20243,S5A20244&Dim2=PT
+    - `0013430_dados_fc933ca72b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&lang=PT&Dim1=S5A20251,S5A20252,S5A20253,S5A20254,S5A20261,S5A20262,S5A20263&Dim2=PT
+- **0013431** Produto interno bruto dados encadeados em volume (B.1*g) (Taxa de variação homóloga - Base 2021 - %) — 123 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte
+    - `0013431_dados_e9e439cff2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&lang=PT&Dim1=S5A19961,S5A19962,S5A19963,S5A19964,S5A19971,S5A19972,S5A19973,S5A19974,S5A19981,S5A19982,S5A19983,S5A19984,S5A19991,S5A19992,S5A19993,S5A19994,S5A20001,S5A20002,S5A20003,S5A20004,S5A20011,S5A20012,S5A20013,S5A20014,S5A20021,S5A20022,S5A20023,S5A20024,S5A20031,S5A20032,S5A20033,S5A20034,S5A20041,S5A20042,S5A20043,S5A20044,S5A20051,S5A20052,S5A20053,S5A20054,S5A20061,S5A20062,S5A20063,S5A20064,S5A20071,S5A20072,S5A20073,S5A20074,S5A20081,S5A20082,S5A20083,S5A20084,S5A20091,S5A20092,S5A20093,S5A20094,S5A20101,S5A20102,S5A20103,S5A20104,S5A20111,S5A20112,S5A20113,S5A20114,S5A20121,S5A20122,S5A20123,S5A20124,S5A20131,S5A20132,S5A20133,S5A20134,S5A20141,S5A20142,S5A20143,S5A20144,S5A20151,S5A20152,S5A20153,S5A20154,S5A20161,S5A20162,S5A20163,S5A20164,S5A20171,S5A20172,S5A20173,S5A20174,S5A20181,S5A20182,S5A20183,S5A20184,S5A20191,S5A20192,S5A20193,S5A20194,S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234,S5A20241,S5A20242,S5A20243,S5A20244,S5A20251,S5A20252,S5A20253,S5A20254&Dim2=PT
+    - `0013431_dados_09f6a94914.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&lang=PT&Dim1=S5A20261,S5A20262,S5A20263&Dim2=PT
+- **0012244** Constituição de pessoas coletivas e entidades equiparadas (N.º) — 56856 valores, 2 ficheiros novos
+    - `0012244_dados_2b1483604e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012244&lang=PT&Dim1=S3A202301,S3A202302,S3A202303,S3A202304,S3A202305,S3A202306,S3A202307,S3A202308,S3A202309,S3A202310,S3A202311,S3A202312,S3A202401,S3A202402,S3A202403,S3A202404,S3A202405,S3A202406,S3A202407,S3A202408,S3A202409,S3A202410,S3A202411,S3A202412&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0012244_dados_9d8d434485.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012244&lang=PT&Dim1=S3A202501,S3A202502,S3A202503,S3A202504,S3A202505,S3A202506,S3A202507,S3A202508,S3A202509,S3A202510,S3A202511,S3A202512,S3A202601,S3A202602,S3A202603,S3A202604,S3A202605,S3A202606,S3A202607,S3A202608,S3A202609,S3A202610&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012245** Dissolução de pessoas coletivas e entidades equiparadas (N.º) — 56856 valores, 2 ficheiros novos
+    - `0012245_dados_c27cf8cb78.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012245&lang=PT&Dim1=S3A202301,S3A202302,S3A202303,S3A202304,S3A202305,S3A202306,S3A202307,S3A202308,S3A202309,S3A202310,S3A202311,S3A202312,S3A202401,S3A202402,S3A202403,S3A202404,S3A202405,S3A202406,S3A202407,S3A202408,S3A202409,S3A202410,S3A202411,S3A202412&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0012245_dados_11db808783.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012245&lang=PT&Dim1=S3A202501,S3A202502,S3A202503,S3A202504,S3A202505,S3A202506,S3A202507,S3A202508,S3A202509,S3A202510,S3A202511,S3A202512,S3A202601,S3A202602,S3A202603,S3A202604,S3A202605,S3A202606,S3A202607,S3A202608,S3A202609,S3A202610&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014364** Constituição de pessoas coletivas e entidades equiparadas (N.º) — 27192 valores, 1 ficheiros novos
+    - `0014364_dados_8387c76d23.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014364&lang=PT&Dim1=S3A202501,S3A202502,S3A202503,S3A202504,S3A202505,S3A202506,S3A202507,S3A202508,S3A202509,S3A202510,S3A202511,S3A202512,S3A202601,S3A202602,S3A202603,S3A202604,S3A202605,S3A202606,S3A202607,S3A202608,S3A202609,S3A202610&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014365** Dissolução de pessoas coletivas e entidades equiparadas (N.º) — 27192 valores, 1 ficheiros novos
+    - `0014365_dados_1057c93227.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014365&lang=PT&Dim1=S3A202501,S3A202502,S3A202503,S3A202504,S3A202505,S3A202506,S3A202507,S3A202508,S3A202509,S3A202510,S3A202511,S3A202512,S3A202601,S3A202602,S3A202603,S3A202604,S3A202605,S3A202606,S3A202607,S3A202608,S3A202609,S3A202610&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012744** Coeficiente de Gini do rendimento bruto declarado deduzido do IRS liquidado por agregado fiscal (%) — 14 valores, 1 ficheiros novos
+    - `0012744_dados_e54913514b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012744&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012745** Desigualdade na distribuição do rendimento bruto declarado deduzido do IRS liquidado dos agregados fiscais (P80/P20 - N.º) — 14 valores, 1 ficheiros novos
+    - `0012745_dados_969ffdfb18.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012745&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012746** Desigualdade na distribuição do rendimento bruto declarado deduzido do IRS liquidado dos agregados fiscais (P90/P10 - N.º) — 14 valores, 1 ficheiros novos
+    - `0012746_dados_00ad90c75d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012746&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012747** Sujeitos Passivos (N.º) — 14 valores, 1 ficheiros novos
+    - `0012747_dados_5a3416da45.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012747&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012749** Valor mediano do rendimento bruto declarado por sujeito passivo (€) — 14 valores, 1 ficheiros novos
+    - `0012749_dados_3c13599214.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012749&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012750** Imposto sobre o rendimento de pessoas singulares liquidado por sujeito passivo (€) — 14 valores, 1 ficheiros novos
+    - `0012750_dados_28ecb32f27.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012750&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012751** Sujeitos Passivos (N.º) — 98 valores, 1 ficheiros novos
+    - `0012751_dados_0c22db5597.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012751&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012752** Distribuição do rendimento bruto declarado (€) dos sujeitos passivos — 56 valores, 1 ficheiros novos
+    - `0012752_dados_fa11884b36.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012752&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012753** Coeficiente de Gini do rendimento bruto declarado por sujeito passivo (%) — 14 valores, 1 ficheiros novos
+    - `0012753_dados_a05c59eeb4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012753&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012754** Desigualdade na distribuição do rendimento bruto declarado dos sujeitos passivos (P80/P20 - N.º) — 14 valores, 1 ficheiros novos
+    - `0012754_dados_6ab6342f09.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012754&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012756** Rendimento bruto declarado deduzido do IRS liquidado por sujeito passivo (€) — 14 valores, 1 ficheiros novos
+    - `0012756_dados_7e1682e86d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012756&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012757** Valor mediano do rendimento bruto declarado deduzido do IRS liquidado por sujeito passivo (€) — 14 valores, 1 ficheiros novos
+    - `0012757_dados_57e808745c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012757&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012758** Sujeitos Passivos (N.º) — 98 valores, 1 ficheiros novos
+    - `0012758_dados_7053f13a30.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012758&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012759** Distribuição do rendimento bruto declarado deduzido de IRS liquidado (€) dos sujeitos passivos — 56 valores, 1 ficheiros novos
+    - `0012759_dados_321d6fe852.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012759&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012760** Coeficiente de Gini do rendimento bruto declarado deduzido do IRS liquidado por sujeito passivo (%) — 14 valores, 1 ficheiros novos
+    - `0012760_dados_51e6610223.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012760&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012761** Desigualdade na distribuição do rendimento bruto declarado deduzido do IRS liquidado dos sujeitos passivos (P80/P20 - N.º) — 14 valores, 1 ficheiros novos
+    - `0012761_dados_af81dc5ba9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012761&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012762** Desigualdade na distribuição do rendimento bruto declarado deduzido do IRS liquidado dos sujeitos passivos (P90/P10 - N.º) — 14 valores, 1 ficheiros novos
+    - `0012762_dados_8971ac6225.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012762&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012930** Estabelecimentos (N.º) — 594 valores, 1 ficheiros novos
+    - `0012930_dados_ecb891f18c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012930&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012931** Pessoal ao serviço (N.º) dos estabelecimentos — 594 valores, 1 ficheiros novos
+    - `0012931_dados_dbd2d68d24.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012931&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012932** Volume de negócios (€) dos estabelecimentos — 594 valores, 1 ficheiros novos
+    - `0012932_dados_2cc8919081.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012932&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012933** Volume de negócios (€) dos estabelecimentos do comercio a retalho (exceto de veículos automóveis e motociclos e de combustível para veículos a motor) — 6 valores, 1 ficheiros novos
+    - `0012933_dados_2b6c39bd52.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012933&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0012950** Taxa de esforço do crédito para habitação permanente (%) — 12 valores, 1 ficheiros novos
+    - `0012950_dados_349495d341.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012950&lang=PT&Dim1=S7A2021,S7A2022&Dim2=1190312,1120303
+- **0013008** Ganho mensal (€) — 72 valores, 1 ficheiros novos
+    - `0013008_dados_db1a06773d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013008&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013009** Ganho mensal (€) — 96 valores, 1 ficheiros novos
+    - `0013009_dados_ade1024cbe.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013009&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013010** Ganho mensal (€) — 96 valores, 1 ficheiros novos
+    - `0013010_dados_7b52a52a98.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013010&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013011** Ganho mensal (€) — 120 valores, 1 ficheiros novos
+    - `0013011_dados_c02aaacbf6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013011&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013012** Ganho mensal (€) — 72 valores, 1 ficheiros novos
+    - `0013012_dados_74641a2049.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013012&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013013** Ganho mensal em setores de alta e média-alta tecnologia (CAE Rev.3 - €) — 24 valores, 1 ficheiros novos
+    - `0013013_dados_4ad89eaf84.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013013&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013047** Estabelecimentos de outra intermediação monetária por 10 000 habitantes (Série CAE Rev. 3 - N.º) — 6 valores, 1 ficheiros novos
+    - `0013047_dados_8f7845cc76.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013047&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013048** Crédito à habitação por habitante (Série CAE Rev. 3 - €) — 6 valores, 1 ficheiros novos
+    - `0013048_dados_93e93f0701.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013048&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013049** Depósitos de clientes (Série CAE Rev. 3 - €) nos estabelecimentos de outra intermediação monetária — 18 valores, 1 ficheiros novos
+    - `0013049_dados_5012bc31a9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013049&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013050** Crédito concedido (Série CAE Rev. 3 - €) por estabelecimentos de outra intermediação monetária — 36 valores, 1 ficheiros novos
+    - `0013050_dados_1461020faf.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013050&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013051** Taxa de depósitos de emigrantes (Série - CAE Rev. 3 - %) — 6 valores, 1 ficheiros novos
+    - `0013051_dados_960523d1ef.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013051&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013052** Taxa de crédito à habitação (Série - CAE Rev. 3 - %) — 6 valores, 1 ficheiros novos
+    - `0013052_dados_90ce162b9c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013052&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013053** Juros e custos equiparados (Série - CAE Rev.3 - €) dos estabelecimentos de outra intermediação monetária — 6 valores, 1 ficheiros novos
+    - `0013053_dados_55ec9de7f0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013053&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013054** Juros e proveitos equiparados (Série CAE Rev. 3 - €) dos estabelecimentos de outra intermediação monetária — 6 valores, 1 ficheiros novos
+    - `0013054_dados_e3c6c21a97.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013054&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013055** Juros de depósitos de clientes (Série - CAE Rev. 3 - €) em Estabelecimentos de outra intermediação monetária — 6 valores, 1 ficheiros novos
+    - `0013055_dados_ed451b70fd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013055&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013056** Comissões (Recebidas) dos estabelecimentos de outra intermediação monetária (Série - CAE Rev. 3 - €) — 6 valores, 1 ficheiros novos
+    - `0013056_dados_a0cda2045e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013056&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013057** Estabelecimentos de bancos e caixas económicas (Série - CAE Rev.3 - N.º) — 6 valores, 1 ficheiros novos
+    - `0013057_dados_6153ea96f0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013057&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013058** Pessoal ao serviço (Série CAE Rev. 3 - N.º) nos estabelecimentos de bancos e caixas económicas — 6 valores, 1 ficheiros novos
+    - `0013058_dados_0d70fae92c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013058&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013059** Custos com o pessoal (Série CAE Rev. 3 - €) nos estabelecimentos de bancos e caixas económicas — 6 valores, 1 ficheiros novos
+    - `0013059_dados_7b4cfef08c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013059&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013060** Estabelecimentos de caixas de crédito agrícola mútuo (Série CAE Rev. 3 - N.º) — 6 valores, 1 ficheiros novos
+    - `0013060_dados_aa3f22886f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013060&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013061** Pessoal ao serviço (Série CAE Rev. 3 - N.º) nos estabelecimentos de caixas de crédito agrícola mútuo — 6 valores, 1 ficheiros novos
+    - `0013061_dados_d85de48692.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013061&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013062** Custos com o pessoal (Série CAE Rev. 3 - €) nos estabelecimentos de caixas de crédito agrícola mútuo — 6 valores, 1 ficheiros novos
+    - `0013062_dados_0a7e83768d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013062&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013063** Prémios brutos emitidos pelos estabelecimentos de empresas de seguros por habitante (€/ hab.) — 6 valores, 1 ficheiros novos
+    - `0013063_dados_5555ac5354.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013063&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013064** Pessoal ao serviço (N.º) nos estabelecimentos de empresas de seguros — 6 valores, 1 ficheiros novos
+    - `0013064_dados_d01750be6c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013064&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013065** Custos com o pessoal (€) nos estabelecimentos de empresas de seguros — 6 valores, 1 ficheiros novos
+    - `0013065_dados_16592d6ca7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013065&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013066** Prémios brutos emitidos (€) pelos estabelecimentos de empresas de seguros — 0 valores, 0 ficheiros novos; FALHAS: S7A2022…S7A2024: orçamento da volta esgotado

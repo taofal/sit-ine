@@ -1,0 +1,1099 @@
+[ {
+  "IndicadorCod" : "0013011",
+  "IndicadorDsg" : "Ganho mensal (€) por Localização geográfica (NUTS - 2024), Nível de educação e Quartis; Anual - MTSSS/GEP, Quadros de pessoal",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0013011&lingua=PT",
+  "DataExtracao" : "2026-11-30T11:53:15.845Z",
+  "DataUltimoAtualizacao" : "2026-04-08",
+  "UltimoPref" : "2024",
+  "Dados" : {
+    "2021" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "731,80",
+      "valor" : "731.8"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "755,00",
+      "valor" : "755"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "760,40",
+      "valor" : "760.4"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "765,00",
+      "valor" : "765"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "771,26",
+      "valor" : "771.26"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "773,85",
+      "valor" : "773.85"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "790,00",
+      "valor" : "790"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "792,12",
+      "valor" : "792.12"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "799,70",
+      "valor" : "799.7"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "805,40",
+      "valor" : "805.4"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "822,50",
+      "valor" : "822.5"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "830,00",
+      "valor" : "830"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "858,80",
+      "valor" : "858.8"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "907,96",
+      "valor" : "907.96"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "909,44",
+      "valor" : "909.44"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "918,25",
+      "valor" : "918.25"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "930,00",
+      "valor" : "930"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "961,34",
+      "valor" : "961.34"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 020,00",
+      "valor" : "1020"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 025,49",
+      "valor" : "1025.49"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 046,46",
+      "valor" : "1046.46"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 072,00",
+      "valor" : "1072"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 143,89",
+      "valor" : "1143.89"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 267,86",
+      "valor" : "1267.86"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 302,61",
+      "valor" : "1302.61"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 323,80",
+      "valor" : "1323.8"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 418,76",
+      "valor" : "1418.76"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 422,06",
+      "valor" : "1422.06"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 991,50",
+      "valor" : "1991.5"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "2 077,24",
+      "valor" : "2077.24"
+    } ],
+    "2022" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "785,00",
+      "valor" : "785"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "790,40",
+      "valor" : "790.4"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "800,40",
+      "valor" : "800.4"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "809,94",
+      "valor" : "809.94"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "825,00",
+      "valor" : "825"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "825,00",
+      "valor" : "825"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "835,00",
+      "valor" : "835"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "838,19",
+      "valor" : "838.19"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "842,80",
+      "valor" : "842.8"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "845,40",
+      "valor" : "845.4"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "890,00",
+      "valor" : "890"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "911,40",
+      "valor" : "911.4"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "913,90",
+      "valor" : "913.9"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "930,00",
+      "valor" : "930"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "959,00",
+      "valor" : "959"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "974,00",
+      "valor" : "974"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "985,84",
+      "valor" : "985.84"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 020,00",
+      "valor" : "1020"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 077,60",
+      "valor" : "1077.6"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 093,99",
+      "valor" : "1093.99"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 114,00",
+      "valor" : "1114"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 130,21",
+      "valor" : "1130.21"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 207,10",
+      "valor" : "1207.1"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 340,81",
+      "valor" : "1340.81"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 350,33",
+      "valor" : "1350.33"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 390,63",
+      "valor" : "1390.63"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 484,55",
+      "valor" : "1484.55"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 500,00",
+      "valor" : "1500"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "2 066,14",
+      "valor" : "2066.14"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "2 166,29",
+      "valor" : "2166.29"
+    } ],
+    "2023" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "860,17",
+      "valor" : "860.17"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "864,97",
+      "valor" : "864.97"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "869,20",
+      "valor" : "869.2"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "886,00",
+      "valor" : "886"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "896,50",
+      "valor" : "896.5"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "900,17",
+      "valor" : "900.17"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "901,05",
+      "valor" : "901.05"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "902,30",
+      "valor" : "902.3"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "912,36",
+      "valor" : "912.36"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "922,20",
+      "valor" : "922.2"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "974,43",
+      "valor" : "974.43"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "985,50",
+      "valor" : "985.5"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 004,78",
+      "valor" : "1004.78"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 031,91",
+      "valor" : "1031.91"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 033,12",
+      "valor" : "1033.12"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 053,50",
+      "valor" : "1053.5"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 065,30",
+      "valor" : "1065.3"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 106,70",
+      "valor" : "1106.7"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 163,00",
+      "valor" : "1163"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 195,11",
+      "valor" : "1195.11"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 199,72",
+      "valor" : "1199.72"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 218,00",
+      "valor" : "1218"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 298,58",
+      "valor" : "1298.58"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 440,02",
+      "valor" : "1440.02"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 448,08",
+      "valor" : "1448.08"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 510,72",
+      "valor" : "1510.72"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 583,10",
+      "valor" : "1583.1"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 587,00",
+      "valor" : "1587"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "2 200,16",
+      "valor" : "2200.16"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "2 296,50",
+      "valor" : "2296.5"
+    } ],
+    "2024" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "915,80",
+      "valor" : "915.8"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "939,60",
+      "valor" : "939.6"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "952,25",
+      "valor" : "952.25"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "960,00",
+      "valor" : "960"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "968,25",
+      "valor" : "968.25"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "981,00",
+      "valor" : "981"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "985,50",
+      "valor" : "985.5"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "993,54",
+      "valor" : "993.54"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 000,75",
+      "valor" : "1000.75"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 006,76",
+      "valor" : "1006.76"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 026,49",
+      "valor" : "1026.49"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 071,51",
+      "valor" : "1071.51"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 074,26",
+      "valor" : "1074.26"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 120,80",
+      "valor" : "1120.8"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Inferior ao 1.º ciclo",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 149,07",
+      "valor" : "1149.07"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 154,83",
+      "valor" : "1154.83"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 159,27",
+      "valor" : "1159.27"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 211,00",
+      "valor" : "1211"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 240,00",
+      "valor" : "1240"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 309,07",
+      "valor" : "1309.07"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 309,86",
+      "valor" : "1309.86"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Ensino básico (1.º, 2.º e 3.º ciclos)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 314,07",
+      "valor" : "1314.07"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 394,58",
+      "valor" : "1394.58"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 572,50",
+      "valor" : "1572.5"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Ensino secundário",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 579,13",
+      "valor" : "1579.13"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 654,00",
+      "valor" : "1654"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 663,00",
+      "valor" : "1663"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 711,20",
+      "valor" : "1711.2"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "2 430,00",
+      "valor" : "2430"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Ensino superior",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "2 432,95",
+      "valor" : "2432.95"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

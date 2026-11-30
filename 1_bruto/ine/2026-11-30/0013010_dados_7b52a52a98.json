@@ -1,0 +1,883 @@
+[ {
+  "IndicadorCod" : "0013010",
+  "IndicadorDsg" : "Ganho mensal (€) por Localização geográfica (NUTS - 2024), Nacionalidade e Quartis; Anual - MTSSS/GEP, Quadros de pessoal",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0013010&lingua=PT",
+  "DataExtracao" : "2026-11-30T11:53:06.029Z",
+  "DataUltimoAtualizacao" : "2026-04-08",
+  "UltimoPref" : "2024",
+  "Dados" : {
+    "2021" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "761,60",
+      "valor" : "761.6"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "769,22",
+      "valor" : "769.22"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "773,85",
+      "valor" : "773.85"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "775,00",
+      "valor" : "775"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "786,70",
+      "valor" : "786.7"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "799,70",
+      "valor" : "799.7"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "800,00",
+      "valor" : "800"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "801,16",
+      "valor" : "801.16"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "839,09",
+      "valor" : "839.09"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "870,00",
+      "valor" : "870"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "909,44",
+      "valor" : "909.44"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "914,15",
+      "valor" : "914.15"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "932,00",
+      "valor" : "932"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "950,74",
+      "valor" : "950.74"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "961,34",
+      "valor" : "961.34"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "968,12",
+      "valor" : "968.12"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 024,98",
+      "valor" : "1024.98"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 032,71",
+      "valor" : "1032.71"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 267,86",
+      "valor" : "1267.86"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 275,32",
+      "valor" : "1275.32"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 323,80",
+      "valor" : "1323.8"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 337,92",
+      "valor" : "1337.92"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 529,06",
+      "valor" : "1529.06"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 793,40",
+      "valor" : "1793.4"
+    } ],
+    "2022" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "795,63",
+      "valor" : "795.63"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "812,00",
+      "valor" : "812"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "825,00",
+      "valor" : "825"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "825,00",
+      "valor" : "825"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "843,20",
+      "valor" : "843.2"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "845,40",
+      "valor" : "845.4"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "845,40",
+      "valor" : "845.4"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "849,48",
+      "valor" : "849.48"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "896,00",
+      "valor" : "896"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "941,21",
+      "valor" : "941.21"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "974,00",
+      "valor" : "974"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "980,97",
+      "valor" : "980.97"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 020,00",
+      "valor" : "1020"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 020,00",
+      "valor" : "1020"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 032,00",
+      "valor" : "1032"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 099,24",
+      "valor" : "1099.24"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 153,81",
+      "valor" : "1153.81"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 162,50",
+      "valor" : "1162.5"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 340,81",
+      "valor" : "1340.81"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 358,00",
+      "valor" : "1358"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 390,63",
+      "valor" : "1390.63"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 406,86",
+      "valor" : "1406.86"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 820,15",
+      "valor" : "1820.15"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "2 233,53",
+      "valor" : "2233.53"
+    } ],
+    "2023" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "869,68",
+      "valor" : "869.68"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "884,02",
+      "valor" : "884.02"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "896,50",
+      "valor" : "896.5"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "900,00",
+      "valor" : "900"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "908,85",
+      "valor" : "908.85"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "922,20",
+      "valor" : "922.2"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "927,86",
+      "valor" : "927.86"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "933,78",
+      "valor" : "933.78"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "952,60",
+      "valor" : "952.6"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "995,92",
+      "valor" : "995.92"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 053,50",
+      "valor" : "1053.5"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 062,00",
+      "valor" : "1062"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 103,17",
+      "valor" : "1103.17"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 106,70",
+      "valor" : "1106.7"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 125,82",
+      "valor" : "1125.82"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 126,40",
+      "valor" : "1126.4"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 241,26",
+      "valor" : "1241.26"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 354,20",
+      "valor" : "1354.2"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 440,02",
+      "valor" : "1440.02"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 461,40",
+      "valor" : "1461.4"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 510,72",
+      "valor" : "1510.72"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 551,16",
+      "valor" : "1551.16"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "2 024,80",
+      "valor" : "2024.8"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "3 621,00",
+      "valor" : "3621"
+    } ],
+    "2024" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "952,71",
+      "valor" : "952.71"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "957,27",
+      "valor" : "957.27"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "964,23",
+      "valor" : "964.23"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "985,50",
+      "valor" : "985.5"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "988,00",
+      "valor" : "988"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 006,76",
+      "valor" : "1006.76"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 019,00",
+      "valor" : "1019"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 027,24",
+      "valor" : "1027.24"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 040,80",
+      "valor" : "1040.8"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 154,83",
+      "valor" : "1154.83"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 165,30",
+      "valor" : "1165.3"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "1",
+      "dim_4_t" : "1.º quartil",
+      "ind_string" : "1 188,00",
+      "valor" : "1188"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 211,00",
+      "valor" : "1211"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 230,01",
+      "valor" : "1230.01"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Estrangeira extra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 237,83",
+      "valor" : "1237.83"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 240,70",
+      "valor" : "1240.7"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 323,31",
+      "valor" : "1323.31"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 572,50",
+      "valor" : "1572.5"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 595,80",
+      "valor" : "1595.8"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "2",
+      "dim_4_t" : "2.º quartil",
+      "ind_string" : "1 638,70",
+      "valor" : "1638.7"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 663,00",
+      "valor" : "1663"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Portuguesa",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "1 707,00",
+      "valor" : "1707"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "2 938,30",
+      "valor" : "2938.3"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Estrangeira intra UE (27)",
+      "dim_4" : "3",
+      "dim_4_t" : "3.º quartil",
+      "ind_string" : "3 044,25",
+      "valor" : "3044.25"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

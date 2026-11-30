@@ -1,0 +1,48 @@
+[ {
+  "IndicadorCod" : "0013059",
+  "IndicadorDsg" : "Custos com o pessoal (Série CAE Rev. 3 - €) nos estabelecimentos de bancos e caixas económicas por Localização geográfica (NUTS - 2024); Anual - INE, Estatísticas das instituições de crédito e sociedades financeiras",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0013059&lingua=PT",
+  "DataExtracao" : "2026-11-30T11:55:45.847Z",
+  "DataUltimoAtualizacao" : "2025-12-19",
+  "UltimoPref" : "2024",
+  "Dados" : {
+    "2022" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "10 647",
+      "valor" : "10647"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "18 361",
+      "valor" : "18361"
+    } ],
+    "2023" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "9 987",
+      "valor" : "9987"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "18 276",
+      "valor" : "18276"
+    } ],
+    "2024" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "10 452",
+      "valor" : "10452"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "18 515",
+      "valor" : "18515"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

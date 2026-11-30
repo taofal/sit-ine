@@ -1,0 +1,48 @@
+[ {
+  "IndicadorCod" : "0013056",
+  "IndicadorDsg" : "Comissões (Recebidas) dos estabelecimentos de outra intermediação monetária (Série - CAE Rev. 3 - €) por Localização geográfica (NUTS - 2024); Anual - INE, Estatísticas das instituições de crédito e sociedades financeiras",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0013056&lingua=PT",
+  "DataExtracao" : "2026-11-30T11:55:15.849Z",
+  "DataUltimoAtualizacao" : "2025-12-19",
+  "UltimoPref" : "2024",
+  "Dados" : {
+    "2022" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "19 629",
+      "valor" : "19629"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "30 071",
+      "valor" : "30071"
+    } ],
+    "2023" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "18 672",
+      "valor" : "18672"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "30 488",
+      "valor" : "30488"
+    } ],
+    "2024" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "21 922",
+      "valor" : "21922"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "31 773",
+      "valor" : "31773"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

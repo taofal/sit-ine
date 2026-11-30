@@ -1,0 +1,48 @@
+[ {
+  "IndicadorCod" : "0013053",
+  "IndicadorDsg" : "Juros e custos equiparados (Série - CAE Rev.3 - €) dos estabelecimentos de outra intermediação monetária por Localização geográfica (NUTS - 2024); Anual - INE, Estatísticas das instituições de crédito e sociedades financeiras",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0013053&lingua=PT",
+  "DataExtracao" : "2026-11-30T11:54:46.751Z",
+  "DataUltimoAtualizacao" : "2025-12-19",
+  "UltimoPref" : "2024",
+  "Dados" : {
+    "2022" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "2 614",
+      "valor" : "2614"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "6 385",
+      "valor" : "6385"
+    } ],
+    "2023" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "14 051",
+      "valor" : "14051"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "30 762",
+      "valor" : "30762"
+    } ],
+    "2024" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "33 607",
+      "valor" : "33607"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "64 873",
+      "valor" : "64873"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

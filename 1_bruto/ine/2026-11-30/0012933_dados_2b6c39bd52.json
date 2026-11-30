@@ -1,0 +1,48 @@
+[ {
+  "IndicadorCod" : "0012933",
+  "IndicadorDsg" : "Volume de negócios (€) dos estabelecimentos do comercio a retalho (exceto de veículos automóveis e motociclos e de combustível para veículos a motor) por Localização geográfica (NUTS - 2024); Anual - INE, Sistema de contas integradas das empresas",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0012933&lingua=PT",
+  "DataExtracao" : "2026-11-30T11:52:25.841Z",
+  "DataUltimoAtualizacao" : "2026-03-31",
+  "UltimoPref" : "2024",
+  "Dados" : {
+    "2022" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "518 622 182",
+      "valor" : "518622182"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 194 459 035",
+      "valor" : "1194459035"
+    } ],
+    "2023" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "562 731 784",
+      "valor" : "562731784"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 243 215 545",
+      "valor" : "1243215545"
+    } ],
+    "2024" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "563 528 370",
+      "valor" : "563528370"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 291 754 362",
+      "valor" : "1291754362"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

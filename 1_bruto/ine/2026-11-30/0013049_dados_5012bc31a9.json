@@ -1,0 +1,144 @@
+[ {
+  "IndicadorCod" : "0013049",
+  "IndicadorDsg" : "Depósitos de clientes (Série CAE Rev. 3 - €) nos estabelecimentos de outra intermediação monetária por Localização geográfica (NUTS - 2024) e Tipo de cliente; Anual - INE, Estatísticas das instituições de crédito e sociedades financeiras",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0013049&lingua=PT",
+  "DataExtracao" : "2026-11-30T11:54:05.853Z",
+  "DataUltimoAtualizacao" : "2025-12-19",
+  "UltimoPref" : "2024",
+  "Dados" : {
+    "2022" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "De emigrantes",
+      "ind_string" : "36 916",
+      "valor" : "36916"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "De emigrantes",
+      "ind_string" : "90 078",
+      "valor" : "90078"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "De outros clientes",
+      "ind_string" : "2 560 115",
+      "valor" : "2560115"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 597 031",
+      "valor" : "2597031"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "De outros clientes",
+      "ind_string" : "4 419 408",
+      "valor" : "4419408"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 509 486",
+      "valor" : "4509486"
+    } ],
+    "2023" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "De emigrantes",
+      "ind_string" : "34 611",
+      "valor" : "34611"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "De emigrantes",
+      "ind_string" : "80 956",
+      "valor" : "80956"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "De outros clientes",
+      "ind_string" : "2 445 363",
+      "valor" : "2445363"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 479 974",
+      "valor" : "2479974"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "De outros clientes",
+      "ind_string" : "4 275 292",
+      "valor" : "4275292"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 356 248",
+      "valor" : "4356248"
+    } ],
+    "2024" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "De emigrantes",
+      "ind_string" : "29 660",
+      "valor" : "29660"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "De emigrantes",
+      "ind_string" : "71 272",
+      "valor" : "71272"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "De outros clientes",
+      "ind_string" : "2 661 238",
+      "valor" : "2661238"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 690 898",
+      "valor" : "2690898"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "De outros clientes",
+      "ind_string" : "4 612 270",
+      "valor" : "4612270"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 683 542",
+      "valor" : "4683542"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]
