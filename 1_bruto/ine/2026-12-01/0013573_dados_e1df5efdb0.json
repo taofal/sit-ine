@@ -1,0 +1,26 @@
+[ {
+  "IndicadorCod" : "0013573",
+  "IndicadorDsg" : "Proporção de votos nulos nas eleições para a Presidência da República (%) por Local de residência (NUTS - 2024); Não periódica - Secretaria-Geral da Administração Interna - Administração Eleitoral",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0013573&lingua=PT",
+  "DataExtracao" : "2026-12-01T02:30:48.740Z",
+  "DataUltimoAtualizacao" : "2024-10-30",
+  "UltimoPref" : "2021",
+  "Dados" : {
+    "2021" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "0,9",
+      "valor" : "0.9"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1,0",
+      "valor" : "1"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

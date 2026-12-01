@@ -1,0 +1,131 @@
+# Entrega — INE — 2026-12-01
+
+- **Enviado por:** API JSON do INE (extração própria, script 3_scripts/extrair_ine.py)
+- **Recebido em:** 2026-12-01
+- **Data de extração (da fonte):** campo `DataExtracao` de cada ficheiro
+- **Âmbito:** ver extrações abaixo
+- **Contrato / base legal:** 
+- **Ficheiros:** `<varcd>_dados_<hash>.json` (resposta de dados, exatamente como devolvida) e `<varcd>_meta.json` (metadados)
+- **Notas da ficha técnica:** ver `MetaInfUrl` em cada ficheiro de dados
+- **Restrições de reutilização:** 
+
+## Extração — 2026-12-01 02:35 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0013066** Prémios brutos emitidos (€) pelos estabelecimentos de empresas de seguros — 6 valores, 1 ficheiros novos
+    - `0013066_dados_621b12dab5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013066&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013067** Estabelecimentos de empresas de seguros (N.º) — 6 valores, 1 ficheiros novos
+    - `0013067_dados_782d58c33d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013067&lang=PT&Dim1=S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013194** Taxa de abstenção nas eleições para a Assembleia da República (%) — 18 valores, 1 ficheiros novos
+    - `0013194_dados_c09509250b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013194&lang=PT&Dim1=S7A2002,S7A2005,S7A2009,S7A2011,S7A2015,S7A2019,S7A2022,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013195** Proporção de votos em branco nas eleições para a Assembleia da República (%) — 10 valores, 1 ficheiros novos
+    - `0013195_dados_2e6eac73da.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013195&lang=PT&Dim1=S7A2015,S7A2019,S7A2022,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013196** Proporção de votos nulos nas eleições para a Assembleia da República (%) — 10 valores, 1 ficheiros novos
+    - `0013196_dados_736af227d8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013196&lang=PT&Dim1=S7A2015,S7A2019,S7A2022,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013197** Proporção de votos do partido/coligação mais votado nas eleições para a Assembleia da República (%) — 10 valores, 1 ficheiros novos
+    - `0013197_dados_1dbf3f48ee.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013197&lang=PT&Dim1=S7A2015,S7A2019,S7A2022,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013198** População inscrita nas eleições para a Assembleia da República (N.º) — 10 valores, 1 ficheiros novos
+    - `0013198_dados_7fb34e5077.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013198&lang=PT&Dim1=S7A2015,S7A2019,S7A2022,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013199** Abstenção nas eleições para a Assembleia da República (N.º) — 10 valores, 1 ficheiros novos
+    - `0013199_dados_058221791b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013199&lang=PT&Dim1=S7A2015,S7A2019,S7A2022,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013200** Votos nas eleições para a Assembleia da República (N.º) — 40 valores, 1 ficheiros novos
+    - `0013200_dados_14c90c6861.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013200&lang=PT&Dim1=S7A2015,S7A2019,S7A2022,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013207** Rendimento médio por quarto (Rev Par) (€) nos estabelecimentos de alojamento turístico — 200 valores, 1 ficheiros novos
+    - `0013207_dados_83b7668add.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013207&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013209** Proporção de hóspedes não residentes (%) — 8 valores, 1 ficheiros novos
+    - `0013209_dados_8d9ed6e41f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013209&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013210** Dormidas nos estabelecimentos de alojamento turístico por 100 habitantes (N.º) — 8 valores, 1 ficheiros novos
+    - `0013210_dados_34eceec2a0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013210&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013211** Dormidas (N.º) nos estabelecimentos de alojamento turístico — 400 valores, 1 ficheiros novos
+    - `0013211_dados_d0239f9539.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013211&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013212** Hóspedes (N.º) nos estabelecimentos de alojamento turístico — 400 valores, 1 ficheiros novos
+    - `0013212_dados_3b264c58ef.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013212&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013213** Hóspedes (N.º) nos estabelecimentos de alojamento turístico — 200 valores, 1 ficheiros novos
+    - `0013213_dados_ca8de56a4d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013213&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013214** Dormidas (N.º) nos estabelecimentos de alojamento turístico — 200 valores, 1 ficheiros novos
+    - `0013214_dados_dbffb45c66.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013214&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013284** Estabelecimentos de alojamento turístico (N.º) — 200 valores, 1 ficheiros novos
+    - `0013284_dados_bbce3df587.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013284&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013285** Proveitos totais (€) nos estabelecimentos de alojamento turístico — 200 valores, 1 ficheiros novos
+    - `0013285_dados_2d2319efcd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013285&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013286** Proveitos de aposento (€) nos estabelecimentos de alojamento turístico — 200 valores, 1 ficheiros novos
+    - `0013286_dados_73634d9c18.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013286&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013287** Estada média (N.º) nos estabelecimentos de alojamento turístico — 200 valores, 1 ficheiros novos
+    - `0013287_dados_e19a1085bb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013287&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013288** Taxa líquida de ocupação cama (%) nos estabelecimentos de alojamento turístico — 200 valores, 1 ficheiros novos
+    - `0013288_dados_cec40cc543.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013288&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013311** Estada média (N.º) nos estabelecimentos de alojamento turístico — 400 valores, 1 ficheiros novos
+    - `0013311_dados_0681430b30.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013311&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013312** Hóspedes por habitante (N.º) nos estabelecimentos de alojamento turístico — 8 valores, 1 ficheiros novos
+    - `0013312_dados_c4f2038f9e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013312&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013313** Proporção de dormidas entre julho-setembro (%) nos estabelecimentos de alojamento turístico — 32 valores, 1 ficheiros novos
+    - `0013313_dados_ffbda1773a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013313&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013318** Agregados fiscais (N.º) — 14 valores, 1 ficheiros novos
+    - `0013318_dados_2eb00ebf15.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013318&lang=PT&Dim1=S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013364** Capacidade de alojamento nos estabelecimentos de alojamento turístico por 1000 habitantes (N.º) — 6 valores, 1 ficheiros novos
+    - `0013364_dados_c6c2bc820d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013364&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013365** Quartos (N.º) em estabelecimentos de alojamento turístico — 150 valores, 1 ficheiros novos
+    - `0013365_dados_dd8763dad2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013365&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013366** Capacidade de alojamento (N.º) nos estabelecimentos de alojamento turístico — 150 valores, 1 ficheiros novos
+    - `0013366_dados_78999b6ee4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013366&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190312,1120303
+- **0013571** Taxa de abstenção nas eleições para a Presidência da República (%) — 2 valores, 1 ficheiros novos
+    - `0013571_dados_1b557be079.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013571&lang=PT&Dim1=S7A2021&Dim2=1190312,1120303
+- **0013572** Proporção de votos do candidato mais votado nas eleições para a Presidência da República (%) — 2 valores, 1 ficheiros novos
+    - `0013572_dados_4244815a23.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013572&lang=PT&Dim1=S7A2021&Dim2=1190312,1120303
+- **0013573** Proporção de votos nulos nas eleições para a Presidência da República (%) — 2 valores, 1 ficheiros novos
+    - `0013573_dados_e1df5efdb0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013573&lang=PT&Dim1=S7A2021&Dim2=1190312,1120303
+- **0013574** Proporção de votos em branco nas eleições para a Presidência da República (%) — 2 valores, 1 ficheiros novos
+    - `0013574_dados_67b4b40c1d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013574&lang=PT&Dim1=S7A2021&Dim2=1190312,1120303
+- **0013575** População inscrita nas eleições para a Presidência da República (N.º) — 2 valores, 1 ficheiros novos
+    - `0013575_dados_5971c2bdfc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013575&lang=PT&Dim1=S7A2021&Dim2=1190312,1120303
+- **0013576** Abstenção nas eleições para a Presidência da República (N.º) — 2 valores, 1 ficheiros novos
+    - `0013576_dados_231105b610.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013576&lang=PT&Dim1=S7A2021&Dim2=1190312,1120303
+- **0013577** Votos nas eleições para a Presidência da República (N.º) — 8 valores, 1 ficheiros novos
+    - `0013577_dados_a80db2a34d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013577&lang=PT&Dim1=S7A2021&Dim2=1190312,1120303
+- **0013610** Taxa de abstenção nas eleições para o Parlamento Europeu (%) — 2 valores, 1 ficheiros novos
+    - `0013610_dados_47c0ea7430.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013610&lang=PT&Dim1=S7A2024&Dim2=1190312,1120303
+- **0013611** Proporção de votos nulos nas eleições para o Parlamento Europeu (%) — 2 valores, 1 ficheiros novos
+    - `0013611_dados_0316f8b00f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013611&lang=PT&Dim1=S7A2024&Dim2=1190312,1120303
+- **0013612** Proporção de votos do partido/coligação mais votado nas eleições para o Parlamento Europeu (%) — 2 valores, 1 ficheiros novos
+    - `0013612_dados_67bfe40301.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013612&lang=PT&Dim1=S7A2024&Dim2=1190312,1120303
+- **0013613** Proporção de votos em branco nas eleições para o Parlamento Europeu (%) — 2 valores, 1 ficheiros novos
+    - `0013613_dados_56ec5637ca.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013613&lang=PT&Dim1=S7A2024&Dim2=1190312,1120303
+- **0013614** População inscrita nas eleições para o Parlamento Europeu (N.º) — 2 valores, 1 ficheiros novos
+    - `0013614_dados_fa9f56e73f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013614&lang=PT&Dim1=S7A2024&Dim2=1190312,1120303
+- **0013615** Abstenção nas eleições para o Parlamento Europeu (N.º) — 2 valores, 1 ficheiros novos
+    - `0013615_dados_6883f68685.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013615&lang=PT&Dim1=S7A2024&Dim2=1190312,1120303
+- **0013616** Votos nas eleições para o Parlamento Europeu (N.º) — 8 valores, 1 ficheiros novos
+    - `0013616_dados_7dcd179064.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013616&lang=PT&Dim1=S7A2024&Dim2=1190312,1120303
+- **0013637** Taxa de abstenção nas eleições para as Câmaras Municipais (%) — 4 valores, 1 ficheiros novos
+    - `0013637_dados_0962a30594.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013637&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013638** Proporção de votos em branco nas eleições para as Câmaras Municipais (%) — 4 valores, 1 ficheiros novos
+    - `0013638_dados_17b24413c2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013638&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013639** Proporção de votos nulos nas eleições para as Câmaras Municipais (%) — 4 valores, 1 ficheiros novos
+    - `0013639_dados_97264d8c19.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013639&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013640** População inscrita nas eleições para as Câmaras Municipais (N.º) — 4 valores, 1 ficheiros novos
+    - `0013640_dados_37ce6738db.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013640&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013641** Proporção de votos do partido/coligação mais votado nas eleições para as Câmaras Municipais (%) — 4 valores, 1 ficheiros novos
+    - `0013641_dados_ff312293de.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013641&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013642** Abstenção nas eleições para as Câmaras Municipais (N.º) — 4 valores, 1 ficheiros novos
+    - `0013642_dados_2ad8ecdb04.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013642&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013643** Votos nas eleições para as Câmaras Municipais (N.º) — 16 valores, 1 ficheiros novos
+    - `0013643_dados_c40a8c3435.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013643&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013644** Mandatos atribuídos nas eleições para as Câmaras Municipais (N.º) — 4 valores, 1 ficheiros novos
+    - `0013644_dados_37be178001.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013644&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013645** Taxa de abstenção nas eleições para as Assembleias Municipais (%) — 4 valores, 1 ficheiros novos
+    - `0013645_dados_b45d1d1303.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013645&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013646** Proporção de votos em branco nas eleições para as Assembleias Municipais (%) — 4 valores, 1 ficheiros novos
+    - `0013646_dados_d87d0f67da.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013646&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013647** Proporção de votos nulos nas eleições para as Assembleias Municipais (%) — 4 valores, 1 ficheiros novos
+    - `0013647_dados_22209685ec.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013647&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013648** Proporção de votos do partido/coligação mais votado nas eleições para as Assembleias Municipais (%) — 4 valores, 1 ficheiros novos
+    - `0013648_dados_0b818a4a4b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013648&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013649** População inscrita nas eleições para as Assembleias Municipais (N.º) — 4 valores, 1 ficheiros novos
+    - `0013649_dados_b345f64e52.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013649&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013650** Abstenção nas eleições para as Assembleias Municipais (N.º) — 4 valores, 1 ficheiros novos
+    - `0013650_dados_22b852aa40.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013650&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013652** Mandatos atribuídos nas eleições para as Assembleias Municipais (N.º) — 4 valores, 1 ficheiros novos
+    - `0013652_dados_2190109522.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013652&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013653** Taxa de abstenção nas eleições para as Assembleias de Freguesia (%) — 4 valores, 1 ficheiros novos
+    - `0013653_dados_80dae2ce30.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013653&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013654** Proporção de votos em branco nas eleições para as Assembleias de Freguesia (%) — 0 valores, 0 ficheiros novos; FALHAS: S7A2021…S7A2025: orçamento da volta esgotado
