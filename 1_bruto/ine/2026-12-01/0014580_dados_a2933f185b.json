@@ -1,0 +1,26 @@
+[ {
+  "IndicadorCod" : "0014580",
+  "IndicadorDsg" : "Poder de compra per capita por Localização geográfica (NUTS - 2024); Bienal - INE, Estudo sobre o poder de compra concelhio",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0014580&lingua=PT",
+  "DataExtracao" : "2026-12-01T21:24:30.320Z",
+  "DataUltimoAtualizacao" : "2025-11-06",
+  "UltimoPref" : "2023",
+  "Dados" : {
+    "2023" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "91,47",
+      "valor" : "91.47"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "105,49",
+      "valor" : "105.49"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

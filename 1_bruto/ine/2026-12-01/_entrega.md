@@ -129,3 +129,128 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0013653** Taxa de abstenção nas eleições para as Assembleias de Freguesia (%) — 4 valores, 1 ficheiros novos
     - `0013653_dados_80dae2ce30.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013653&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
 - **0013654** Proporção de votos em branco nas eleições para as Assembleias de Freguesia (%) — 0 valores, 0 ficheiros novos; FALHAS: S7A2021…S7A2025: orçamento da volta esgotado
+
+## Extração — 2026-12-01 21:32 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0013654** Proporção de votos em branco nas eleições para as Assembleias de Freguesia (%) — 4 valores, 1 ficheiros novos
+    - `0013654_dados_02ea42d078.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013654&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013655** Proporção de votos nulos nas eleições para as Assembleias de Freguesia (%) — 4 valores, 1 ficheiros novos
+    - `0013655_dados_054bbadb01.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013655&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013656** Proporção de votos do partido/coligação mais votado nas eleições para as Assembleias de Freguesia (%) — 4 valores, 1 ficheiros novos
+    - `0013656_dados_cdeaa982f8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013656&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013657** População inscrita nas eleições para as Assembleias de Freguesia (N.º) — 4 valores, 1 ficheiros novos
+    - `0013657_dados_20f96d43dc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013657&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013658** Abstenção nas eleições para as Assembleias de Freguesia (N.º) — 4 valores, 1 ficheiros novos
+    - `0013658_dados_dbb39eccb5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013658&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013659** Votos nas eleições para as Assembleias de Freguesia (N.º) — 16 valores, 1 ficheiros novos
+    - `0013659_dados_e28f0d3d74.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013659&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013660** Mandatos atribuídos nas eleições para as Assembleias de Freguesia (N.º) — 4 valores, 1 ficheiros novos
+    - `0013660_dados_3231262eff.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013660&lang=PT&Dim1=S7A2021,S7A2025&Dim2=1190312,1120303
+- **0013794** Despesa em investigação e desenvolvimento (I&D - €) das instituições e empresas com investigação e desenvolvimento — 40 valores, 1 ficheiros novos
+    - `0013794_dados_a72a348318.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013794&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013795** Investigadoras/es equivalente a tempo integral (ETI) (N.º) nas instituições e empresas com investigação e desenvolvimento — 8 valores, 1 ficheiros novos
+    - `0013795_dados_9bd50f1709.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013795&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013796** Pessoal ao serviço equivalente a tempo integral (ETI) em atividades de investigação e desenvolvimento (I&D) (N.º) das instituições e empresas com investigação e desenvolvimento — 40 valores, 1 ficheiros novos
+    - `0013796_dados_0ff641b9f8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013796&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013799** Unidades de investigação e desenvolvimento (I&D) - (N.º) nas instituições e empresas com investigação e desenvolvimento — 8 valores, 1 ficheiros novos
+    - `0013799_dados_4649ba7af9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013799&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013800** Despesa em investigação e desenvolvimento (I&D - €) das instituições e empresas com investigação e desenvolvimento — 48 valores, 1 ficheiros novos
+    - `0013800_dados_6066bd6731.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013800&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0013801** Despesa em investigação e desenvolvimento (I&D) - (€) das instituições dos setores de execução do Estado, ensino superior e instituições privadas sem fins lucrativos com investigação e desenvolvimento — 56 valores, 1 ficheiros novos
+    - `0013801_dados_bbd4198ee3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013801&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0014402** Investigadoras/es equivalente a tempo integral (ETI) por 1000 habitantes (N.º) nas instituições e empresas com investigação e desenvolvimento — 8 valores, 1 ficheiros novos
+    - `0014402_dados_a56b0cd1ff.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014402&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190312,1120303
+- **0014580** Poder de compra per capita — 2 valores, 1 ficheiros novos
+    - `0014580_dados_a2933f185b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014580&lang=PT&Dim1=S7A2023&Dim2=1190312,1120303
+- **0014581** Proporção de poder de compra (% - no total do País) — 2 valores, 1 ficheiros novos
+    - `0014581_dados_71353bc98b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014581&lang=PT&Dim1=S7A2023&Dim2=1190312,1120303
+- **0014582** Fator dinamismo relativo de poder de compra (-) — 2 valores, 1 ficheiros novos
+    - `0014582_dados_6268359a82.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014582&lang=PT&Dim1=S7A2023&Dim2=1190312,1120303
+- **0014643** Constituição de pessoas coletivas e entidades equiparadas (N.º) — 3834 valores, 1 ficheiros novos
+    - `0014643_dados_8706862492.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014643&lang=PT&Dim1=S7A2025&Dim2=1190312,1120303
+- **0014644** Dissolução de pessoas coletivas e entidades equiparadas (N.º) — 3834 valores, 1 ficheiros novos
+    - `0014644_dados_bf3545549a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014644&lang=PT&Dim1=S7A2025&Dim2=1190312,1120303
+- **0006925** Indivíduos com 18 e mais anos de idade que participaram em cursos de educação e formação de adultos (N.º) — 880 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006925_dados_285bbd2a6f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006925&lang=PT&Dim1=7A2007_3,7A2008_3,7A2009_3,7A2010_3,7A2011_3,7A2012_3,7A2013_3,7A2014_3,7A2015_3,7A2016_3,7A2017_3,7A2018_3,7A2019_3,7A2020_3,7A2021_3,7A2022_3&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0006931** Indivíduos com 18 e mais anos de idade certificados pelo sistema de reconhecimento, validação e certificação de competências (N.º) — 462 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006931_dados_6c689ec47d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006931&lang=PT&Dim1=7A2009_3,7A2010_3,7A2011_3,7A2012_3,7A2013_3,7A2014_3,7A2015_3,7A2016_3,7A2017_3,7A2018_3,7A2019_3,7A2020_3,7A2021_3,7A2022_3&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0007259** Taxa de participação em cursos de dupla certificação nas modalidades do ensino secundário orientadas para jovens (%) — 253 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0007259_dados_3ffdc5d35b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007259&lang=PT&Dim1=7A2000_3,7A2001_3,7A2002_3,7A2003_3,7A2004_3,7A2005_3,7A2006_3,7A2007_3,7A2008_3,7A2009_3,7A2010_3,7A2011_3,7A2012_3,7A2013_3,7A2014_3,7A2015_3,7A2016_3,7A2017_3,7A2018_3,7A2019_3,7A2020_3,7A2021_3,7A2022_3&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0001007** Docentes do ensino não superior (N.º) — 3795 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001007_dados_abfd675140.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001007&lang=PT&Dim1=7A2000_3,7A2001_3,7A2002_3,7A2003_3,7A2004_3,7A2005_3,7A2006_3,7A2007_3,7A2008_3,7A2009_3,7A2010_3,7A2011_3,7A2012_3,7A2013_3,7A2014_3,7A2015_3,7A2016_3,7A2017_3,7A2018_3,7A2019_3,7A2020_3,7A2021_3,7A2022_3&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0001009** Pessoal não docente do ensino não superior (N.º) — 759 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001009_dados_55387601f7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001009&lang=PT&Dim1=7A2000_3,7A2001_3,7A2002_3,7A2003_3,7A2004_3,7A2005_3,7A2006_3,7A2007_3,7A2008_3,7A2009_3,7A2010_3,7A2011_3,7A2012_3,7A2013_3,7A2014_3,7A2015_3,7A2016_3,7A2017_3,7A2018_3,7A2019_3,7A2020_3,7A2021_3,7A2022_3&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0001097** Estabelecimentos de ensino não superior (N.º) — 7590 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001097_dados_f177bd865c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001097&lang=PT&Dim1=7A2000_3,7A2001_3,7A2002_3,7A2003_3,7A2004_3,7A2005_3,7A2006_3,7A2007_3,7A2008_3,7A2009_3,7A2010_3,7A2011_3,7A2012_3,7A2013_3,7A2014_3,7A2015_3,7A2016_3,7A2017_3,7A2018_3,7A2019_3,7A2020_3,7A2021_3,7A2022_3&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0003919** Estabelecimentos de ensino básico (1º ciclo) com menos de 10 alunos (N.º) — 253 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0003919_dados_dece7ff290.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0003919&lang=PT&Dim1=7A2000_3,7A2001_3,7A2002_3,7A2003_3,7A2004_3,7A2005_3,7A2006_3,7A2007_3,7A2008_3,7A2009_3,7A2010_3,7A2011_3,7A2012_3,7A2013_3,7A2014_3,7A2015_3,7A2016_3,7A2017_3,7A2018_3,7A2019_3,7A2020_3,7A2021_3,7A2022_3&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0006927** Estabelecimentos de ensino básico (1º ciclo) com menos de 21 alunos (N.º) — 253 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006927_dados_aabcddb8d1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006927&lang=PT&Dim1=7A2000_3,7A2001_3,7A2002_3,7A2003_3,7A2004_3,7A2005_3,7A2006_3,7A2007_3,7A2008_3,7A2009_3,7A2010_3,7A2011_3,7A2012_3,7A2013_3,7A2014_3,7A2015_3,7A2016_3,7A2017_3,7A2018_3,7A2019_3,7A2020_3,7A2021_3,7A2022_3&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0008597** Estabelecimentos (N.º) — 14256 valores, 1 ficheiros novos
+    - `0008597_dados_c236e4afa2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008597&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008598** Pessoal ao serviço (N.º) dos estabelecimentos — 14256 valores, 1 ficheiros novos
+    - `0008598_dados_9033559223.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008598&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008599** Volume de negócios (€) dos estabelecimentos — 14256 valores, 1 ficheiros novos
+    - `0008599_dados_f1e9d5b287.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008599&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010024** Volume de negócios (€) dos estabelecimentos do comercio a retalho (exceto de veículos automóveis e motociclos e de combustível para veículos a motor) — 144 valores, 1 ficheiros novos
+    - `0010024_dados_c962185057.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010024&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0011729** Estabelecimentos (N.º) — 756432 valores, 36 ficheiros novos
+    - `0011729_dados_36faa5addc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=1190308
+    - `0011729_dados_bd5035c299.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=1190308
+    - `0011729_dados_aa8764e95b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=1190308
+    - `0011729_dados_93fde48d8f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=119
+    - `0011729_dados_d0ee466d9e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=119
+    - `0011729_dados_30dcd26f6a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=119
+    - `0011729_dados_04abab9f37.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=112
+    - `0011729_dados_d55a4f535f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=112
+    - `0011729_dados_c829324c7f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=112
+    - `0011729_dados_398b4d44bf.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=1120302
+    - `0011729_dados_2dc18bd4a5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=1120302
+    - `0011729_dados_5cdc2c3255.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=1120302
+    - `0011729_dados_27ecf490a3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=11A1314
+    - `0011729_dados_6251da4814.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=11A1314
+    - `0011729_dados_65fd4a7373.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=11A1314
+    - `0011729_dados_e46cb2b524.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=1190312
+    - `0011729_dados_4f30dc9146.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=1190312
+    - `0011729_dados_23f760deec.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=1190312
+    - `0011729_dados_f81193c7f2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=1120303
+    - `0011729_dados_ab6726f865.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=1120303
+    - `0011729_dados_9704aab97a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=1120303
+    - `0011729_dados_423fba3d8a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=11A1308
+    - `0011729_dados_5984104825.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=11A1308
+    - `0011729_dados_c714392d25.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=11A1308
+    - `0011729_dados_b6a6165aa2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=11A1312
+    - `0011729_dados_2337891e09.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=11A1312
+    - `0011729_dados_50c41266ca.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=11A1312
+    - `0011729_dados_1bc84037e5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=11A
+    - `0011729_dados_5ee43c9bdc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=11A
+    - `0011729_dados_b402abd011.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=11A
+    - `0011729_dados_ce91c16676.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=11
+    - `0011729_dados_45eede9d62.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=11
+    - `0011729_dados_e0ac89fa68.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=11
+    - `0011729_dados_93faff7471.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014&Dim2=PT
+    - `0011729_dados_e512c26a88.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=PT
+    - `0011729_dados_ff35fc85c4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011729&lang=PT&Dim1=S7A2020,S7A2021&Dim2=PT
+- **0008715** Taxa de abstenção nas eleições para a Presidência da República (%) — 60 valores, 1 ficheiros novos
+    - `0008715_dados_5a70f492de.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008715&lang=PT&Dim1=S7A2001,S7A2006,S7A2011,S7A2016,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010170** Proporção de votos em branco nas eleições para a Presidência da República (%) — 36 valores, 1 ficheiros novos
+    - `0010170_dados_70b32e7dca.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010170&lang=PT&Dim1=S7A2011,S7A2016,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010171** Proporção de votos nulos nas eleições para a Presidência da República (%) — 36 valores, 1 ficheiros novos
+    - `0010171_dados_3507c065c6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010171&lang=PT&Dim1=S7A2011,S7A2016,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010172** Proporção de votos do candidato mais votado nas eleições para a Presidência da República (%) — 36 valores, 1 ficheiros novos
+    - `0010172_dados_77832de9ff.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010172&lang=PT&Dim1=S7A2011,S7A2016,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010191** População inscrita nas eleições para a Presidência da República (N.º) — 36 valores, 1 ficheiros novos
+    - `0010191_dados_0efd6d5100.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010191&lang=PT&Dim1=S7A2011,S7A2016,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010197** Abstenção nas eleições para a Presidência da República (N.º) — 36 valores, 1 ficheiros novos
+    - `0010197_dados_5b240e2761.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010197&lang=PT&Dim1=S7A2011,S7A2016,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010220** Votos nas eleições para a Presidência da República (N.º) — 144 valores, 1 ficheiros novos
+    - `0010220_dados_ae28685eda.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010220&lang=PT&Dim1=S7A2011,S7A2016,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0007835** Importações (€) de bens — 47520 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0007835_dados_0bad526de8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007835&lang=PT&Dim1=S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0007835_dados_85c6335aaa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007835&lang=PT&Dim1=S7A2012,S7A2013,S7A2014,S7A2015,S7A2016&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0010176** Proporção de votos em branco nas eleições para o Parlamento Europeu (%) — 24 valores, 1 ficheiros novos
+    - `0010176_dados_3562f5c9b8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010176&lang=PT&Dim1=S7A2014,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010177** Proporção de votos nulos nas eleições para o Parlamento Europeu (%) — 24 valores, 1 ficheiros novos
+    - `0010177_dados_ee4cbefab9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010177&lang=PT&Dim1=S7A2014,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010178** Proporção de votos do partido/coligação mais votado nas eleições para o Parlamento Europeu (%) — 0 valores, 0 ficheiros novos; FALHAS: S7A2014…S7A2019: orçamento da volta esgotado
