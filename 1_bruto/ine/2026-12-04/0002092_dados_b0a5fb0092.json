@@ -1,0 +1,687 @@
+[ {
+  "IndicadorCod" : "0002092",
+  "IndicadorDsg" : "Consumo doméstico de energia elétrica por habitante (kWh/ hab.) por Local de residência (NUTS - 2002); Anual - DGEG, Estatísticas do carvão, petróleo, energia eléctrica e gás natural",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0002092&lingua=PT",
+  "DataExtracao" : "2026-12-04T10:32:28.431Z",
+  "DataUltimoAtualizacao" : "2018-02-02",
+  "UltimoPref" : "2015",
+  "Dados" : {
+    "2004" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "2 018,2",
+      "valor" : "2018.2"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 501,3",
+      "valor" : "1501.3"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 105,7",
+      "valor" : "1105.7"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 020,9",
+      "valor" : "1020.9"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 052,5",
+      "valor" : "1052.5"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 025,9",
+      "valor" : "1025.9"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 185,9",
+      "valor" : "1185.9"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 049,2",
+      "valor" : "1049.2"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 037,1",
+      "valor" : "1037.1"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 202,5",
+      "valor" : "1202.5"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 081,7",
+      "valor" : "1081.7"
+    } ],
+    "2005" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "2 067,6",
+      "valor" : "2067.6"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 561,4",
+      "valor" : "1561.4"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 160,7",
+      "valor" : "1160.7"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 083,0",
+      "valor" : "1083"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 102,3",
+      "valor" : "1102.3"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 135,7",
+      "valor" : "1135.7"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 260,8",
+      "valor" : "1260.8"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 105,0",
+      "valor" : "1105"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 110,2",
+      "valor" : "1110.2"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 264,5",
+      "valor" : "1264.5"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 155,5",
+      "valor" : "1155.5"
+    } ],
+    "2006" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "2 014,4",
+      "valor" : "2014.4"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 501,0",
+      "valor" : "1501"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 159,2",
+      "valor" : "1159.2"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 107,0",
+      "valor" : "1107"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 130,7",
+      "valor" : "1130.7"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 190,3",
+      "valor" : "1190.3"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 274,1",
+      "valor" : "1274.1"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 118,4",
+      "valor" : "1118.4"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 129,3",
+      "valor" : "1129.3"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 258,3",
+      "valor" : "1258.3"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 154,4",
+      "valor" : "1154.4"
+    } ],
+    "2007" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "2 117,7",
+      "valor" : "2117.7"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 610,3",
+      "valor" : "1610.3"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 200,1",
+      "valor" : "1200.1"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 154,4",
+      "valor" : "1154.4"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 178,1",
+      "valor" : "1178.1"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 213,4",
+      "valor" : "1213.4"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 314,9",
+      "valor" : "1314.9"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 165,2",
+      "valor" : "1165.2"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 181,3",
+      "valor" : "1181.3"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 326,6",
+      "valor" : "1326.6"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 221,3",
+      "valor" : "1221.3"
+    } ],
+    "2008" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "2 046,6",
+      "valor" : "2046.6"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 570,0",
+      "valor" : "1570"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 166,4",
+      "valor" : "1166.4"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 115,4",
+      "valor" : "1115.4"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 150,0",
+      "valor" : "1150"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 188,5",
+      "valor" : "1188.5"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 273,3",
+      "valor" : "1273.3"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 136,9",
+      "valor" : "1136.9"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 147,3",
+      "valor" : "1147.3"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 289,9",
+      "valor" : "1289.9"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 180,6",
+      "valor" : "1180.6"
+    } ],
+    "2009" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "2 155,7",
+      "valor" : "2155.7"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 623,8",
+      "valor" : "1623.8"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 244,9",
+      "valor" : "1244.9"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 157,5",
+      "valor" : "1157.5"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 193,3",
+      "valor" : "1193.3"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 237,9",
+      "valor" : "1237.9"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 342,5",
+      "valor" : "1342.5"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 199,1",
+      "valor" : "1199.1"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 193,5",
+      "valor" : "1193.5"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 346,4",
+      "valor" : "1346.4"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 225,0",
+      "valor" : "1225"
+    } ],
+    "2010" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "2 175,7",
+      "valor" : "2175.7"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 617,7",
+      "valor" : "1617.7"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 304,8",
+      "valor" : "1304.8"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 159,2",
+      "valor" : "1159.2"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 175,7",
+      "valor" : "1175.7"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 242,4",
+      "valor" : "1242.4"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 370,2",
+      "valor" : "1370.2"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 235,5",
+      "valor" : "1235.5"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 206,2",
+      "valor" : "1206.2"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 375,1",
+      "valor" : "1375.1"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 195,7",
+      "valor" : "1195.7"
+    } ],
+    "2011" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "2 063,8",
+      "valor" : "2063.8"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 512,9",
+      "valor" : "1512.9"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 227,2",
+      "valor" : "1227.2"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 125,5",
+      "valor" : "1125.5"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 194,3",
+      "valor" : "1194.3"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 154,7",
+      "valor" : "1154.7"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 302,8",
+      "valor" : "1302.8"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 191,9",
+      "valor" : "1191.9"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 163,9",
+      "valor" : "1163.9"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 309,7",
+      "valor" : "1309.7"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 195,6",
+      "valor" : "1195.6"
+    } ],
+    "2012" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "2 013,7",
+      "valor" : "2013.7"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 426,8",
+      "valor" : "1426.8"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 142,0",
+      "valor" : "1142"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 088,8",
+      "valor" : "1088.8"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 103,5",
+      "valor" : "1103.5"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 145,9",
+      "valor" : "1145.9"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 226,6",
+      "valor" : "1226.6"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 109,6",
+      "valor" : "1109.6"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 110,0",
+      "valor" : "1110"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 235,3",
+      "valor" : "1235.3"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 113,5",
+      "valor" : "1113.5"
+    } ],
+    "2013" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "1 921,1",
+      "valor" : "1921.1"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 327,2",
+      "valor" : "1327.2"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 102,4",
+      "valor" : "1102.4"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 064,1",
+      "valor" : "1064.1"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 067,4",
+      "valor" : "1067.4"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 135,6",
+      "valor" : "1135.6"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 177,2",
+      "valor" : "1177.2"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 079,6",
+      "valor" : "1079.6"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 088,7",
+      "valor" : "1088.7"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 189,6",
+      "valor" : "1189.6"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 096,4",
+      "valor" : "1096.4"
+    } ],
+    "2014" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "1 861,3",
+      "valor" : "1861.3"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 292,2",
+      "valor" : "1292.2"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 056,1",
+      "valor" : "1056.1"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 024,2",
+      "valor" : "1024.2"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 033,1",
+      "valor" : "1033.1"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 136,7",
+      "valor" : "1136.7"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 144,9",
+      "valor" : "1144.9"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 043,8",
+      "valor" : "1043.8"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 056,7",
+      "valor" : "1056.7"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 150,2",
+      "valor" : "1150.2"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 061,8",
+      "valor" : "1061.8"
+    } ],
+    "2015" : [ {
+      "geocod" : "1141312",
+      "geodsg" : "Porto",
+      "ind_string" : "1 852,2",
+      "valor" : "1852.2"
+    }, {
+      "geocod" : "1141308",
+      "geodsg" : "Matosinhos",
+      "ind_string" : "1 269,3",
+      "valor" : "1269.3"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "1 063,4",
+      "valor" : "1063.4"
+    }, {
+      "geocod" : "1130308",
+      "geodsg" : "Guimarães",
+      "ind_string" : "1 107,4",
+      "valor" : "1107.4"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "ind_string" : "1 040,0",
+      "valor" : "1040"
+    }, {
+      "geocod" : "1131314",
+      "geodsg" : "Santo Tirso",
+      "ind_string" : "1 221,2",
+      "valor" : "1221.2"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "1 156,1",
+      "valor" : "1156.1"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "ind_string" : "1 055,9",
+      "valor" : "1055.9"
+    }, {
+      "geocod" : "113",
+      "geodsg" : "Ave",
+      "ind_string" : "1 093,7",
+      "valor" : "1093.7"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "ind_string" : "1 158,4",
+      "valor" : "1158.4"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "1 059,8",
+      "valor" : "1059.8"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]
