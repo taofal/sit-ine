@@ -1,0 +1,680 @@
+[ {
+  "IndicadorCod" : "0000260",
+  "IndicadorDsg" : "Famílias clássicas (N.º) por Local de residência (à data dos Censos 2001) e Tipo de família clássica (Com base nos núcleos familiares); Decenal - INE, Recenseamento da população e habitação - Censos 2001",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0000260&lingua=PT",
+  "DataExtracao" : "2026-12-04T19:47:27.309Z",
+  "DataUltimoAtualizacao" : "2007-05-31",
+  "UltimoPref" : "2001",
+  "Dados" : {
+    "2001" : [ {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "51 173",
+      "valor" : "51173"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "110",
+      "dim_3_t" : "Família com uma só pessoa",
+      "ind_string" : "6 248",
+      "valor" : "6248"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "120",
+      "dim_3_t" : "Família só com pessoas aparentadas",
+      "ind_string" : "657",
+      "valor" : "657"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "130",
+      "dim_3_t" : "Outros tipos de família sem núcleos",
+      "ind_string" : "392",
+      "valor" : "392"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "211",
+      "dim_3_t" : "Casal de \"direito\" sem filhos solteiros, sem outras pessoas",
+      "ind_string" : "7 169",
+      "valor" : "7169"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "212",
+      "dim_3_t" : "Casal de \"direito\" sem filhos solteiros, com outras pessoas",
+      "ind_string" : "518",
+      "valor" : "518"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "221",
+      "dim_3_t" : "Casal de \"direito\" com, pelo menos, 1 filho solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "23 226",
+      "valor" : "23226"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "222",
+      "dim_3_t" : "Casal de \"direito\" com, pelo menos, 1 filho solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "1 995",
+      "valor" : "1995"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "231",
+      "dim_3_t" : "Casal de \"direito\" com filhos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "2 741",
+      "valor" : "2741"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "232",
+      "dim_3_t" : "Casal de \"direito\" com filhos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "261",
+      "valor" : "261"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "241",
+      "dim_3_t" : "Casal de \"facto\" sem filhos sem outras pessoas",
+      "ind_string" : "450",
+      "valor" : "450"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "242",
+      "dim_3_t" : "Casal de \"facto\" sem filhos com outras pessoas",
+      "ind_string" : "36",
+      "valor" : "36"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "251",
+      "dim_3_t" : "Casal de \"facto\" com, pelo menos, 1 filho solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "880",
+      "valor" : "880"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "252",
+      "dim_3_t" : "Casal de \"facto\" com, pelo menos, 1 filho solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "72",
+      "valor" : "72"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "261",
+      "dim_3_t" : "Casal de \"facto\" com filhos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "40",
+      "valor" : "40"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "262",
+      "dim_3_t" : "Casal de \"facto\" com filhos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "9",
+      "valor" : "9"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "271",
+      "dim_3_t" : "Pai com, pelo menos, 1 filho solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "218",
+      "valor" : "218"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "272",
+      "dim_3_t" : "Pai com, pelo menos, 1 filho solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "53",
+      "valor" : "53"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "281",
+      "dim_3_t" : "Pai com filhos solteiros, tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "228",
+      "valor" : "228"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "282",
+      "dim_3_t" : "Pai com filhos solteiros, tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "27",
+      "valor" : "27"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "291",
+      "dim_3_t" : "Mãe com, pelo menos, 1 filho solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "2 018",
+      "valor" : "2018"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "292",
+      "dim_3_t" : "Mãe com, pelo menos, 1 filho solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "427",
+      "valor" : "427"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "301",
+      "dim_3_t" : "Mãe com filhos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "1 245",
+      "valor" : "1245"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "302",
+      "dim_3_t" : "Mãe com filhos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "143",
+      "valor" : "143"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "311",
+      "dim_3_t" : "Avós com, pelo menos, 1 neto solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "81",
+      "valor" : "81"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "312",
+      "dim_3_t" : "Avós com, pelo menos, 1 neto solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "7",
+      "valor" : "7"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "321",
+      "dim_3_t" : "Avós com netos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "8",
+      "valor" : "8"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "322",
+      "dim_3_t" : "Avós com netos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "331",
+      "dim_3_t" : "Avô com, pelo menos, 1 neto solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "6",
+      "valor" : "6"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "332",
+      "dim_3_t" : "Avô com, pelo menos, 1 neto solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "341",
+      "dim_3_t" : "Avô com netos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "1",
+      "valor" : "1"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "342",
+      "dim_3_t" : "Avô com netos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "351",
+      "dim_3_t" : "Avó com, pelo menos, 1 neto solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "66",
+      "valor" : "66"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "352",
+      "dim_3_t" : "Avó com, pelo menos, 1 neto solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "1",
+      "valor" : "1"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "361",
+      "dim_3_t" : "Avó com netos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "22",
+      "valor" : "22"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "362",
+      "dim_3_t" : "Avó com netos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "1",
+      "valor" : "1"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "401",
+      "dim_3_t" : "Familias com dois nucleos sem filhos nos dois nucleos sem outras pessoas",
+      "ind_string" : "131",
+      "valor" : "131"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "402",
+      "dim_3_t" : "Familias com dois nucleos sem filhos nos dois nucleos com outras pessoas",
+      "ind_string" : "12",
+      "valor" : "12"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "411",
+      "dim_3_t" : "Familias com dois nucleos com filhos num dos nucleos sem outras pessoas",
+      "ind_string" : "880",
+      "valor" : "880"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "412",
+      "dim_3_t" : "Familias com dois nucleos com filhos num dos nucleos com outras pessoas",
+      "ind_string" : "65",
+      "valor" : "65"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "421",
+      "dim_3_t" : "Familias com dois nucleos com filhos em ambos os nucleos sem outras pessoas",
+      "ind_string" : "638",
+      "valor" : "638"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "422",
+      "dim_3_t" : "Familias com dois nucleos com filhos em ambos os nucleos com outras pessoas",
+      "ind_string" : "105",
+      "valor" : "105"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "501",
+      "dim_3_t" : "Familias com três nucleos sem outras pessoas",
+      "ind_string" : "71",
+      "valor" : "71"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "502",
+      "dim_3_t" : "Familias com três nucleos com outras pessoas",
+      "ind_string" : "25",
+      "valor" : "25"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "601",
+      "dim_3_t" : "Familias Institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "701",
+      "dim_3_t" : "Individuos sem familia (presentes em alojamentos colectivos)",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "999",
+      "dim_3_t" : "Familia Ficticia (familia exclusivamente com não residentes)",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "39 543",
+      "valor" : "39543"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "110",
+      "dim_3_t" : "Família com uma só pessoa",
+      "ind_string" : "3 188",
+      "valor" : "3188"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "120",
+      "dim_3_t" : "Família só com pessoas aparentadas",
+      "ind_string" : "368",
+      "valor" : "368"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "130",
+      "dim_3_t" : "Outros tipos de família sem núcleos",
+      "ind_string" : "138",
+      "valor" : "138"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "211",
+      "dim_3_t" : "Casal de \"direito\" sem filhos solteiros, sem outras pessoas",
+      "ind_string" : "6 649",
+      "valor" : "6649"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "212",
+      "dim_3_t" : "Casal de \"direito\" sem filhos solteiros, com outras pessoas",
+      "ind_string" : "456",
+      "valor" : "456"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "221",
+      "dim_3_t" : "Casal de \"direito\" com, pelo menos, 1 filho solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "19 003",
+      "valor" : "19003"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "222",
+      "dim_3_t" : "Casal de \"direito\" com, pelo menos, 1 filho solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "1 768",
+      "valor" : "1768"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "231",
+      "dim_3_t" : "Casal de \"direito\" com filhos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "2 116",
+      "valor" : "2116"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "232",
+      "dim_3_t" : "Casal de \"direito\" com filhos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "193",
+      "valor" : "193"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "241",
+      "dim_3_t" : "Casal de \"facto\" sem filhos sem outras pessoas",
+      "ind_string" : "218",
+      "valor" : "218"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "242",
+      "dim_3_t" : "Casal de \"facto\" sem filhos com outras pessoas",
+      "ind_string" : "24",
+      "valor" : "24"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "251",
+      "dim_3_t" : "Casal de \"facto\" com, pelo menos, 1 filho solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "482",
+      "valor" : "482"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "252",
+      "dim_3_t" : "Casal de \"facto\" com, pelo menos, 1 filho solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "48",
+      "valor" : "48"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "261",
+      "dim_3_t" : "Casal de \"facto\" com filhos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "31",
+      "valor" : "31"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "262",
+      "dim_3_t" : "Casal de \"facto\" com filhos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "3",
+      "valor" : "3"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "271",
+      "dim_3_t" : "Pai com, pelo menos, 1 filho solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "159",
+      "valor" : "159"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "272",
+      "dim_3_t" : "Pai com, pelo menos, 1 filho solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "25",
+      "valor" : "25"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "281",
+      "dim_3_t" : "Pai com filhos solteiros, tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "140",
+      "valor" : "140"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "282",
+      "dim_3_t" : "Pai com filhos solteiros, tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "11",
+      "valor" : "11"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "291",
+      "dim_3_t" : "Mãe com, pelo menos, 1 filho solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "1 168",
+      "valor" : "1168"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "292",
+      "dim_3_t" : "Mãe com, pelo menos, 1 filho solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "264",
+      "valor" : "264"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "301",
+      "dim_3_t" : "Mãe com filhos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "906",
+      "valor" : "906"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "302",
+      "dim_3_t" : "Mãe com filhos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "112",
+      "valor" : "112"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "311",
+      "dim_3_t" : "Avós com, pelo menos, 1 neto solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "83",
+      "valor" : "83"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "312",
+      "dim_3_t" : "Avós com, pelo menos, 1 neto solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "7",
+      "valor" : "7"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "321",
+      "dim_3_t" : "Avós com netos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "8",
+      "valor" : "8"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "322",
+      "dim_3_t" : "Avós com netos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "331",
+      "dim_3_t" : "Avô com, pelo menos, 1 neto solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "7",
+      "valor" : "7"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "332",
+      "dim_3_t" : "Avô com, pelo menos, 1 neto solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "1",
+      "valor" : "1"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "341",
+      "dim_3_t" : "Avô com netos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "1",
+      "valor" : "1"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "342",
+      "dim_3_t" : "Avô com netos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "351",
+      "dim_3_t" : "Avó com, pelo menos, 1 neto solteiro com menos de 25 anos, sem outras pessoas",
+      "ind_string" : "52",
+      "valor" : "52"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "352",
+      "dim_3_t" : "Avó com, pelo menos, 1 neto solteiro com menos de 25 anos, com outras pessoas",
+      "ind_string" : "2",
+      "valor" : "2"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "361",
+      "dim_3_t" : "Avó com netos solteiros tendo o mais novo 25 ou mais anos, sem outras pessoas",
+      "ind_string" : "9",
+      "valor" : "9"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "362",
+      "dim_3_t" : "Avó com netos solteiros tendo o mais novo 25 ou mais anos, com outras pessoas",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "401",
+      "dim_3_t" : "Familias com dois nucleos sem filhos nos dois nucleos sem outras pessoas",
+      "ind_string" : "218",
+      "valor" : "218"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "402",
+      "dim_3_t" : "Familias com dois nucleos sem filhos nos dois nucleos com outras pessoas",
+      "ind_string" : "13",
+      "valor" : "13"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "411",
+      "dim_3_t" : "Familias com dois nucleos com filhos num dos nucleos sem outras pessoas",
+      "ind_string" : "963",
+      "valor" : "963"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "412",
+      "dim_3_t" : "Familias com dois nucleos com filhos num dos nucleos com outras pessoas",
+      "ind_string" : "75",
+      "valor" : "75"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "421",
+      "dim_3_t" : "Familias com dois nucleos com filhos em ambos os nucleos sem outras pessoas",
+      "ind_string" : "526",
+      "valor" : "526"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "422",
+      "dim_3_t" : "Familias com dois nucleos com filhos em ambos os nucleos com outras pessoas",
+      "ind_string" : "56",
+      "valor" : "56"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "501",
+      "dim_3_t" : "Familias com três nucleos sem outras pessoas",
+      "ind_string" : "44",
+      "valor" : "44"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "502",
+      "dim_3_t" : "Familias com três nucleos com outras pessoas",
+      "ind_string" : "8",
+      "valor" : "8"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "601",
+      "dim_3_t" : "Familias Institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "701",
+      "dim_3_t" : "Individuos sem familia (presentes em alojamentos colectivos)",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "999",
+      "dim_3_t" : "Familia Ficticia (familia exclusivamente com não residentes)",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

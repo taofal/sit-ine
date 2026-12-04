@@ -1,0 +1,48 @@
+[ {
+  "IndicadorCod" : "0004243",
+  "IndicadorDsg" : "Receita de venda de fogos de habitação social (€) por Localização geográfica (NUTS - 2002); Anual - INE, Inquérito à caraterização da habitação social",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0004243&lingua=PT",
+  "DataExtracao" : "2026-12-04T19:55:43.177Z",
+  "DataUltimoAtualizacao" : "2013-07-31",
+  "UltimoPref" : "2012",
+  "Dados" : {
+    "2009" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "56 897",
+      "valor" : "56897"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "164 000",
+      "valor" : "164000"
+    } ],
+    "2011" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "55 671",
+      "valor" : "55671"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "0",
+      "valor" : "0"
+    } ],
+    "2012" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "11 338",
+      "valor" : "11338"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "32 005",
+      "valor" : "32005"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

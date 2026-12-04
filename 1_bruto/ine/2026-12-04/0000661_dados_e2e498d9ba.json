@@ -1,0 +1,100 @@
+[ {
+  "IndicadorCod" : "0000661",
+  "IndicadorDsg" : "Grau de incapacidade atribuído (N.º) à população residente com deficiência por Local de residência (à data dos Censos 2001) e Escalão dos graus de deficiência; Decenal - INE, Recenseamento da população e habitação - Censos 2001",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0000661&lingua=PT",
+  "DataExtracao" : "2026-12-04T19:49:31.856Z",
+  "DataUltimoAtualizacao" : "2007-05-31",
+  "UltimoPref" : "2001",
+  "Dados" : {
+    "2001" : [ {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 917",
+      "valor" : "6917"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Tem grau de deficiência atribuido inferior a 30%",
+      "ind_string" : "730",
+      "valor" : "730"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Tem grau de deficiência atribuido entre 30% e 59%",
+      "ind_string" : "808",
+      "valor" : "808"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Tem grau de deficiência atribuido entre 60% e 80%",
+      "ind_string" : "939",
+      "valor" : "939"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Tem grau de deficiência atribuido superior a 80%",
+      "ind_string" : "783",
+      "valor" : "783"
+    }, {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Sem grau de deficiência atribuído",
+      "ind_string" : "3 657",
+      "valor" : "3657"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "10 428",
+      "valor" : "10428"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Tem grau de deficiência atribuido inferior a 30%",
+      "ind_string" : "976",
+      "valor" : "976"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Tem grau de deficiência atribuido entre 30% e 59%",
+      "ind_string" : "1 013",
+      "valor" : "1013"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Tem grau de deficiência atribuido entre 60% e 80%",
+      "ind_string" : "1 484",
+      "valor" : "1484"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Tem grau de deficiência atribuido superior a 80%",
+      "ind_string" : "1 228",
+      "valor" : "1228"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Sem grau de deficiência atribuído",
+      "ind_string" : "5 727",
+      "valor" : "5727"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

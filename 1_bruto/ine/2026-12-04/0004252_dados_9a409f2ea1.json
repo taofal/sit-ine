@@ -1,0 +1,48 @@
+[ {
+  "IndicadorCod" : "0004252",
+  "IndicadorDsg" : "Encargos fixos com o parque de habitação social (€) por Localização geográfica (NUTS - 2002); Anual - INE, Inquérito à caraterização da habitação social",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0004252&lingua=PT",
+  "DataExtracao" : "2026-12-04T19:55:52.941Z",
+  "DataUltimoAtualizacao" : "2013-07-31",
+  "UltimoPref" : "2012",
+  "Dados" : {
+    "2009" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "19 984",
+      "valor" : "19984"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "136 145",
+      "valor" : "136145"
+    } ],
+    "2011" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "120",
+      "valor" : "120"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "153 010",
+      "valor" : "153010"
+    } ],
+    "2012" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "2 614",
+      "valor" : "2614"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "153 410",
+      "valor" : "153410"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

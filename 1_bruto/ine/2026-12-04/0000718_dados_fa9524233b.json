@@ -1,0 +1,26 @@
+[ {
+  "IndicadorCod" : "0000718",
+  "IndicadorDsg" : "Densidade de edifícios (N.º/ km²) por Localização geográfica (à data dos Censos 2001); Decenal - INE, Recenseamento da população e habitação - Censos 2001",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0000718&lingua=PT",
+  "DataExtracao" : "2026-12-04T19:53:43.074Z",
+  "DataUltimoAtualizacao" : "2007-05-31",
+  "UltimoPref" : "2001",
+  "Dados" : {
+    "2001" : [ {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "159,9",
+      "valor" : "159.9"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "ind_string" : "178,3",
+      "valor" : "178.3"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

@@ -1,0 +1,48 @@
+[ {
+  "IndicadorCod" : "0004242",
+  "IndicadorDsg" : "Receita da cobrança de rendas de habitação social (€) por Localização geográfica (NUTS - 2002); Anual - INE, Inquérito à caraterização da habitação social",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0004242&lingua=PT",
+  "DataExtracao" : "2026-12-04T19:55:32.863Z",
+  "DataUltimoAtualizacao" : "2013-07-31",
+  "UltimoPref" : "2012",
+  "Dados" : {
+    "2009" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "85 500",
+      "valor" : "85500"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "106 982",
+      "valor" : "106982"
+    } ],
+    "2011" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "182 117",
+      "valor" : "182117"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "127 659",
+      "valor" : "127659"
+    } ],
+    "2012" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "684 461",
+      "valor" : "684461"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "125 594",
+      "valor" : "125594"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

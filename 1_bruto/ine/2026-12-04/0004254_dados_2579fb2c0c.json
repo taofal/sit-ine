@@ -1,0 +1,48 @@
+[ {
+  "IndicadorCod" : "0004254",
+  "IndicadorDsg" : "Áreas de reabilitação urbana (N.º) por Localização geográfica (NUTS - 2002); Anual - INE, Inquérito à caraterização da habitação social",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0004254&lingua=PT",
+  "DataExtracao" : "2026-12-04T19:56:12.860Z",
+  "DataUltimoAtualizacao" : "2013-07-31",
+  "UltimoPref" : "2012",
+  "Dados" : {
+    "2009" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "0",
+      "valor" : "0"
+    } ],
+    "2011" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "0",
+      "valor" : "0"
+    } ],
+    "2012" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "2",
+      "valor" : "2"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "0",
+      "valor" : "0"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

@@ -1,0 +1,37 @@
+[ {
+  "IndicadorCod" : "0004236",
+  "IndicadorDsg" : "Casos registados de pedidos de habitação (N.º) por Localização geográfica (NUTS - 2002); Anual - INE, Inquérito à caraterização da habitação social",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0004236&lingua=PT",
+  "DataExtracao" : "2026-12-04T19:54:42.928Z",
+  "DataUltimoAtualizacao" : "2013-07-31",
+  "UltimoPref" : "2011",
+  "Dados" : {
+    "2009" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "460",
+      "valor" : "460"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "73",
+      "valor" : "73"
+    } ],
+    "2011" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "342",
+      "valor" : "342"
+    }, {
+      "geocod" : "1130312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "53",
+      "valor" : "53"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

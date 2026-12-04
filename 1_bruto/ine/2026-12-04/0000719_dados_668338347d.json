@@ -1,0 +1,26 @@
+[ {
+  "IndicadorCod" : "0000719",
+  "IndicadorDsg" : "Índice de envelhecimento (N.º) dos edifícios por Localização geográfica (à data dos Censos 2001); Decenal - INE, Recenseamento da população e habitação - Censos 2001",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0000719&lingua=PT",
+  "DataExtracao" : "2026-12-04T19:53:53.067Z",
+  "DataUltimoAtualizacao" : "2007-05-31",
+  "UltimoPref" : "2001",
+  "Dados" : {
+    "2001" : [ {
+      "geocod" : "0312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "45,1",
+      "valor" : "45.1"
+    }, {
+      "geocod" : "0303",
+      "geodsg" : "Braga",
+      "ind_string" : "54,1",
+      "valor" : "54.1"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

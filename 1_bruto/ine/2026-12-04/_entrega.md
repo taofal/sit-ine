@@ -129,3 +129,126 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0004721** Estabelecimentos de caixas de crédito agrícola mútuo (Série CAE Rev. 3 - N.º) — 99 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
     - `0004721_dados_21b58cb6c9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004721&lang=PT&Dim1=S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012&Dim2=101030308,10103,10102,101020302,101031314,101030312,101020303,101041308,101041312,101,PT
 - **0001685** Taxa de abstenção nas eleições para a Presidência da República (%) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto; FALHAS: S7A2001…S7A2011: orçamento da volta esgotado
+
+## Extração — 2026-12-04 19:56 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0001685** Taxa de abstenção nas eleições para a Presidência da República (%) — 33 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001685_dados_204d694819.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001685&lang=PT&Dim1=S7A2001,S7A2006,S7A2011&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000392** Estabelecimentos hoteleiros (Série 2002-2008 - N.º) — 693 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000392_dados_aed764e63f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000392&lang=PT&Dim1=S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0001842** Dormidas (Série 2002-2008 - N.º) nos estabelecimentos hoteleiros — 693 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001842_dados_15fa02241d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001842&lang=PT&Dim1=S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000390** Estada média (Série 2002-2008 - N.º) nos estabelecimentos hoteleiros — 693 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000390_dados_c9bc230adc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000390&lang=PT&Dim1=S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000391** Taxa líquida de ocupação cama (Série 2006-2008 - %) nos estabelecimentos hoteleiros — 297 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000391_dados_926915df75.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000391&lang=PT&Dim1=S7A2006,S7A2007,S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000393** Capacidade de alojamento (Série 2002-2008 - N.º) nos estabelecimentos hoteleiros — 693 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000393_dados_c8ca4d8875.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000393&lang=PT&Dim1=S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000260** Famílias clássicas (N.º) — 94 valores, 1 ficheiros novos
+    - `0000260_dados_1016442449.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000260&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000262** Índice de envelhecimento (N.º) — 2 valores, 1 ficheiros novos
+    - `0000262_dados_ce82d24601.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000262&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000263** Índice de dependência de idosos (N.º) — 2 valores, 1 ficheiros novos
+    - `0000263_dados_00d7bd1f7e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000263&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000265** Taxa de desemprego (sentido lato) (%) — 2 valores, 1 ficheiros novos
+    - `0000265_dados_cf682863f6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000265&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000533** População residente (N.º) — 132 valores, 1 ficheiros novos
+    - `0000533_dados_2c14a7d872.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000533&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000534** População residente (N.º) — 42 valores, 1 ficheiros novos
+    - `0000534_dados_ceefe9151b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000534&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000535** População residente (N.º) — 78 valores, 1 ficheiros novos
+    - `0000535_dados_a7bb918a4c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000535&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000657** Proporção de viúvos (%) na população residente — 2 valores, 1 ficheiros novos
+    - `0000657_dados_ae55ca3ed5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000657&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000658** Proporção de casados sem registo (%) na população residente casada — 2 valores, 1 ficheiros novos
+    - `0000658_dados_821013c123.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000658&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000659** Proporção dos divorciados (%) na população residente — 2 valores, 1 ficheiros novos
+    - `0000659_dados_3be7401bd2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000659&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000660** Taxa de deficiência (%) da população residente — 2 valores, 1 ficheiros novos
+    - `0000660_dados_d81571159d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000660&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000661** Grau de incapacidade atribuído (N.º) à população residente com deficiência — 12 valores, 1 ficheiros novos
+    - `0000661_dados_e2e498d9ba.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000661&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000662** Proporção da população residente com pelo menos o 3º ciclo do ensino básico completo (%) — 2 valores, 1 ficheiros novos
+    - `0000662_dados_b2e5d761cd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000662&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000663** Taxa de variação da população residente (1991 - 2001) (%) — 2 valores, 1 ficheiros novos
+    - `0000663_dados_31b69e2ee5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000663&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000664** Índice de dependência de jovens (N.º) — 2 valores, 1 ficheiros novos
+    - `0000664_dados_5a1d9f1b4a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000664&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000666** Proporção da população residente que entra na unidade territorial (movimentos pendulares) (%) — 2 valores, 1 ficheiros novos
+    - `0000666_dados_9b8e3a72dd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000666&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000667** Proporção da população residente que sai da unidade territorial (movimentos pendulares) (%) — 2 valores, 1 ficheiros novos
+    - `0000667_dados_949101cb44.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000667&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000670** População empregada (N.º) — 36 valores, 1 ficheiros novos
+    - `0000670_dados_e4bb6727a2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000670&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000671** Proporção de população empregada por conta de outrem (%) — 2 valores, 1 ficheiros novos
+    - `0000671_dados_02680ab2ad.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000671&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000672** População empregada (N.º) — 16 valores, 1 ficheiros novos
+    - `0000672_dados_b4489fd10a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000672&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000673** Taxa de variação das famílias clássicas (1991 - 2001) (%) — 2 valores, 1 ficheiros novos
+    - `0000673_dados_cf1e2c472a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000673&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000674** Proporção de famílias clássicas unipessoais (%) — 2 valores, 1 ficheiros novos
+    - `0000674_dados_8d47d11d31.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000674&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000675** Proporção de núcleos familiares monoparentais (%) — 2 valores, 1 ficheiros novos
+    - `0000675_dados_d2fe00c293.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000675&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000676** Famílias clássicas (N.º) — 28 valores, 1 ficheiros novos
+    - `0000676_dados_6ac0b139d2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000676&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000677** Alojamentos familiares de residência habitual (N.º) — 10 valores, 1 ficheiros novos
+    - `0000677_dados_9d45daa363.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000677&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000678** População residente em lugares com 2000 ou mais habitantes (N.º) — 2 valores, 1 ficheiros novos
+    - `0000678_dados_49145f79c5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000678&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000679** Índice de diversificação social (N.º) — 2 valores, 1 ficheiros novos
+    - `0000679_dados_e27ac49212.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000679&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000680** Proporção da população residente com 65 ou mais anos de idade (%) — 2 valores, 1 ficheiros novos
+    - `0000680_dados_68d4d77a8a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000680&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000681** Taxa de atração total (%) — 2 valores, 1 ficheiros novos
+    - `0000681_dados_441659aff9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000681&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000682** Taxa de repulsão interna (%) — 2 valores, 1 ficheiros novos
+    - `0000682_dados_029501d85c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000682&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000684** Meio de transporte mais utilizado nos movimentos pendulares (N.º) — 22 valores, 1 ficheiros novos
+    - `0000684_dados_df57df0e21.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000684&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000685** Duração dos movimentos pendulares (min) — 16 valores, 1 ficheiros novos
+    - `0000685_dados_9b05930b00.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000685&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000714** Proporção de núcleos reconstituídos (%) — 2 valores, 1 ficheiros novos
+    - `0000714_dados_a758b31dab.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000714&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000715** Taxa de variação dos alojamentos (1991 - 2001) (%) — 2 valores, 1 ficheiros novos
+    - `0000715_dados_224c53b8a4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000715&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000716** Densidade de alojamentos (N.º/ km²) — 2 valores, 1 ficheiros novos
+    - `0000716_dados_72ff7d469e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000716&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000717** Taxa de variação dos edifícios (1991 - 2001) (%) — 2 valores, 1 ficheiros novos
+    - `0000717_dados_f6506a47ea.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000717&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000718** Densidade de edifícios (N.º/ km²) — 2 valores, 1 ficheiros novos
+    - `0000718_dados_fa9524233b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000718&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0000719** Índice de envelhecimento (N.º) dos edifícios — 2 valores, 1 ficheiros novos
+    - `0000719_dados_668338347d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000719&lang=PT&Dim1=S7A2001&Dim2=0312,0303
+- **0002693** Taxa quinquenal de mortalidade neonatal (‰) — 2 valores, 1 ficheiros novos
+    - `0002693_dados_7ceb41a74a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0002693&lang=PT&Dim1=S11A19972001&Dim2=101030312,101020303
+- **0004231** Edifícios de habitação social objecto de obras de conservação (N.º) — 6 valores, 1 ficheiros novos
+    - `0004231_dados_a00efe167f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004231&lang=PT&Dim1=S7A2009,S7A2011,S7A2012&Dim2=1130312,1120303
+- **0004232** Fogos de habitação social (N.º) — 32 valores, 1 ficheiros novos
+    - `0004232_dados_3c5bad77e1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004232&lang=PT&Dim1=S7A2009,S7A2011&Dim2=1130312,1120303
+- **0004234** Fogos de habitação social reabilitados (N.º) — 6 valores, 1 ficheiros novos
+    - `0004234_dados_a39ddfaf40.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004234&lang=PT&Dim1=S7A2009,S7A2011,S7A2012&Dim2=1130312,1120303
+- **0004236** Casos registados de pedidos de habitação (N.º) — 4 valores, 1 ficheiros novos
+    - `0004236_dados_13c9edca47.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004236&lang=PT&Dim1=S7A2009,S7A2011&Dim2=1130312,1120303
+- **0004238** Famílias realojadas ao abrigo de programas públicos de realojamento (N.º) — 6 valores, 1 ficheiros novos
+    - `0004238_dados_66de26f111.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004238&lang=PT&Dim1=S7A2009,S7A2011,S7A2012&Dim2=1130312,1120303
+- **0004239** Contratos de arrendamento de habitação social existentes (N.º) — 16 valores, 1 ficheiros novos
+    - `0004239_dados_f8311c3e4c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004239&lang=PT&Dim1=S7A2009,S7A2011&Dim2=1130312,1120303
+- **0004240** Contratos de arrendamento de habitação social efetuados (N.º) — 16 valores, 1 ficheiros novos
+    - `0004240_dados_bce02efd86.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004240&lang=PT&Dim1=S7A2009,S7A2011&Dim2=1130312,1120303
+- **0004241** Receita prevista de rendas de habitação social (€) — 6 valores, 1 ficheiros novos
+    - `0004241_dados_f8c0a87779.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004241&lang=PT&Dim1=S7A2009,S7A2011,S7A2012&Dim2=1130312,1120303
+- **0004242** Receita da cobrança de rendas de habitação social (€) — 6 valores, 1 ficheiros novos
+    - `0004242_dados_92ccb638db.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004242&lang=PT&Dim1=S7A2009,S7A2011,S7A2012&Dim2=1130312,1120303
+- **0004243** Receita de venda de fogos de habitação social (€) — 6 valores, 1 ficheiros novos
+    - `0004243_dados_9558390059.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004243&lang=PT&Dim1=S7A2009,S7A2011,S7A2012&Dim2=1130312,1120303
+- **0004252** Encargos fixos com o parque de habitação social (€) — 6 valores, 1 ficheiros novos
+    - `0004252_dados_9a409f2ea1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004252&lang=PT&Dim1=S7A2009,S7A2011,S7A2012&Dim2=1130312,1120303
+- **0004253** Áreas críticas de recuperação e reconversão urbanística (N.º) — 18 valores, 1 ficheiros novos
+    - `0004253_dados_7d7aa16e42.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004253&lang=PT&Dim1=S7A2009,S7A2011,S7A2012&Dim2=1130312,1120303
+- **0004254** Áreas de reabilitação urbana (N.º) — 6 valores, 1 ficheiros novos
+    - `0004254_dados_2579fb2c0c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004254&lang=PT&Dim1=S7A2009,S7A2011,S7A2012&Dim2=1130312,1120303
+- **0004255** Sociedades de reabilitação urbana (N.º) — 6 valores, 1 ficheiros novos
+    - `0004255_dados_8733dd3527.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004255&lang=PT&Dim1=S7A2009,S7A2011,S7A2012&Dim2=1130312,1120303
+- **0004258** Municípios com linhas ou programas municipais de financiamento (N.º) — 0 valores, 0 ficheiros novos; FALHAS: S7A2009…S7A2012: orçamento da volta esgotado
