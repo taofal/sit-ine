@@ -1,0 +1,37 @@
+[ {
+  "IndicadorCod" : "0014613",
+  "IndicadorDsg" : "Territórios artificializados per capita (m2/ hab. - COS - Série 2) por Localização geográfica (NUTS - 2024); Não periódica - INE, Estatísticas de Uso e Ocupação do Solo, com base na Carta de Uso e Ocupação do Solo (COS - Série 2) produzida pelo Ministério do Ambiente - Direção-Geral do Território",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0014613&lingua=PT",
+  "DataExtracao" : "2026-12-05T02:34:12.185Z",
+  "DataUltimoAtualizacao" : "2026-07-31",
+  "UltimoPref" : "2023",
+  "Dados" : {
+    "2018" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "303,3",
+      "valor" : "303.3"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "454,3",
+      "valor" : "454.3"
+    } ],
+    "2023" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "279,0",
+      "valor" : "279"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "441,8",
+      "valor" : "441.8"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

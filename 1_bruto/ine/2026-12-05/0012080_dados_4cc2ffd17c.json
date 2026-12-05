@@ -1,0 +1,4613 @@
+[ {
+  "IndicadorCod" : "0012080",
+  "IndicadorDsg" : "Despesas em ambiente dos municípios por 1000 habitantes (€/ hab.) por Localização geográfica (NUTS - 2024) e Domínios de ambiente; Anual - INE, Estatísticas dos municípios em ambiente - série longa",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0012080&lingua=PT",
+  "DataExtracao" : "2026-12-05T02:32:31.097Z",
+  "DataUltimoAtualizacao" : "2025-10-31",
+  "UltimoPref" : "2024",
+  "Dados" : {
+    "1993" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "1 082",
+      "valor" : "1082"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "1 668",
+      "valor" : "1668"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "3 838",
+      "valor" : "3838"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "5 020",
+      "valor" : "5020"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "6 227",
+      "valor" : "6227"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 587",
+      "valor" : "6587"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "17 008",
+      "valor" : "17008"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "28 256",
+      "valor" : "28256"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "1994" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "586",
+      "valor" : "586"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "3 091",
+      "valor" : "3091"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "4 052",
+      "valor" : "4052"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 729",
+      "valor" : "7729"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "13 335",
+      "valor" : "13335"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "22 479",
+      "valor" : "22479"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "35 814",
+      "valor" : "35814"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "1995" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "173",
+      "valor" : "173"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "644",
+      "valor" : "644"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "1 164",
+      "valor" : "1164"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "2 499",
+      "valor" : "2499"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "4 026",
+      "valor" : "4026"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "8 333",
+      "valor" : "8333"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "16 784",
+      "valor" : "16784"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "44 573",
+      "valor" : "44573"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "61 530",
+      "valor" : "61530"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "1996" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "476",
+      "valor" : "476"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "799",
+      "valor" : "799"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "7 870",
+      "valor" : "7870"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "17 569",
+      "valor" : "17569"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "23 290",
+      "valor" : "23290"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "26 238",
+      "valor" : "26238"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "28 768",
+      "valor" : "28768"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "52 534",
+      "valor" : "52534"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "1997" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "167",
+      "valor" : "167"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "1 695",
+      "valor" : "1695"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "8 491",
+      "valor" : "8491"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "10 931",
+      "valor" : "10931"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "17 767",
+      "valor" : "17767"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "20 805",
+      "valor" : "20805"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "21 117",
+      "valor" : "21117"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "38 739",
+      "valor" : "38739"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "1998" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "273",
+      "valor" : "273"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "6 363",
+      "valor" : "6363"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "7 729",
+      "valor" : "7729"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "14 365",
+      "valor" : "14365"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "1999" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "401",
+      "valor" : "401"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "1 527",
+      "valor" : "1527"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "1 761",
+      "valor" : "1761"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "6 397",
+      "valor" : "6397"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "10 388",
+      "valor" : "10388"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "11 881",
+      "valor" : "11881"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "12 550",
+      "valor" : "12550"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "25 328",
+      "valor" : "25328"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "45 132",
+      "valor" : "45132"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2000" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "448",
+      "valor" : "448"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "6 260",
+      "valor" : "6260"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "7 951",
+      "valor" : "7951"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "10 655",
+      "valor" : "10655"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "15 323",
+      "valor" : "15323"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "18 606",
+      "valor" : "18606"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 031",
+      "valor" : "22031"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2001" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "12",
+      "valor" : "12"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "438",
+      "valor" : "438"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "7 260",
+      "valor" : "7260"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 272",
+      "valor" : "7272"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "11 401",
+      "valor" : "11401"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "17 423",
+      "valor" : "17423"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "29 262",
+      "valor" : "29262"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2002" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "59",
+      "valor" : "59"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "422",
+      "valor" : "422"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "7 154",
+      "valor" : "7154"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 214",
+      "valor" : "7214"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "9 597",
+      "valor" : "9597"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "16 594",
+      "valor" : "16594"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "26 614",
+      "valor" : "26614"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2003" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "36",
+      "valor" : "36"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "429",
+      "valor" : "429"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "7 063",
+      "valor" : "7063"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 099",
+      "valor" : "7099"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "13 205",
+      "valor" : "13205"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "17 119",
+      "valor" : "17119"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "30 752",
+      "valor" : "30752"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2004" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "467",
+      "valor" : "467"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "3 464",
+      "valor" : "3464"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 464",
+      "valor" : "3464"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "15 017",
+      "valor" : "15017"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "19 663",
+      "valor" : "19663"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "35 148",
+      "valor" : "35148"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2005" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "517",
+      "valor" : "517"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "517",
+      "valor" : "517"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "1 832",
+      "valor" : "1832"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "17 854",
+      "valor" : "17854"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "20 523",
+      "valor" : "20523"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 209",
+      "valor" : "40209"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2006" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "587",
+      "valor" : "587"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "2 486",
+      "valor" : "2486"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "8 116",
+      "valor" : "8116"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "8 116",
+      "valor" : "8116"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "25 751",
+      "valor" : "25751"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "28 825",
+      "valor" : "28825"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2007" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "512",
+      "valor" : "512"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "9 712",
+      "valor" : "9712"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "16 145",
+      "valor" : "16145"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "21 468",
+      "valor" : "21468"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "21 980",
+      "valor" : "21980"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "25 857",
+      "valor" : "25857"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2008" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "526",
+      "valor" : "526"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "10 394",
+      "valor" : "10394"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "16 337",
+      "valor" : "16337"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "26 732",
+      "valor" : "26732"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "38 911",
+      "valor" : "38911"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "39 438",
+      "valor" : "39438"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2009" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "2 202",
+      "valor" : "2202"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "14 640",
+      "valor" : "14640"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "19 143",
+      "valor" : "19143"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "21 622",
+      "valor" : "21622"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "23 825",
+      "valor" : "23825"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "33 784",
+      "valor" : "33784"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2010" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "10 330",
+      "valor" : "10330"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "16 640",
+      "valor" : "16640"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "26 970",
+      "valor" : "26970"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "28 522",
+      "valor" : "28522"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "28 522",
+      "valor" : "28522"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2011" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "337",
+      "valor" : "337"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "9 046",
+      "valor" : "9046"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "9 046",
+      "valor" : "9046"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "30 635",
+      "valor" : "30635"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "30 972",
+      "valor" : "30972"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2012" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "324",
+      "valor" : "324"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "10 218",
+      "valor" : "10218"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "10 218",
+      "valor" : "10218"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "29 975",
+      "valor" : "29975"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "32 659",
+      "valor" : "32659"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "62 958",
+      "valor" : "62958"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2013" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "742",
+      "valor" : "742"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "10 664",
+      "valor" : "10664"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "10 664",
+      "valor" : "10664"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "29 723",
+      "valor" : "29723"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "33 653",
+      "valor" : "33653"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "64 118",
+      "valor" : "64118"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2014" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "380",
+      "valor" : "380"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "5 412",
+      "valor" : "5412"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "10 307",
+      "valor" : "10307"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "10 307",
+      "valor" : "10307"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "31 122",
+      "valor" : "31122"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "45 509",
+      "valor" : "45509"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "82 423",
+      "valor" : "82423"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2015" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "8",
+      "valor" : "8"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "434",
+      "valor" : "434"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "4 944",
+      "valor" : "4944"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "9 983",
+      "valor" : "9983"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "9 991",
+      "valor" : "9991"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "32 462",
+      "valor" : "32462"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "44 128",
+      "valor" : "44128"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "81 968",
+      "valor" : "81968"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2016" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "549",
+      "valor" : "549"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "5 275",
+      "valor" : "5275"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "11 051",
+      "valor" : "11051"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "11 051",
+      "valor" : "11051"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "32 959",
+      "valor" : "32959"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "42 042",
+      "valor" : "42042"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "80 825",
+      "valor" : "80825"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2017" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "458",
+      "valor" : "458"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "5 103",
+      "valor" : "5103"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "10 921",
+      "valor" : "10921"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "10 921",
+      "valor" : "10921"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "35 178",
+      "valor" : "35178"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "47 098",
+      "valor" : "47098"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "87 837",
+      "valor" : "87837"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2018" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "876",
+      "valor" : "876"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "5 576",
+      "valor" : "5576"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "9 239",
+      "valor" : "9239"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "9 239",
+      "valor" : "9239"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "33 699",
+      "valor" : "33699"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "49 679",
+      "valor" : "49679"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "89 830",
+      "valor" : "89830"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2019" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "111",
+      "valor" : "111"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "5 810",
+      "valor" : "5810"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "9 519",
+      "valor" : "9519"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "9 519",
+      "valor" : "9519"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "34 443",
+      "valor" : "34443"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "52 933",
+      "valor" : "52933"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "93 297",
+      "valor" : "93297"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2020" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "48",
+      "valor" : "48"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "259",
+      "valor" : "259"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "5 793",
+      "valor" : "5793"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "11 707",
+      "valor" : "11707"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "11 707",
+      "valor" : "11707"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "37 200",
+      "valor" : "37200"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "55 811",
+      "valor" : "55811"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "99 111",
+      "valor" : "99111"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2021" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "253",
+      "valor" : "253"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "1 170",
+      "valor" : "1170"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "1 334",
+      "valor" : "1334"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 334",
+      "valor" : "1334"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "10 021",
+      "valor" : "10021"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "38 734",
+      "valor" : "38734"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "54 951",
+      "valor" : "54951"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "105 129",
+      "valor" : "105129"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2022" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "229",
+      "valor" : "229"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "263",
+      "valor" : "263"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "10 703",
+      "valor" : "10703"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "14 568",
+      "valor" : "14568"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "14 568",
+      "valor" : "14568"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "47 964",
+      "valor" : "47964"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "57 270",
+      "valor" : "57270"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "116 429",
+      "valor" : "116429"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2023" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "182",
+      "valor" : "182"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "241",
+      "valor" : "241"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "10 369",
+      "valor" : "10369"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "15 276",
+      "valor" : "15276"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "15 276",
+      "valor" : "15276"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "52 522",
+      "valor" : "52522"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "ind_string" : "62 600",
+      "valor" : "62600"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "125 914",
+      "valor" : "125914"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2024" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Protecção e recuperação dos solos, de águas subterrâneas e superficiais",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "5",
+      "dim_3_t" : "Protecção contra ruídos e vibrações",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "8",
+      "dim_3_t" : "Investigação e desenvolvimento",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "9",
+      "dim_3_t" : "Outras atividades de proteção do ambiente",
+      "ind_string" : "169",
+      "valor" : "169"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Protecção da qualidade do ar e clima",
+      "ind_string" : "2 071",
+      "valor" : "2071"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "10 569",
+      "valor" : "10569"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "//",
+      "sinal_conv_desc" : "Dado preliminar",
+      "ind_string" : "19 850 //",
+      "valor" : "19850"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "6",
+      "dim_3_t" : "Protecção da biodiversidade e paisagem",
+      "ind_string" : "19 850",
+      "valor" : "19850"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Gestão de resíduos",
+      "ind_string" : "67 484",
+      "valor" : "67484"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "//",
+      "sinal_conv_desc" : "Dado preliminar",
+      "ind_string" : "80 293 //",
+      "valor" : "80293"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Gestão de águas residuais",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "7",
+      "dim_3_t" : "Protecção contra radiações",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

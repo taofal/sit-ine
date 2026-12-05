@@ -1,0 +1,37 @@
+[ {
+  "IndicadorCod" : "0014799",
+  "IndicadorDsg" : "Superfície terrestre (km² - COS - Série 2) das unidades territoriais por Localização geográfica (NUTS - 2024); Não periódica - INE, Estatísticas de Uso e Ocupação do Solo, com base na Carta de Uso e Ocupação do Solo (COS - Série 2) produzida pelo Ministério do Ambiente - Direção-Geral do Território",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0014799&lingua=PT",
+  "DataExtracao" : "2026-12-05T02:34:22.452Z",
+  "DataUltimoAtualizacao" : "2026-07-31",
+  "UltimoPref" : "2023",
+  "Dados" : {
+    "2018" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "182,51",
+      "valor" : "182.51"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "201,16",
+      "valor" : "201.16"
+    } ],
+    "2023" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "182,51",
+      "valor" : "182.51"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "201,16",
+      "valor" : "201.16"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

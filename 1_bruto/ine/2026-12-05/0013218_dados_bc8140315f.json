@@ -1,0 +1,48 @@
+[ {
+  "IndicadorCod" : "0013218",
+  "IndicadorDsg" : "Freguesias (N.º) por Localização geográfica (NUTS - 2024); Anual - INE, Sistema integrado de nomenclaturas estatísticas",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0013218&lingua=PT",
+  "DataExtracao" : "2026-12-05T02:33:42.188Z",
+  "DataUltimoAtualizacao" : "2026-07-31",
+  "UltimoPref" : "2025",
+  "Dados" : {
+    "2023" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "34",
+      "valor" : "34"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "37",
+      "valor" : "37"
+    } ],
+    "2024" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "34",
+      "valor" : "34"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "37",
+      "valor" : "37"
+    } ],
+    "2025" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "ind_string" : "37",
+      "valor" : "37"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "ind_string" : "39",
+      "valor" : "39"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]
