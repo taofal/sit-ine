@@ -1,0 +1,4646 @@
+[ {
+  "IndicadorCod" : "0008603",
+  "IndicadorDsg" : "Leite recolhido (t) por Local de origem (NUTS - 2013) e Tipo de leite (Recolhido); Anual - INE, Inquérito anual à recolha, tratamento e transformação do leite",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0008603&lingua=PT",
+  "DataExtracao" : "2026-12-06T12:14:49.748Z",
+  "DataUltimoAtualizacao" : "2026-09-29",
+  "UltimoPref" : "2025",
+  "Dados" : {
+    "2003" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 820 179",
+      "valor" : "1820179"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "20 287",
+      "valor" : "20287"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "9 473",
+      "valor" : "9473"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 849 939",
+      "valor" : "1849939"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "680 029",
+      "valor" : "680029"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "857",
+      "valor" : "857"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "625",
+      "valor" : "625"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "681 511",
+      "valor" : "681511"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "187 172",
+      "valor" : "187172"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "187 172",
+      "valor" : "187172"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "65 656",
+      "valor" : "65656"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "58",
+      "valor" : "58"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "186",
+      "valor" : "186"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "65 901",
+      "valor" : "65901"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "301 344",
+      "valor" : "301344"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "23",
+      "valor" : "23"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "301 367",
+      "valor" : "301367"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "146 736",
+      "valor" : "146736"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "146 736",
+      "valor" : "146736"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "20 307",
+      "valor" : "20307"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "20 307",
+      "valor" : "20307"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "11 652",
+      "valor" : "11652"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "11 652",
+      "valor" : "11652"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "48 637",
+      "valor" : "48637"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "29",
+      "valor" : "29"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "48 666",
+      "valor" : "48666"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "12 034",
+      "valor" : "12034"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "12 034",
+      "valor" : "12034"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 017",
+      "valor" : "1017"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 017",
+      "valor" : "1017"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "28 318",
+      "valor" : "28318"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "28 318",
+      "valor" : "28318"
+    } ],
+    "2004" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 872 879",
+      "valor" : "1872879"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "20 232",
+      "valor" : "20232"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "10 069",
+      "valor" : "10069"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 903 180",
+      "valor" : "1903180"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "722 086",
+      "valor" : "722086"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "1 043",
+      "valor" : "1043"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "559",
+      "valor" : "559"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "723 688",
+      "valor" : "723688"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "202 544",
+      "valor" : "202544"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "202 544",
+      "valor" : "202544"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "70 852",
+      "valor" : "70852"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "37",
+      "valor" : "37"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "169",
+      "valor" : "169"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "71 058",
+      "valor" : "71058"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "320 276",
+      "valor" : "320276"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "18",
+      "valor" : "18"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "320 294",
+      "valor" : "320294"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "159 811",
+      "valor" : "159811"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "159 811",
+      "valor" : "159811"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "20 974",
+      "valor" : "20974"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "20 974",
+      "valor" : "20974"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "12 154",
+      "valor" : "12154"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "12 154",
+      "valor" : "12154"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "54 054",
+      "valor" : "54054"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "33",
+      "valor" : "33"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "54 088",
+      "valor" : "54088"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "13 702",
+      "valor" : "13702"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "13 702",
+      "valor" : "13702"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "771",
+      "valor" : "771"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "771",
+      "valor" : "771"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "29 826",
+      "valor" : "29826"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "29 826",
+      "valor" : "29826"
+    } ],
+    "2005" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 920 643",
+      "valor" : "1920643"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "22 121",
+      "valor" : "22121"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "11 668",
+      "valor" : "11668"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 954 432",
+      "valor" : "1954432"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "750 059",
+      "valor" : "750059"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "736",
+      "valor" : "736"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "621",
+      "valor" : "621"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "751 416",
+      "valor" : "751416"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "211 462",
+      "valor" : "211462"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "12",
+      "valor" : "12"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "211 474",
+      "valor" : "211474"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "74 038",
+      "valor" : "74038"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "36",
+      "valor" : "36"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "206",
+      "valor" : "206"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "74 280",
+      "valor" : "74280"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "333 835",
+      "valor" : "333835"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "16",
+      "valor" : "16"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "333 851",
+      "valor" : "333851"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "166 399",
+      "valor" : "166399"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "166 399",
+      "valor" : "166399"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "21 840",
+      "valor" : "21840"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "12",
+      "valor" : "12"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "21 853",
+      "valor" : "21853"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "11 763",
+      "valor" : "11763"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "11 763",
+      "valor" : "11763"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "57 910",
+      "valor" : "57910"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "39",
+      "valor" : "39"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "57 949",
+      "valor" : "57949"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "14 179",
+      "valor" : "14179"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "14 179",
+      "valor" : "14179"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "776",
+      "valor" : "776"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "776",
+      "valor" : "776"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "30 997",
+      "valor" : "30997"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "30 997",
+      "valor" : "30997"
+    } ],
+    "2006" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 850 836",
+      "valor" : "1850836"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "26 007",
+      "valor" : "26007"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "12 704",
+      "valor" : "12704"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 889 547",
+      "valor" : "1889547"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "715 851",
+      "valor" : "715851"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "648",
+      "valor" : "648"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "815",
+      "valor" : "815"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "717 314",
+      "valor" : "717314"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "203 287",
+      "valor" : "203287"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "7",
+      "valor" : "7"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "203 294",
+      "valor" : "203294"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "72 056",
+      "valor" : "72056"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "31",
+      "valor" : "31"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "211",
+      "valor" : "211"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "72 298",
+      "valor" : "72298"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "319 936",
+      "valor" : "319936"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "22",
+      "valor" : "22"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "319 958",
+      "valor" : "319958"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "159 406",
+      "valor" : "159406"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "159 406",
+      "valor" : "159406"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "21 588",
+      "valor" : "21588"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "7",
+      "valor" : "7"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "21 595",
+      "valor" : "21595"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "11 515",
+      "valor" : "11515"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "11 515",
+      "valor" : "11515"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "55 610",
+      "valor" : "55610"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "59",
+      "valor" : "59"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "55 668",
+      "valor" : "55668"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "13 826",
+      "valor" : "13826"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "13 826",
+      "valor" : "13826"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "30 027",
+      "valor" : "30027"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "30 027",
+      "valor" : "30027"
+    } ],
+    "2007" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 837 192",
+      "valor" : "1837192"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "23 212",
+      "valor" : "23212"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "12 015",
+      "valor" : "12015"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 872 419",
+      "valor" : "1872419"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "713 881",
+      "valor" : "713881"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "832",
+      "valor" : "832"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "806",
+      "valor" : "806"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "715 519",
+      "valor" : "715519"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "202 187",
+      "valor" : "202187"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "36",
+      "valor" : "36"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "202 223",
+      "valor" : "202223"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "73 021",
+      "valor" : "73021"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "31",
+      "valor" : "31"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "55",
+      "valor" : "55"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "73 108",
+      "valor" : "73108"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "320 354",
+      "valor" : "320354"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "129",
+      "valor" : "129"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "320 483",
+      "valor" : "320483"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "158 878",
+      "valor" : "158878"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "36",
+      "valor" : "36"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "158 913",
+      "valor" : "158913"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "20 705",
+      "valor" : "20705"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "20 705",
+      "valor" : "20705"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "11 482",
+      "valor" : "11482"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "11 482",
+      "valor" : "11482"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "57 075",
+      "valor" : "57075"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "55",
+      "valor" : "55"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "57 130",
+      "valor" : "57130"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "14 265",
+      "valor" : "14265"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "14 265",
+      "valor" : "14265"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "29 293",
+      "valor" : "29293"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "29 293",
+      "valor" : "29293"
+    } ],
+    "2008" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 886 225",
+      "valor" : "1886225"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "22 017",
+      "valor" : "22017"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "10 826",
+      "valor" : "10826"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 919 068",
+      "valor" : "1919068"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "733 050",
+      "valor" : "733050"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "2 139",
+      "valor" : "2139"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "916",
+      "valor" : "916"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "736 105",
+      "valor" : "736105"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "210 907",
+      "valor" : "210907"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "54",
+      "valor" : "54"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "210 960",
+      "valor" : "210960"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "74 479",
+      "valor" : "74479"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "63",
+      "valor" : "63"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "74 541",
+      "valor" : "74541"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "331 446",
+      "valor" : "331446"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "186",
+      "valor" : "186"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "331 632",
+      "valor" : "331632"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "166 642",
+      "valor" : "166642"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "54",
+      "valor" : "54"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "166 696",
+      "valor" : "166696"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "20 959",
+      "valor" : "20959"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "20 959",
+      "valor" : "20959"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "11 540",
+      "valor" : "11540"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "11 540",
+      "valor" : "11540"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "58 657",
+      "valor" : "58657"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "63",
+      "valor" : "63"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "58 719",
+      "valor" : "58719"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "14 130",
+      "valor" : "14130"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "14 130",
+      "valor" : "14130"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "30 017",
+      "valor" : "30017"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "30 017",
+      "valor" : "30017"
+    } ],
+    "2009" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 867 635",
+      "valor" : "1867635"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "21 190",
+      "valor" : "21190"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "11 683",
+      "valor" : "11683"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 900 508",
+      "valor" : "1900508"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "713 986",
+      "valor" : "713986"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "960",
+      "valor" : "960"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "1 797",
+      "valor" : "1797"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "716 743",
+      "valor" : "716743"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "205 239",
+      "valor" : "205239"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "2",
+      "valor" : "2"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "131",
+      "valor" : "131"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "205 371",
+      "valor" : "205371"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "69 050",
+      "valor" : "69050"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "50",
+      "valor" : "50"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "69 100",
+      "valor" : "69100"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "329 881",
+      "valor" : "329881"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "24",
+      "valor" : "24"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "205",
+      "valor" : "205"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "330 111",
+      "valor" : "330111"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "162 501",
+      "valor" : "162501"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "2",
+      "valor" : "2"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "54",
+      "valor" : "54"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "162 556",
+      "valor" : "162556"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "20 208",
+      "valor" : "20208"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "49",
+      "valor" : "49"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "20 257",
+      "valor" : "20257"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "11 417",
+      "valor" : "11417"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "11 417",
+      "valor" : "11417"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "53 519",
+      "valor" : "53519"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "50",
+      "valor" : "50"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "53 569",
+      "valor" : "53569"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "13 933",
+      "valor" : "13933"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "13 933",
+      "valor" : "13933"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "29 440",
+      "valor" : "29440"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "29 440",
+      "valor" : "29440"
+    } ],
+    "2010" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 828 843",
+      "valor" : "1828843"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "23 347",
+      "valor" : "23347"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "12 196",
+      "valor" : "12196"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 864 386",
+      "valor" : "1864386"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "698 412",
+      "valor" : "698412"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "698",
+      "valor" : "698"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "1 017",
+      "valor" : "1017"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "700 127",
+      "valor" : "700127"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "202 000",
+      "valor" : "202000"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "173",
+      "valor" : "173"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "202 173",
+      "valor" : "202173"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "64 894",
+      "valor" : "64894"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "42",
+      "valor" : "42"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "64 936",
+      "valor" : "64936"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "328 289",
+      "valor" : "328289"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "32",
+      "valor" : "32"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "215",
+      "valor" : "215"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "328 535",
+      "valor" : "328535"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "159 815",
+      "valor" : "159815"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "54",
+      "valor" : "54"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "159 869",
+      "valor" : "159869"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "20 223",
+      "valor" : "20223"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "11",
+      "valor" : "11"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "20 233",
+      "valor" : "20233"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "11 165",
+      "valor" : "11165"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "11 165",
+      "valor" : "11165"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "49 558",
+      "valor" : "49558"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "42",
+      "valor" : "42"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "49 600",
+      "valor" : "49600"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "13 399",
+      "valor" : "13399"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "13 399",
+      "valor" : "13399"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "29 582",
+      "valor" : "29582"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "29 582",
+      "valor" : "29582"
+    } ],
+    "2011" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 841 791",
+      "valor" : "1841791"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "21 673",
+      "valor" : "21673"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "13 456",
+      "valor" : "13456"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 876 920",
+      "valor" : "1876920"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "710 211",
+      "valor" : "710211"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "582",
+      "valor" : "582"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "1 723",
+      "valor" : "1723"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "712 515",
+      "valor" : "712515"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "207 392",
+      "valor" : "207392"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "78",
+      "valor" : "78"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "207 471",
+      "valor" : "207471"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "66 667",
+      "valor" : "66667"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "13",
+      "valor" : "13"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "66 680",
+      "valor" : "66680"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "337 627",
+      "valor" : "337627"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "60",
+      "valor" : "60"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "337 687",
+      "valor" : "337687"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "165 999",
+      "valor" : "165999"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "5",
+      "valor" : "5"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "166 004",
+      "valor" : "166004"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "19 780",
+      "valor" : "19780"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "19 780",
+      "valor" : "19780"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "11 388",
+      "valor" : "11388"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "11 388",
+      "valor" : "11388"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "50 844",
+      "valor" : "50844"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "13",
+      "valor" : "13"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "50 857",
+      "valor" : "50857"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "13 464",
+      "valor" : "13464"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "13 464",
+      "valor" : "13464"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "29 700",
+      "valor" : "29700"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "29 700",
+      "valor" : "29700"
+    } ],
+    "2012" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 861 404",
+      "valor" : "1861404"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "24 287",
+      "valor" : "24287"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "12 735",
+      "valor" : "12735"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 898 426",
+      "valor" : "1898426"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "710 990",
+      "valor" : "710990"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "1 143",
+      "valor" : "1143"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "741",
+      "valor" : "741"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "712 873",
+      "valor" : "712873"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "208 325",
+      "valor" : "208325"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "49",
+      "valor" : "49"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "208 373",
+      "valor" : "208373"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "66 775",
+      "valor" : "66775"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "152",
+      "valor" : "152"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "66 927",
+      "valor" : "66927"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "339 098",
+      "valor" : "339098"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "88",
+      "valor" : "88"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "339 186",
+      "valor" : "339186"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "167 630",
+      "valor" : "167630"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "49",
+      "valor" : "49"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "167 678",
+      "valor" : "167678"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "19 190",
+      "valor" : "19190"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "19 190",
+      "valor" : "19190"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "11 283",
+      "valor" : "11283"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "11 283",
+      "valor" : "11283"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "51 283",
+      "valor" : "51283"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "152",
+      "valor" : "152"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "51 435",
+      "valor" : "51435"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "13 723",
+      "valor" : "13723"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "13 723",
+      "valor" : "13723"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "30 102",
+      "valor" : "30102"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "30 102",
+      "valor" : "30102"
+    } ],
+    "2013" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "1 777 092",
+      "valor" : "1777092"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "24 224",
+      "valor" : "24224"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "13 093",
+      "valor" : "13093"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "1 814 408",
+      "valor" : "1814408"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "689 543",
+      "valor" : "689543"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "1 808",
+      "valor" : "1808"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "653",
+      "valor" : "653"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "692 005",
+      "valor" : "692005"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "203 747",
+      "valor" : "203747"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "54",
+      "valor" : "54"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "203 801",
+      "valor" : "203801"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "64 382",
+      "valor" : "64382"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "64 382",
+      "valor" : "64382"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "330 597",
+      "valor" : "330597"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "143",
+      "valor" : "143"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "330 739",
+      "valor" : "330739"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "164 611",
+      "valor" : "164611"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "52",
+      "valor" : "52"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "164 662",
+      "valor" : "164662"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "18 064",
+      "valor" : "18064"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "18 064",
+      "valor" : "18064"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "10 496",
+      "valor" : "10496"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "10 496",
+      "valor" : "10496"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "49 980",
+      "valor" : "49980"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "49 980",
+      "valor" : "49980"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "12 721",
+      "valor" : "12721"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "12 721",
+      "valor" : "12721"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "61",
+      "valor" : "61"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "61",
+      "valor" : "61"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "1",
+      "dim_3_t" : "Leite de vaca",
+      "ind_string" : "30 208",
+      "valor" : "30208"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "2",
+      "dim_3_t" : "Leite de ovelha",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "3",
+      "dim_3_t" : "Leite de cabra",
+      "ind_string" : "51",
+      "valor" : "51"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "4",
+      "dim_3_t" : "Outros leites",
+      "ind_string" : "0",
+      "valor" : "0"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total de leite",
+      "ind_string" : "30 259",
+      "valor" : "30259"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

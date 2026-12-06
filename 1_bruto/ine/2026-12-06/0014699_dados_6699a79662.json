@@ -1,0 +1,6133 @@
+[ {
+  "IndicadorCod" : "0014699",
+  "IndicadorDsg" : "Novos contratos de arrendamento (locatários com residência em Portugal) de alojamentos familiares nos últimos 12 meses (N.º) por Localização geográfica (Municípios com mais de 100 000 habitantes) (NUTS - 2024) e Setor institucional do locatário; Trimestral - INE, Estatísticas de Rendas da Habitação ao nível local",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0014699&lingua=PT",
+  "DataExtracao" : "2026-12-06T12:17:24.627Z",
+  "DataUltimoAtualizacao" : "2026-09-29",
+  "UltimoPref" : "2.º Trimestre de 2026",
+  "Dados" : {
+    "1.º Trimestre de 2020" : [ {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "67",
+      "valor" : "67"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "68",
+      "valor" : "68"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "71",
+      "valor" : "71"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "121",
+      "valor" : "121"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "272",
+      "valor" : "272"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "613",
+      "valor" : "613"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "636",
+      "valor" : "636"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "960",
+      "valor" : "960"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 032",
+      "valor" : "1032"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 541",
+      "valor" : "1541"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 919",
+      "valor" : "1919"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 990",
+      "valor" : "1990"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 012",
+      "valor" : "3012"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 080",
+      "valor" : "3080"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 311",
+      "valor" : "3311"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 378",
+      "valor" : "3378"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 327",
+      "valor" : "4327"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 448",
+      "valor" : "4448"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 488",
+      "valor" : "4488"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 760",
+      "valor" : "4760"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "4 784",
+      "valor" : "4784"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "19 013",
+      "valor" : "19013"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "19 626",
+      "valor" : "19626"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "34 569",
+      "valor" : "34569"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "35 601",
+      "valor" : "35601"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "115 753",
+      "valor" : "115753"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "120 537",
+      "valor" : "120537"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "2.º Trimestre de 2020" : [ {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "61",
+      "valor" : "61"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "62",
+      "valor" : "62"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "64",
+      "valor" : "64"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "112",
+      "valor" : "112"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "233",
+      "valor" : "233"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "558",
+      "valor" : "558"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "639",
+      "valor" : "639"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "921",
+      "valor" : "921"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "944",
+      "valor" : "944"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 506",
+      "valor" : "1506"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 839",
+      "valor" : "1839"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 901",
+      "valor" : "1901"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 840",
+      "valor" : "2840"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 904",
+      "valor" : "2904"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 186",
+      "valor" : "3186"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 247",
+      "valor" : "3247"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 137",
+      "valor" : "4137"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 207",
+      "valor" : "4207"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 249",
+      "valor" : "4249"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "4 264",
+      "valor" : "4264"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 440",
+      "valor" : "4440"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "18 017",
+      "valor" : "18017"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "18 575",
+      "valor" : "18575"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "32 812",
+      "valor" : "32812"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "33 756",
+      "valor" : "33756"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "108 876",
+      "valor" : "108876"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "113 140",
+      "valor" : "113140"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "3.º Trimestre de 2020" : [ {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "54",
+      "valor" : "54"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "61",
+      "valor" : "61"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "68",
+      "valor" : "68"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "102",
+      "valor" : "102"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "229",
+      "valor" : "229"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "562",
+      "valor" : "562"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "632",
+      "valor" : "632"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "891",
+      "valor" : "891"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "939",
+      "valor" : "939"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 553",
+      "valor" : "1553"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 874",
+      "valor" : "1874"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 935",
+      "valor" : "1935"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 855",
+      "valor" : "2855"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 923",
+      "valor" : "2923"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 219",
+      "valor" : "3219"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 273",
+      "valor" : "3273"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 179",
+      "valor" : "4179"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "4 191",
+      "valor" : "4191"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 281",
+      "valor" : "4281"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 546",
+      "valor" : "4546"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 775",
+      "valor" : "4775"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "18 598",
+      "valor" : "18598"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "19 160",
+      "valor" : "19160"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "33 554",
+      "valor" : "33554"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "34 493",
+      "valor" : "34493"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "111 083",
+      "valor" : "111083"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "115 274",
+      "valor" : "115274"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "4.º Trimestre de 2020" : [ {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "60",
+      "valor" : "60"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "65",
+      "valor" : "65"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "70",
+      "valor" : "70"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "98",
+      "valor" : "98"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "229",
+      "valor" : "229"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "569",
+      "valor" : "569"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "620",
+      "valor" : "620"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "883",
+      "valor" : "883"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "956",
+      "valor" : "956"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 600",
+      "valor" : "1600"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 989",
+      "valor" : "1989"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 054",
+      "valor" : "2054"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 988",
+      "valor" : "2988"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 058",
+      "valor" : "3058"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 271",
+      "valor" : "3271"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 331",
+      "valor" : "3331"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "4 265",
+      "valor" : "4265"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 323",
+      "valor" : "4323"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 421",
+      "valor" : "4421"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 865",
+      "valor" : "4865"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 094",
+      "valor" : "5094"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "19 147",
+      "valor" : "19147"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "19 716",
+      "valor" : "19716"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "34 379",
+      "valor" : "34379"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "35 335",
+      "valor" : "35335"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "113 183",
+      "valor" : "113183"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "117 448",
+      "valor" : "117448"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "1.º Trimestre de 2021" : [ {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "58",
+      "valor" : "58"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "60",
+      "valor" : "60"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "68",
+      "valor" : "68"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "83",
+      "valor" : "83"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "223",
+      "valor" : "223"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "554",
+      "valor" : "554"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "622",
+      "valor" : "622"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "896",
+      "valor" : "896"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "902",
+      "valor" : "902"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 647",
+      "valor" : "1647"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 999",
+      "valor" : "1999"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 067",
+      "valor" : "2067"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 040",
+      "valor" : "3040"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 098",
+      "valor" : "3098"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 308",
+      "valor" : "3308"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 368",
+      "valor" : "3368"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "4 082",
+      "valor" : "4082"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 344",
+      "valor" : "4344"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 427",
+      "valor" : "4427"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 980",
+      "valor" : "4980"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 203",
+      "valor" : "5203"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "19 132",
+      "valor" : "19132"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "19 686",
+      "valor" : "19686"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "34 218",
+      "valor" : "34218"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "35 114",
+      "valor" : "35114"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "111 800",
+      "valor" : "111800"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "115 882",
+      "valor" : "115882"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "2.º Trimestre de 2021" : [ {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "69",
+      "valor" : "69"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "74",
+      "valor" : "74"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "82",
+      "valor" : "82"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "100",
+      "valor" : "100"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "258",
+      "valor" : "258"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "621",
+      "valor" : "621"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "666",
+      "valor" : "666"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "961",
+      "valor" : "961"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 001",
+      "valor" : "1001"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 722",
+      "valor" : "1722"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 159",
+      "valor" : "2159"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 241",
+      "valor" : "2241"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 303",
+      "valor" : "3303"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 377",
+      "valor" : "3377"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 508",
+      "valor" : "3508"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 577",
+      "valor" : "3577"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "4 515",
+      "valor" : "4515"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 674",
+      "valor" : "4674"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 774",
+      "valor" : "4774"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 662",
+      "valor" : "5662"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 920",
+      "valor" : "5920"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "20 656",
+      "valor" : "20656"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "21 277",
+      "valor" : "21277"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "36 731",
+      "valor" : "36731"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "37 732",
+      "valor" : "37732"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "120 995",
+      "valor" : "120995"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "125 510",
+      "valor" : "125510"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "3.º Trimestre de 2021" : [ {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "38",
+      "valor" : "38"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "79",
+      "valor" : "79"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "84",
+      "valor" : "84"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "97",
+      "valor" : "97"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "110",
+      "valor" : "110"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "251",
+      "valor" : "251"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "632",
+      "valor" : "632"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "653",
+      "valor" : "653"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 003",
+      "valor" : "1003"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 031",
+      "valor" : "1031"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 674",
+      "valor" : "1674"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 712",
+      "valor" : "1712"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 165",
+      "valor" : "2165"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 262",
+      "valor" : "2262"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 317",
+      "valor" : "3317"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 396",
+      "valor" : "3396"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 512",
+      "valor" : "3512"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 596",
+      "valor" : "3596"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 628",
+      "valor" : "4628"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "4 666",
+      "valor" : "4666"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 738",
+      "valor" : "4738"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 800",
+      "valor" : "5800"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 051",
+      "valor" : "6051"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "20 742",
+      "valor" : "20742"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "21 374",
+      "valor" : "21374"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "36 668",
+      "valor" : "36668"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "37 699",
+      "valor" : "37699"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "120 628",
+      "valor" : "120628"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "125 294",
+      "valor" : "125294"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "4.º Trimestre de 2021" : [ {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "39",
+      "valor" : "39"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "87",
+      "valor" : "87"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "90",
+      "valor" : "90"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "98",
+      "valor" : "98"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "123",
+      "valor" : "123"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "280",
+      "valor" : "280"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "678",
+      "valor" : "678"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "693",
+      "valor" : "693"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 004",
+      "valor" : "1004"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 115",
+      "valor" : "1115"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 733",
+      "valor" : "1733"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 772",
+      "valor" : "1772"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 243",
+      "valor" : "2243"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 341",
+      "valor" : "2341"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 508",
+      "valor" : "3508"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 596",
+      "valor" : "3596"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 598",
+      "valor" : "3598"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 683",
+      "valor" : "3683"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 839",
+      "valor" : "4839"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 962",
+      "valor" : "4962"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 127",
+      "valor" : "5127"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "6 138",
+      "valor" : "6138"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 418",
+      "valor" : "6418"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "21 544",
+      "valor" : "21544"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 237",
+      "valor" : "22237"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "38 008",
+      "valor" : "38008"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "39 123",
+      "valor" : "39123"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "125 911",
+      "valor" : "125911"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "131 038",
+      "valor" : "131038"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "1.º Trimestre de 2022" : [ {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "39",
+      "valor" : "39"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "90",
+      "valor" : "90"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "96",
+      "valor" : "96"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "98",
+      "valor" : "98"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "135",
+      "valor" : "135"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "294",
+      "valor" : "294"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "717",
+      "valor" : "717"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "719",
+      "valor" : "719"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 002",
+      "valor" : "1002"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 165",
+      "valor" : "1165"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 765",
+      "valor" : "1765"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 804",
+      "valor" : "1804"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 276",
+      "valor" : "2276"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 374",
+      "valor" : "2374"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 575",
+      "valor" : "3575"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 659",
+      "valor" : "3659"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 671",
+      "valor" : "3671"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 749",
+      "valor" : "3749"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 949",
+      "valor" : "4949"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 084",
+      "valor" : "5084"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 482",
+      "valor" : "5482"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "6 382",
+      "valor" : "6382"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 676",
+      "valor" : "6676"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "22 148",
+      "valor" : "22148"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 865",
+      "valor" : "22865"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "38 985",
+      "valor" : "38985"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 150",
+      "valor" : "40150"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "128 834",
+      "valor" : "128834"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "134 316",
+      "valor" : "134316"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "2.º Trimestre de 2022" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "34",
+      "valor" : "34"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "47",
+      "valor" : "47"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "92",
+      "valor" : "92"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "99",
+      "valor" : "99"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "104",
+      "valor" : "104"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "143",
+      "valor" : "143"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "297",
+      "valor" : "297"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "720",
+      "valor" : "720"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "736",
+      "valor" : "736"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "985",
+      "valor" : "985"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 019",
+      "valor" : "1019"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 216",
+      "valor" : "1216"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 774",
+      "valor" : "1774"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 821",
+      "valor" : "1821"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 270",
+      "valor" : "2270"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 362",
+      "valor" : "2362"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 601",
+      "valor" : "3601"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 686",
+      "valor" : "3686"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 700",
+      "valor" : "3700"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 790",
+      "valor" : "3790"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 013",
+      "valor" : "5013"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 156",
+      "valor" : "5156"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 718",
+      "valor" : "5718"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "6 421",
+      "valor" : "6421"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 718",
+      "valor" : "6718"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "22 276",
+      "valor" : "22276"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 996",
+      "valor" : "22996"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "39 245",
+      "valor" : "39245"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 461",
+      "valor" : "40461"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "129 343",
+      "valor" : "129343"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "135 061",
+      "valor" : "135061"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "3.º Trimestre de 2022" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "35",
+      "valor" : "35"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "45",
+      "valor" : "45"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "88",
+      "valor" : "88"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "96",
+      "valor" : "96"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "99",
+      "valor" : "99"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "142",
+      "valor" : "142"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "290",
+      "valor" : "290"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "726",
+      "valor" : "726"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "770",
+      "valor" : "770"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 009",
+      "valor" : "1009"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 044",
+      "valor" : "1044"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 230",
+      "valor" : "1230"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 780",
+      "valor" : "1780"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 825",
+      "valor" : "1825"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 246",
+      "valor" : "2246"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 334",
+      "valor" : "2334"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 638",
+      "valor" : "3638"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 732",
+      "valor" : "3732"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 734",
+      "valor" : "3734"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 831",
+      "valor" : "3831"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 145",
+      "valor" : "5145"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 287",
+      "valor" : "5287"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 769",
+      "valor" : "5769"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "6 296",
+      "valor" : "6296"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 586",
+      "valor" : "6586"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "21 918",
+      "valor" : "21918"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 644",
+      "valor" : "22644"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "39 359",
+      "valor" : "39359"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 589",
+      "valor" : "40589"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "128 819",
+      "valor" : "128819"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "134 588",
+      "valor" : "134588"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "4.º Trimestre de 2022" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "33",
+      "valor" : "33"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "48",
+      "valor" : "48"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "77",
+      "valor" : "77"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "96",
+      "valor" : "96"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "100",
+      "valor" : "100"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "144",
+      "valor" : "144"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "260",
+      "valor" : "260"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "680",
+      "valor" : "680"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "754",
+      "valor" : "754"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "992",
+      "valor" : "992"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 025",
+      "valor" : "1025"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 179",
+      "valor" : "1179"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 774",
+      "valor" : "1774"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 822",
+      "valor" : "1822"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 179",
+      "valor" : "2179"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 256",
+      "valor" : "2256"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 505",
+      "valor" : "3505"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 601",
+      "valor" : "3601"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 739",
+      "valor" : "3739"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 839",
+      "valor" : "3839"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 012",
+      "valor" : "5012"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 156",
+      "valor" : "5156"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 619",
+      "valor" : "5619"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 956",
+      "valor" : "5956"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 216",
+      "valor" : "6216"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "21 378",
+      "valor" : "21378"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 058",
+      "valor" : "22058"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "38 705",
+      "valor" : "38705"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "39 884",
+      "valor" : "39884"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "126 610",
+      "valor" : "126610"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "132 229",
+      "valor" : "132229"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "1.º Trimestre de 2023" : [ {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "50",
+      "valor" : "50"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "72",
+      "valor" : "72"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "100",
+      "valor" : "100"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "104",
+      "valor" : "104"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "154",
+      "valor" : "154"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "276",
+      "valor" : "276"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "703",
+      "valor" : "703"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "793",
+      "valor" : "793"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 071",
+      "valor" : "1071"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 233",
+      "valor" : "1233"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 812",
+      "valor" : "1812"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 862",
+      "valor" : "1862"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 230",
+      "valor" : "2230"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 302",
+      "valor" : "2302"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 508",
+      "valor" : "3508"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 612",
+      "valor" : "3612"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 836",
+      "valor" : "3836"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 936",
+      "valor" : "3936"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 136",
+      "valor" : "5136"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 290",
+      "valor" : "5290"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 674",
+      "valor" : "5674"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 915",
+      "valor" : "5915"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 191",
+      "valor" : "6191"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "21 502",
+      "valor" : "21502"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 205",
+      "valor" : "22205"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "39 353",
+      "valor" : "39353"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 586",
+      "valor" : "40586"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "127 734",
+      "valor" : "127734"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "133 408",
+      "valor" : "133408"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "2.º Trimestre de 2023" : [ {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "49",
+      "valor" : "49"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "71",
+      "valor" : "71"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "91",
+      "valor" : "91"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "102",
+      "valor" : "102"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "151",
+      "valor" : "151"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "268",
+      "valor" : "268"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "696",
+      "valor" : "696"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "798",
+      "valor" : "798"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 077",
+      "valor" : "1077"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 215",
+      "valor" : "1215"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 838",
+      "valor" : "1838"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 887",
+      "valor" : "1887"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 212",
+      "valor" : "2212"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 283",
+      "valor" : "2283"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 460",
+      "valor" : "3460"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 562",
+      "valor" : "3562"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 877",
+      "valor" : "3877"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 968",
+      "valor" : "3968"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 114",
+      "valor" : "5114"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 265",
+      "valor" : "5265"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 632",
+      "valor" : "5632"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 814",
+      "valor" : "5814"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 082",
+      "valor" : "6082"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "21 324",
+      "valor" : "21324"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 020",
+      "valor" : "22020"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "39 253",
+      "valor" : "39253"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 468",
+      "valor" : "40468"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "126 252",
+      "valor" : "126252"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "131 884",
+      "valor" : "131884"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "3.º Trimestre de 2023" : [ {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "50",
+      "valor" : "50"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "73",
+      "valor" : "73"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "94",
+      "valor" : "94"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "110",
+      "valor" : "110"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "187",
+      "valor" : "187"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "270",
+      "valor" : "270"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "703",
+      "valor" : "703"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "818",
+      "valor" : "818"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 039",
+      "valor" : "1039"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 253",
+      "valor" : "1253"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 833",
+      "valor" : "1833"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 883",
+      "valor" : "1883"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 250",
+      "valor" : "2250"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 323",
+      "valor" : "2323"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 395",
+      "valor" : "3395"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 505",
+      "valor" : "3505"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 817",
+      "valor" : "3817"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 911",
+      "valor" : "3911"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 030",
+      "valor" : "5030"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 217",
+      "valor" : "5217"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 768",
+      "valor" : "5768"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 785",
+      "valor" : "5785"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 055",
+      "valor" : "6055"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "21 503",
+      "valor" : "21503"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 206",
+      "valor" : "22206"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "39 246",
+      "valor" : "39246"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 499",
+      "valor" : "40499"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "125 974",
+      "valor" : "125974"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "131 742",
+      "valor" : "131742"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "4.º Trimestre de 2023" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "34",
+      "valor" : "34"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "49",
+      "valor" : "49"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "84",
+      "valor" : "84"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "96",
+      "valor" : "96"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "104",
+      "valor" : "104"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "199",
+      "valor" : "199"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "294",
+      "valor" : "294"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "740",
+      "valor" : "740"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "845",
+      "valor" : "845"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 044",
+      "valor" : "1044"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 078",
+      "valor" : "1078"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 306",
+      "valor" : "1306"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 820",
+      "valor" : "1820"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 869",
+      "valor" : "1869"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 269",
+      "valor" : "2269"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 353",
+      "valor" : "2353"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 426",
+      "valor" : "3426"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 530",
+      "valor" : "3530"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 797",
+      "valor" : "3797"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 893",
+      "valor" : "3893"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 127",
+      "valor" : "5127"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 326",
+      "valor" : "5326"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 851",
+      "valor" : "5851"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 883",
+      "valor" : "5883"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 177",
+      "valor" : "6177"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "21 613",
+      "valor" : "21613"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 353",
+      "valor" : "22353"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "39 466",
+      "valor" : "39466"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 772",
+      "valor" : "40772"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "126 666",
+      "valor" : "126666"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "132 517",
+      "valor" : "132517"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "1.º Trimestre de 2024" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "38",
+      "valor" : "38"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "44",
+      "valor" : "44"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "96",
+      "valor" : "96"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "101",
+      "valor" : "101"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "104",
+      "valor" : "104"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "204",
+      "valor" : "204"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "294",
+      "valor" : "294"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "756",
+      "valor" : "756"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "825",
+      "valor" : "825"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 083",
+      "valor" : "1083"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 121",
+      "valor" : "1121"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 338",
+      "valor" : "1338"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 826",
+      "valor" : "1826"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 870",
+      "valor" : "1870"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 338",
+      "valor" : "2338"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 434",
+      "valor" : "2434"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 434",
+      "valor" : "3434"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 538",
+      "valor" : "3538"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 881",
+      "valor" : "3881"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 982",
+      "valor" : "3982"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 130",
+      "valor" : "5130"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 334",
+      "valor" : "5334"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 886",
+      "valor" : "5886"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 915",
+      "valor" : "5915"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 209",
+      "valor" : "6209"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "21 889",
+      "valor" : "21889"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 645",
+      "valor" : "22645"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "39 980",
+      "valor" : "39980"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "41 318",
+      "valor" : "41318"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "127 145",
+      "valor" : "127145"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "133 031",
+      "valor" : "133031"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "2.º Trimestre de 2024" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "36",
+      "valor" : "36"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "46",
+      "valor" : "46"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "94",
+      "valor" : "94"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "99",
+      "valor" : "99"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "103",
+      "valor" : "103"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "198",
+      "valor" : "198"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "344",
+      "valor" : "344"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "800",
+      "valor" : "800"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "834",
+      "valor" : "834"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 066",
+      "valor" : "1066"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 102",
+      "valor" : "1102"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 409",
+      "valor" : "1409"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 816",
+      "valor" : "1816"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 862",
+      "valor" : "1862"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 354",
+      "valor" : "2354"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 453",
+      "valor" : "2453"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 459",
+      "valor" : "3459"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 553",
+      "valor" : "3553"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 850",
+      "valor" : "3850"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 953",
+      "valor" : "3953"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 137",
+      "valor" : "5137"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 335",
+      "valor" : "5335"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 959",
+      "valor" : "5959"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 979",
+      "valor" : "5979"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 323",
+      "valor" : "6323"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "22 037",
+      "valor" : "22037"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 871",
+      "valor" : "22871"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "40 182",
+      "valor" : "40182"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "41 591",
+      "valor" : "41591"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "127 765",
+      "valor" : "127765"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "133 724",
+      "valor" : "133724"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "3.º Trimestre de 2024" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "39",
+      "valor" : "39"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "54",
+      "valor" : "54"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "89",
+      "valor" : "89"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "114",
+      "valor" : "114"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "117",
+      "valor" : "117"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "170",
+      "valor" : "170"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "340",
+      "valor" : "340"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "867",
+      "valor" : "867"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "873",
+      "valor" : "873"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 108",
+      "valor" : "1108"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 147",
+      "valor" : "1147"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 441",
+      "valor" : "1441"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 849",
+      "valor" : "1849"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 903",
+      "valor" : "1903"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 356",
+      "valor" : "2356"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 473",
+      "valor" : "2473"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 479",
+      "valor" : "3479"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 568",
+      "valor" : "3568"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 933",
+      "valor" : "3933"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 047",
+      "valor" : "4047"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 237",
+      "valor" : "5237"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 407",
+      "valor" : "5407"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 917",
+      "valor" : "5917"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "6 104",
+      "valor" : "6104"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 444",
+      "valor" : "6444"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "22 274",
+      "valor" : "22274"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "23 141",
+      "valor" : "23141"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "40 696",
+      "valor" : "40696"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "42 137",
+      "valor" : "42137"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "129 123",
+      "valor" : "129123"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "135 040",
+      "valor" : "135040"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "4.º Trimestre de 2024" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "38",
+      "valor" : "38"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "60",
+      "valor" : "60"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "90",
+      "valor" : "90"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "122",
+      "valor" : "122"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "135",
+      "valor" : "135"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "157",
+      "valor" : "157"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "341",
+      "valor" : "341"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "898",
+      "valor" : "898"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "909",
+      "valor" : "909"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 175",
+      "valor" : "1175"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 213",
+      "valor" : "1213"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 483",
+      "valor" : "1483"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 884",
+      "valor" : "1884"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 944",
+      "valor" : "1944"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 386",
+      "valor" : "2386"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 521",
+      "valor" : "2521"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 589",
+      "valor" : "3589"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 679",
+      "valor" : "3679"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 089",
+      "valor" : "4089"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 211",
+      "valor" : "4211"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 400",
+      "valor" : "5400"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 557",
+      "valor" : "5557"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "6 105",
+      "valor" : "6105"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "6 209",
+      "valor" : "6209"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 550",
+      "valor" : "6550"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "22 746",
+      "valor" : "22746"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "23 644",
+      "valor" : "23644"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "41 570",
+      "valor" : "41570"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "43 053",
+      "valor" : "43053"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "130 597",
+      "valor" : "130597"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "136 702",
+      "valor" : "136702"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "1.º Trimestre de 2025" : [ {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "35",
+      "valor" : "35"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "57",
+      "valor" : "57"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "97",
+      "valor" : "97"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "112",
+      "valor" : "112"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "134",
+      "valor" : "134"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "168",
+      "valor" : "168"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "335",
+      "valor" : "335"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "902",
+      "valor" : "902"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "921",
+      "valor" : "921"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "956",
+      "valor" : "956"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 170",
+      "valor" : "1170"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 509",
+      "valor" : "1509"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 909",
+      "valor" : "1909"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 966",
+      "valor" : "1966"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 414",
+      "valor" : "2414"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 548",
+      "valor" : "2548"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 605",
+      "valor" : "3605"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 702",
+      "valor" : "3702"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 059",
+      "valor" : "4059"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 171",
+      "valor" : "4171"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 473",
+      "valor" : "5473"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 641",
+      "valor" : "5641"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "6 130",
+      "valor" : "6130"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "6 348",
+      "valor" : "6348"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 683",
+      "valor" : "6683"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "22 938",
+      "valor" : "22938"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "23 840",
+      "valor" : "23840"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "41 625",
+      "valor" : "41625"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "43 134",
+      "valor" : "43134"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "131 702",
+      "valor" : "131702"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "137 832",
+      "valor" : "137832"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "2.º Trimestre de 2025" : [ {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "36",
+      "valor" : "36"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "37",
+      "valor" : "37"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "63",
+      "valor" : "63"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "101",
+      "valor" : "101"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "123",
+      "valor" : "123"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "131",
+      "valor" : "131"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "182",
+      "valor" : "182"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "317",
+      "valor" : "317"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "887",
+      "valor" : "887"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "947",
+      "valor" : "947"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "983",
+      "valor" : "983"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 181",
+      "valor" : "1181"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 218",
+      "valor" : "1218"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 530",
+      "valor" : "1530"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 927",
+      "valor" : "1927"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 990",
+      "valor" : "1990"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 527",
+      "valor" : "2527"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 658",
+      "valor" : "2658"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 679",
+      "valor" : "3679"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 780",
+      "valor" : "3780"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 143",
+      "valor" : "4143"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 266",
+      "valor" : "4266"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 579",
+      "valor" : "5579"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 761",
+      "valor" : "5761"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "6 165",
+      "valor" : "6165"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "6 513",
+      "valor" : "6513"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 830",
+      "valor" : "6830"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "23 435",
+      "valor" : "23435"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "24 322",
+      "valor" : "24322"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "42 340",
+      "valor" : "42340"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "43 870",
+      "valor" : "43870"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "133 807",
+      "valor" : "133807"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "139 972",
+      "valor" : "139972"
+    } ],
+    "3.º Trimestre de 2025" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "45",
+      "valor" : "45"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "54",
+      "valor" : "54"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "97",
+      "valor" : "97"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "125",
+      "valor" : "125"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "143",
+      "valor" : "143"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "176",
+      "valor" : "176"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "314",
+      "valor" : "314"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "900",
+      "valor" : "900"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "960",
+      "valor" : "960"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 200",
+      "valor" : "1200"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 245",
+      "valor" : "1245"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 550",
+      "valor" : "1550"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 934",
+      "valor" : "1934"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 988",
+      "valor" : "1988"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 598",
+      "valor" : "2598"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 741",
+      "valor" : "2741"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 864",
+      "valor" : "3864"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 961",
+      "valor" : "3961"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 205",
+      "valor" : "4205"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 330",
+      "valor" : "4330"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 769",
+      "valor" : "5769"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 945",
+      "valor" : "5945"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "6 190",
+      "valor" : "6190"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "6 709",
+      "valor" : "6709"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 023",
+      "valor" : "7023"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "23 839",
+      "valor" : "23839"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "24 739",
+      "valor" : "24739"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "43 129",
+      "valor" : "43129"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "44 679",
+      "valor" : "44679"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "136 887",
+      "valor" : "136887"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "143 077",
+      "valor" : "143077"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "4.º Trimestre de 2025" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "40",
+      "valor" : "40"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "52",
+      "valor" : "52"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "92",
+      "valor" : "92"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "118",
+      "valor" : "118"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "119",
+      "valor" : "119"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "176",
+      "valor" : "176"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "323",
+      "valor" : "323"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "882",
+      "valor" : "882"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "951",
+      "valor" : "951"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 197",
+      "valor" : "1197"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 237",
+      "valor" : "1237"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 520",
+      "valor" : "1520"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 009",
+      "valor" : "2009"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 061",
+      "valor" : "2061"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 642",
+      "valor" : "2642"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 760",
+      "valor" : "2760"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 834",
+      "valor" : "3834"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 926",
+      "valor" : "3926"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 310",
+      "valor" : "4310"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 429",
+      "valor" : "4429"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 703",
+      "valor" : "5703"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 879",
+      "valor" : "5879"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "6 084",
+      "valor" : "6084"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "6 902",
+      "valor" : "6902"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 225",
+      "valor" : "7225"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "23 986",
+      "valor" : "23986"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "24 868",
+      "valor" : "24868"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "43 585",
+      "valor" : "43585"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "45 105",
+      "valor" : "45105"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "139 320",
+      "valor" : "139320"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "145 404",
+      "valor" : "145404"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "1.º Trimestre de 2026" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "48",
+      "valor" : "48"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "52",
+      "valor" : "52"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "82",
+      "valor" : "82"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "120",
+      "valor" : "120"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "126",
+      "valor" : "126"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "154",
+      "valor" : "154"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "309",
+      "valor" : "309"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "852",
+      "valor" : "852"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "962",
+      "valor" : "962"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 217",
+      "valor" : "1217"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 265",
+      "valor" : "1265"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 488",
+      "valor" : "1488"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 008",
+      "valor" : "2008"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 060",
+      "valor" : "2060"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 565",
+      "valor" : "2565"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 685",
+      "valor" : "2685"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 840",
+      "valor" : "3840"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 922",
+      "valor" : "3922"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 322",
+      "valor" : "4322"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 448",
+      "valor" : "4448"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 689",
+      "valor" : "5689"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 843",
+      "valor" : "5843"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "5 995",
+      "valor" : "5995"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "6 943",
+      "valor" : "6943"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 252",
+      "valor" : "7252"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "23 944",
+      "valor" : "23944"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "24 796",
+      "valor" : "24796"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "43 647",
+      "valor" : "43647"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "45 135",
+      "valor" : "45135"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "139 422",
+      "valor" : "139422"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "145 417",
+      "valor" : "145417"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ],
+    "2.º Trimestre de 2026" : [ {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "48",
+      "valor" : "48"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "50",
+      "valor" : "50"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "90",
+      "valor" : "90"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "122",
+      "valor" : "122"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "130",
+      "valor" : "130"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "159",
+      "valor" : "159"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "306",
+      "valor" : "306"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "852",
+      "valor" : "852"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "982",
+      "valor" : "982"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "1 206",
+      "valor" : "1206"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 254",
+      "valor" : "1254"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "1 525",
+      "valor" : "1525"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 046",
+      "valor" : "2046"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 096",
+      "valor" : "2096"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "2 470",
+      "valor" : "2470"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 600",
+      "valor" : "2600"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "3 839",
+      "valor" : "3839"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 929",
+      "valor" : "3929"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "4 345",
+      "valor" : "4345"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 467",
+      "valor" : "4467"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "5 700",
+      "valor" : "5700"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 859",
+      "valor" : "5859"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "ind_string" : "6 110",
+      "valor" : "6110"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "7 099",
+      "valor" : "7099"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 405",
+      "valor" : "7405"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "23 815",
+      "valor" : "23815"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "24 667",
+      "valor" : "24667"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "43 655",
+      "valor" : "43655"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "45 180",
+      "valor" : "45180"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "ind_string" : "140 830",
+      "valor" : "140830"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "146 940",
+      "valor" : "146940"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S1400000",
+      "dim_3_t" : "Famílias",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "S3000000",
+      "dim_3_t" : "Restantes setores institucionais",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]
