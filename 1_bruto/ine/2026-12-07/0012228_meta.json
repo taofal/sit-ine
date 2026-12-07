@@ -1,0 +1,799 @@
+[ {
+  "IndicadorCod" : "0012228",
+  "IndicadorNome" : "Valor mediano das vendas de alojamentos familiares em apartamentos nos últimos 12 meses (Metodologia 2022 - €/ m²) por Localização geográfica (NUTS - 2024 - Cidade); Trimestral - INE, Estatísticas de preços da habitação ao nível local (Metodologia 2022)",
+  "Periodic" : "Trimestral",
+  "PrimeiroPeriodo" : "4.º Trimestre de 2019",
+  "UltimoPeriodo" : "1.º Trimestre de 2026",
+  "UnidadeMedida" : "Euro/ Metro quadrado (€/ m²)",
+  "Potencia10" : "0",
+  "PrecisaoDecimal" : "0",
+  "Lingua" : "PT",
+  "DataUltimaAtualizacao" : "2026-07-17",
+  "DataExtracao" : "2026-12-07T13:57:04.851Z",
+  "Dimensoes" : {
+    "Descricao_Dim" : [ {
+      "dim_num" : "1",
+      "abrv" : "Período de referência dos dados (Trimestre)",
+      "versao" : "XXXXX"
+    }, {
+      "dim_num" : "2",
+      "abrv" : "Localização geográfica (NUTS - 2024 - Cidade)",
+      "versao" : "05440"
+    } ],
+    "Categoria_Dim" : [ {
+      "Dim_Num1_S5A20194" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20194",
+        "categ_cod" : "S5A20194",
+        "categ_dsg" : "4.º Trimestre de 2019",
+        "categ_ord" : "20191001",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20201" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20201",
+        "categ_cod" : "S5A20201",
+        "categ_dsg" : "1.º Trimestre de 2020",
+        "categ_ord" : "20200101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20202" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20202",
+        "categ_cod" : "S5A20202",
+        "categ_dsg" : "2.º Trimestre de 2020",
+        "categ_ord" : "20200401",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20203" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20203",
+        "categ_cod" : "S5A20203",
+        "categ_dsg" : "3.º Trimestre de 2020",
+        "categ_ord" : "20200701",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20204" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20204",
+        "categ_cod" : "S5A20204",
+        "categ_dsg" : "4.º Trimestre de 2020",
+        "categ_ord" : "20201001",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20211" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20211",
+        "categ_cod" : "S5A20211",
+        "categ_dsg" : "1.º Trimestre de 2021",
+        "categ_ord" : "20210101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20212" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20212",
+        "categ_cod" : "S5A20212",
+        "categ_dsg" : "2.º Trimestre de 2021",
+        "categ_ord" : "20210401",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20213" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20213",
+        "categ_cod" : "S5A20213",
+        "categ_dsg" : "3.º Trimestre de 2021",
+        "categ_ord" : "20210701",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20214" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20214",
+        "categ_cod" : "S5A20214",
+        "categ_dsg" : "4.º Trimestre de 2021",
+        "categ_ord" : "20211001",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20221" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20221",
+        "categ_cod" : "S5A20221",
+        "categ_dsg" : "1.º Trimestre de 2022",
+        "categ_ord" : "20220101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20222" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20222",
+        "categ_cod" : "S5A20222",
+        "categ_dsg" : "2.º Trimestre de 2022",
+        "categ_ord" : "20220401",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20223" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20223",
+        "categ_cod" : "S5A20223",
+        "categ_dsg" : "3.º Trimestre de 2022",
+        "categ_ord" : "20220701",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20224" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20224",
+        "categ_cod" : "S5A20224",
+        "categ_dsg" : "4.º Trimestre de 2022",
+        "categ_ord" : "20221001",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20231" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20231",
+        "categ_cod" : "S5A20231",
+        "categ_dsg" : "1.º Trimestre de 2023",
+        "categ_ord" : "20230101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20232" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20232",
+        "categ_cod" : "S5A20232",
+        "categ_dsg" : "2.º Trimestre de 2023",
+        "categ_ord" : "20230401",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20233" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20233",
+        "categ_cod" : "S5A20233",
+        "categ_dsg" : "3.º Trimestre de 2023",
+        "categ_ord" : "20230701",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20234" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20234",
+        "categ_cod" : "S5A20234",
+        "categ_dsg" : "4.º Trimestre de 2023",
+        "categ_ord" : "20231001",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20241" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20241",
+        "categ_cod" : "S5A20241",
+        "categ_dsg" : "1.º Trimestre de 2024",
+        "categ_ord" : "20240101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20242" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20242",
+        "categ_cod" : "S5A20242",
+        "categ_dsg" : "2.º Trimestre de 2024",
+        "categ_ord" : "20240401",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20243" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20243",
+        "categ_cod" : "S5A20243",
+        "categ_dsg" : "3.º Trimestre de 2024",
+        "categ_ord" : "20240701",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20244" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20244",
+        "categ_cod" : "S5A20244",
+        "categ_dsg" : "4.º Trimestre de 2024",
+        "categ_ord" : "20241001",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20251" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20251",
+        "categ_cod" : "S5A20251",
+        "categ_dsg" : "1.º Trimestre de 2025",
+        "categ_ord" : "20250101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20252" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20252",
+        "categ_cod" : "S5A20252",
+        "categ_dsg" : "2.º Trimestre de 2025",
+        "categ_ord" : "20250401",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20253" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20253",
+        "categ_cod" : "S5A20253",
+        "categ_dsg" : "3.º Trimestre de 2025",
+        "categ_ord" : "20250701",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20254" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20254",
+        "categ_cod" : "S5A20254",
+        "categ_dsg" : "4.º Trimestre de 2025",
+        "categ_ord" : "20251001",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S5A20261" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S5A20261",
+        "categ_cod" : "S5A20261",
+        "categ_dsg" : "1.º Trimestre de 2026",
+        "categ_ord" : "20260101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num2_T" : [ {
+        "dim_num" : "2",
+        "cat_id" : "T",
+        "categ_cod" : "T",
+        "categ_dsg" : "Total",
+        "categ_ord" : "1",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num2_1120003" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1120003",
+        "categ_cod" : "1120003",
+        "categ_dsg" : "Braga",
+        "categ_ord" : "2",
+        "categ_nivel" : "2"
+      } ],
+      "Dim_Num2_1120003A" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1120003A",
+        "categ_cod" : "1120003A",
+        "categ_dsg" : "Agregação das freguesias de Celeirós, Aveleda, Vimieiro, Ferreiros, Godizalves, Lomar e Arcos",
+        "categ_ord" : "3",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1120003B" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1120003B",
+        "categ_cod" : "1120003B",
+        "categ_dsg" : "Agregação das freguesias de Palmeira, Merelim (S. Paio), Panóias, Parada de Tibães, Merelim (S. Pedro), Frossos, Real, Dume e Semelhe",
+        "categ_ord" : "4",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1120003C" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1120003C",
+        "categ_cod" : "1120003C",
+        "categ_dsg" : "Agregação das freguesias de Adaúfe, Gualtar, Este (S. Pedro e S. Mamede), Nogueiró e Tenões",
+        "categ_ord" : "5",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_112030365" : [ {
+        "dim_num" : "2",
+        "cat_id" : "112030365",
+        "categ_cod" : "112030365",
+        "categ_dsg" : "União das freguesias de Braga (São José de São Lázaro e São João do Souto)",
+        "categ_ord" : "6",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_112030364" : [ {
+        "dim_num" : "2",
+        "cat_id" : "112030364",
+        "categ_cod" : "112030364",
+        "categ_dsg" : "União das freguesias de Braga (Maximinos, Sé e Cividade)",
+        "categ_ord" : "7",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_112030349" : [ {
+        "dim_num" : "2",
+        "cat_id" : "112030349",
+        "categ_cod" : "112030349",
+        "categ_dsg" : "Braga (São Vicente)",
+        "categ_ord" : "8",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_112030351" : [ {
+        "dim_num" : "2",
+        "cat_id" : "112030351",
+        "categ_cod" : "112030351",
+        "categ_dsg" : "Braga (São Vítor)",
+        "categ_ord" : "9",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_112030377" : [ {
+        "dim_num" : "2",
+        "cat_id" : "112030377",
+        "categ_cod" : "112030377",
+        "categ_dsg" : "União das freguesias de Nogueira, Fraião e Lamaçães",
+        "categ_ord" : "10",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A0016" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A0016",
+        "categ_cod" : "11A0016",
+        "categ_dsg" : "Porto",
+        "categ_ord" : "11",
+        "categ_nivel" : "2"
+      } ],
+      "Dim_Num2_11A131202" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131202",
+        "categ_cod" : "11A131202",
+        "categ_dsg" : "Bonfim",
+        "categ_ord" : "12",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131203" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131203",
+        "categ_cod" : "11A131203",
+        "categ_dsg" : "Campanhã",
+        "categ_ord" : "13",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131210" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131210",
+        "categ_cod" : "11A131210",
+        "categ_dsg" : "Paranhos",
+        "categ_ord" : "14",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131211" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131211",
+        "categ_cod" : "11A131211",
+        "categ_dsg" : "Ramalde",
+        "categ_ord" : "15",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131216" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131216",
+        "categ_cod" : "11A131216",
+        "categ_dsg" : "União das freguesias de Aldoar, Foz do Douro e Nevogilde",
+        "categ_ord" : "16",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131217" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131217",
+        "categ_cod" : "11A131217",
+        "categ_dsg" : "União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+        "categ_ord" : "17",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131218" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131218",
+        "categ_cod" : "11A131218",
+        "categ_dsg" : "União das freguesias de Lordelo do Ouro e Massarelos",
+        "categ_ord" : "18",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A0021" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A0021",
+        "categ_cod" : "11A0021",
+        "categ_dsg" : "Vila Nova de Gaia",
+        "categ_ord" : "19",
+        "categ_nivel" : "2"
+      } ],
+      "Dim_Num2_11A131704" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131704",
+        "categ_cod" : "11A131704",
+        "categ_dsg" : "Canidelo",
+        "categ_ord" : "20",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131709" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131709",
+        "categ_cod" : "11A131709",
+        "categ_dsg" : "Madalena",
+        "categ_ord" : "21",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131712" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131712",
+        "categ_cod" : "11A131712",
+        "categ_dsg" : "Oliveira do Douro",
+        "categ_ord" : "22",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131726" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131726",
+        "categ_cod" : "11A131726",
+        "categ_dsg" : "União das freguesias de Gulpilhares e Valadares",
+        "categ_ord" : "23",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131727" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131727",
+        "categ_cod" : "11A131727",
+        "categ_dsg" : "União das freguesias de Mafamude e Vilar do Paraíso",
+        "categ_ord" : "24",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131730" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131730",
+        "categ_cod" : "11A131730",
+        "categ_dsg" : "União das freguesias de Santa Marinha e São Pedro da Afurada",
+        "categ_ord" : "25",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_11A131723" : [ {
+        "dim_num" : "2",
+        "cat_id" : "11A131723",
+        "categ_cod" : "11A131723",
+        "categ_dsg" : "Vilar de Andorinho",
+        "categ_ord" : "26",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1920047" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1920047",
+        "categ_cod" : "1920047",
+        "categ_dsg" : "Coimbra",
+        "categ_ord" : "27",
+        "categ_nivel" : "2"
+      } ],
+      "Dim_Num2_1920047A" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1920047A",
+        "categ_cod" : "1920047A",
+        "categ_dsg" : "Agregação das freguesias de Santo António dos Olivais e Torres do Mondego",
+        "categ_ord" : "28",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1920047B" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1920047B",
+        "categ_cod" : "1920047B",
+        "categ_dsg" : "Agregação das freguesias de Trouxemil, Torre de Vilela, Eiras e São Paulo de Frades",
+        "categ_ord" : "29",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1920047C" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1920047C",
+        "categ_cod" : "1920047C",
+        "categ_dsg" : "Agregação das freguesias de Santa Clara, Castelo Viegas e Ceira",
+        "categ_ord" : "30",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1920047D" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1920047D",
+        "categ_cod" : "1920047D",
+        "categ_dsg" : "Agregação das freguesias de São Martinho do Bispo, Ribeira de Frades, Assafarge, Antanhol, Taveiro, Ameal e Arzila",
+        "categ_ord" : "31",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_192060334" : [ {
+        "dim_num" : "2",
+        "cat_id" : "192060334",
+        "categ_cod" : "192060334",
+        "categ_dsg" : "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+        "categ_ord" : "32",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A00067" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A00067",
+        "categ_cod" : "1A00067",
+        "categ_dsg" : "Amadora",
+        "categ_ord" : "33",
+        "categ_nivel" : "2"
+      } ],
+      "Dim_Num2_1A0111512" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0111512",
+        "categ_cod" : "1A0111512",
+        "categ_dsg" : "Alfragide",
+        "categ_ord" : "34",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0111513" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0111513",
+        "categ_cod" : "1A0111513",
+        "categ_dsg" : "Águas Livres",
+        "categ_ord" : "35",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0111514" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0111514",
+        "categ_cod" : "1A0111514",
+        "categ_dsg" : "Encosta do Sol",
+        "categ_ord" : "36",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0111515" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0111515",
+        "categ_cod" : "1A0111515",
+        "categ_dsg" : "Falagueira-Venda Nova",
+        "categ_ord" : "37",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0111516" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0111516",
+        "categ_cod" : "1A0111516",
+        "categ_dsg" : "Mina de Água",
+        "categ_ord" : "38",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0111517" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0111517",
+        "categ_cod" : "1A0111517",
+        "categ_dsg" : "Venteira",
+        "categ_ord" : "39",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A00068" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A00068",
+        "categ_cod" : "1A00068",
+        "categ_dsg" : "Lisboa",
+        "categ_ord" : "40",
+        "categ_nivel" : "2"
+      } ],
+      "Dim_Num2_1A0110601" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110601",
+        "categ_cod" : "1A0110601",
+        "categ_dsg" : "Ajuda",
+        "categ_ord" : "41",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110602" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110602",
+        "categ_cod" : "1A0110602",
+        "categ_dsg" : "Alcântara",
+        "categ_ord" : "42",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110654" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110654",
+        "categ_cod" : "1A0110654",
+        "categ_dsg" : "Alvalade",
+        "categ_ord" : "43",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110655" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110655",
+        "categ_cod" : "1A0110655",
+        "categ_dsg" : "Areeiro",
+        "categ_ord" : "44",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110656" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110656",
+        "categ_cod" : "1A0110656",
+        "categ_dsg" : "Arroios",
+        "categ_ord" : "45",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110657" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110657",
+        "categ_cod" : "1A0110657",
+        "categ_dsg" : "Avenidas Novas",
+        "categ_ord" : "46",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110607" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110607",
+        "categ_cod" : "1A0110607",
+        "categ_dsg" : "Beato",
+        "categ_ord" : "47",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110658" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110658",
+        "categ_cod" : "1A0110658",
+        "categ_dsg" : "Belém",
+        "categ_ord" : "48",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110608" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110608",
+        "categ_cod" : "1A0110608",
+        "categ_dsg" : "Benfica",
+        "categ_ord" : "49",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110659" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110659",
+        "categ_cod" : "1A0110659",
+        "categ_dsg" : "Campo de Ourique",
+        "categ_ord" : "50",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110610" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110610",
+        "categ_cod" : "1A0110610",
+        "categ_dsg" : "Campolide",
+        "categ_ord" : "51",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110611" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110611",
+        "categ_cod" : "1A0110611",
+        "categ_dsg" : "Carnide",
+        "categ_ord" : "52",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110660" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110660",
+        "categ_cod" : "1A0110660",
+        "categ_dsg" : "Estrela",
+        "categ_ord" : "53",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110618" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110618",
+        "categ_cod" : "1A0110618",
+        "categ_dsg" : "Lumiar",
+        "categ_ord" : "54",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110621" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110621",
+        "categ_cod" : "1A0110621",
+        "categ_dsg" : "Marvila",
+        "categ_ord" : "55",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110661" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110661",
+        "categ_cod" : "1A0110661",
+        "categ_dsg" : "Misericórdia",
+        "categ_ord" : "56",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110633" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110633",
+        "categ_cod" : "1A0110633",
+        "categ_dsg" : "Olivais",
+        "categ_ord" : "57",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110662" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110662",
+        "categ_cod" : "1A0110662",
+        "categ_dsg" : "Parque das Nações",
+        "categ_ord" : "58",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110663" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110663",
+        "categ_cod" : "1A0110663",
+        "categ_dsg" : "Penha de França",
+        "categ_ord" : "59",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110664" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110664",
+        "categ_cod" : "1A0110664",
+        "categ_dsg" : "Santa Clara",
+        "categ_ord" : "60",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110665" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110665",
+        "categ_cod" : "1A0110665",
+        "categ_dsg" : "Santa Maria Maior",
+        "categ_ord" : "61",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110666" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110666",
+        "categ_cod" : "1A0110666",
+        "categ_dsg" : "Santo António",
+        "categ_ord" : "62",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110639" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110639",
+        "categ_cod" : "1A0110639",
+        "categ_dsg" : "São Domingos de Benfica",
+        "categ_ord" : "63",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_1A0110667" : [ {
+        "dim_num" : "2",
+        "cat_id" : "1A0110667",
+        "categ_cod" : "1A0110667",
+        "categ_dsg" : "São Vicente",
+        "categ_ord" : "64",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_3000117" : [ {
+        "dim_num" : "2",
+        "cat_id" : "3000117",
+        "categ_cod" : "3000117",
+        "categ_dsg" : "Funchal",
+        "categ_ord" : "65",
+        "categ_nivel" : "2"
+      } ],
+      "Dim_Num2_300310307" : [ {
+        "dim_num" : "2",
+        "cat_id" : "300310307",
+        "categ_cod" : "300310307",
+        "categ_dsg" : "São Martinho",
+        "categ_ord" : "66",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_300310305" : [ {
+        "dim_num" : "2",
+        "cat_id" : "300310305",
+        "categ_cod" : "300310305",
+        "categ_dsg" : "Santo António",
+        "categ_ord" : "67",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_3000117A" : [ {
+        "dim_num" : "2",
+        "cat_id" : "3000117A",
+        "categ_cod" : "3000117A",
+        "categ_dsg" : "Agregação das freguesias de Funchal (São Pedro, Santa Luzia e Sé)",
+        "categ_ord" : "68",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_3000117B" : [ {
+        "dim_num" : "2",
+        "cat_id" : "3000117B",
+        "categ_cod" : "3000117B",
+        "categ_dsg" : "Agregação das freguesias de São Roque, Monte e Imaculado Coração de Maria",
+        "categ_ord" : "69",
+        "categ_nivel" : "3"
+      } ],
+      "Dim_Num2_3000117C" : [ {
+        "dim_num" : "2",
+        "cat_id" : "3000117C",
+        "categ_cod" : "3000117C",
+        "categ_dsg" : "Agregação das freguesias Funchal (Santa Maria Maior) e São Gonçalo",
+        "categ_ord" : "70",
+        "categ_nivel" : "3"
+      } ]
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]
