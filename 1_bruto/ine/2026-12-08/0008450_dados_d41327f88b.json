@@ -1,0 +1,3951 @@
+[ {
+  "IndicadorCod" : "0008450",
+  "IndicadorDsg" : "Acessos à Internet em banda larga em local fixo (N.º) por Localização geográfica (NUTS - 2013) e Segmento de acesso; Anual - INE, Inquérito às telecomunicações",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0008450&lingua=PT",
+  "DataExtracao" : "2026-12-08T15:41:43.025Z",
+  "DataUltimoAtualizacao" : "2026-06-09",
+  "UltimoPref" : "2025",
+  "Dados" : {
+    "2011" : [ {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "11 857 x",
+      "valor" : "11857"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "11 903",
+      "valor" : "11903"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "50 924",
+      "valor" : "50924"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "53 555",
+      "valor" : "53555"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "58 910",
+      "valor" : "58910"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "62 781",
+      "valor" : "62781"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "70 813",
+      "valor" : "70813"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "102 387",
+      "valor" : "102387"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "305 783",
+      "valor" : "305783"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "346 796",
+      "valor" : "346796"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "400 351",
+      "valor" : "400351"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "555 948",
+      "valor" : "555948"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "658 335",
+      "valor" : "658335"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "1 933 894",
+      "valor" : "1933894"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 239 677",
+      "valor" : "2239677"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2012" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "2 002",
+      "valor" : "2002"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "3 552",
+      "valor" : "3552"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "4 316",
+      "valor" : "4316"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "4 527",
+      "valor" : "4527"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "6 168",
+      "valor" : "6168"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 465",
+      "valor" : "7465"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "10 727",
+      "valor" : "10727"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "12 260",
+      "valor" : "12260"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "12 350",
+      "valor" : "12350"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "12 729",
+      "valor" : "12729"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "13 458",
+      "valor" : "13458"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "14 165",
+      "valor" : "14165"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "17 010",
+      "valor" : "17010"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "20 058",
+      "valor" : "20058"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "20 730",
+      "valor" : "20730"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "24 374",
+      "valor" : "24374"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "25 257",
+      "valor" : "25257"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "37 911",
+      "valor" : "37911"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "44 079",
+      "valor" : "44079"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "47 574",
+      "valor" : "47574"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "55 039",
+      "valor" : "55039"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "56 053",
+      "valor" : "56053"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "58 546",
+      "valor" : "58546"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "64 525",
+      "valor" : "64525"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "64 894",
+      "valor" : "64894"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "68 313",
+      "valor" : "68313"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "76 875",
+      "valor" : "76875"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "79 059",
+      "valor" : "79059"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "109 616",
+      "valor" : "109616"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "325 838",
+      "valor" : "325838"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "373 155",
+      "valor" : "373155"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "431 701",
+      "valor" : "431701"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "601 850",
+      "valor" : "601850"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "711 466",
+      "valor" : "711466"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "2 059 567",
+      "valor" : "2059567"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 385 405",
+      "valor" : "2385405"
+    } ],
+    "2013" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "2 301",
+      "valor" : "2301"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "4 235",
+      "valor" : "4235"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "4 900",
+      "valor" : "4900"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "5 276",
+      "valor" : "5276"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 122",
+      "valor" : "7122"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "8 446",
+      "valor" : "8446"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "11 744",
+      "valor" : "11744"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "14 045",
+      "valor" : "14045"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "14 286",
+      "valor" : "14286"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "14 476",
+      "valor" : "14476"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "15 111",
+      "valor" : "15111"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "15 998",
+      "valor" : "15998"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "19 346",
+      "valor" : "19346"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "21 981",
+      "valor" : "21981"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "22 609",
+      "valor" : "22609"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "26 881",
+      "valor" : "26881"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "27 885",
+      "valor" : "27885"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "39 723",
+      "valor" : "39723"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "46 845",
+      "valor" : "46845"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "49 714",
+      "valor" : "49714"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "58 160",
+      "valor" : "58160"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "61 579",
+      "valor" : "61579"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "66 980",
+      "valor" : "66980"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "69 051",
+      "valor" : "69051"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "69 369",
+      "valor" : "69369"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "75 865",
+      "valor" : "75865"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "83 845",
+      "valor" : "83845"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "85 049",
+      "valor" : "85049"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "126 346",
+      "valor" : "126346"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "376 959",
+      "valor" : "376959"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "397 066",
+      "valor" : "397066"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "464 046",
+      "valor" : "464046"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "647 947",
+      "valor" : "647947"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "774 293",
+      "valor" : "774293"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "2 180 557",
+      "valor" : "2180557"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 557 516",
+      "valor" : "2557516"
+    } ],
+    "2014" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "2 508",
+      "valor" : "2508"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "5 097",
+      "valor" : "5097"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "5 395",
+      "valor" : "5395"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "5 724",
+      "valor" : "5724"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 656",
+      "valor" : "7656"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "8 119",
+      "valor" : "8119"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "13 462",
+      "valor" : "13462"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "15 857",
+      "valor" : "15857"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "15 970",
+      "valor" : "15970"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "16 393",
+      "valor" : "16393"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "17 045",
+      "valor" : "17045"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "17 481",
+      "valor" : "17481"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 578",
+      "valor" : "22578"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "25 411",
+      "valor" : "25411"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "26 882",
+      "valor" : "26882"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "30 806",
+      "valor" : "30806"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "32 606",
+      "valor" : "32606"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "43 137",
+      "valor" : "43137"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "50 793",
+      "valor" : "50793"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "52 527",
+      "valor" : "52527"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "60 646",
+      "valor" : "60646"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "70 845",
+      "valor" : "70845"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "72 374",
+      "valor" : "72374"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "73 789",
+      "valor" : "73789"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "77 723",
+      "valor" : "77723"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "88 231",
+      "valor" : "88231"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "90 834",
+      "valor" : "90834"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "94 116",
+      "valor" : "94116"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "138 140",
+      "valor" : "138140"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "416 504",
+      "valor" : "416504"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "431 578",
+      "valor" : "431578"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "502 423",
+      "valor" : "502423"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "725 609",
+      "valor" : "725609"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "863 749",
+      "valor" : "863749"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "2 409 350",
+      "valor" : "2409350"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 825 854",
+      "valor" : "2825854"
+    } ],
+    "2015" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "2 764",
+      "valor" : "2764"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "5 302",
+      "valor" : "5302"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "6 267",
+      "valor" : "6267"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "6 826",
+      "valor" : "6826"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "8 271",
+      "valor" : "8271"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "8 881",
+      "valor" : "8881"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "13 300",
+      "valor" : "13300"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "16 064",
+      "valor" : "16064"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "17 816",
+      "valor" : "17816"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "18 167",
+      "valor" : "18167"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "19 011",
+      "valor" : "19011"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "20 149",
+      "valor" : "20149"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "25 451",
+      "valor" : "25451"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "29 393",
+      "valor" : "29393"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "32 892",
+      "valor" : "32892"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "35 660",
+      "valor" : "35660"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "39 718",
+      "valor" : "39718"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "47 770",
+      "valor" : "47770"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "56 041",
+      "valor" : "56041"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "57 247",
+      "valor" : "57247"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "66 128",
+      "valor" : "66128"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "80 750",
+      "valor" : "80750"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "81 218",
+      "valor" : "81218"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "84 817",
+      "valor" : "84817"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "88 622",
+      "valor" : "88622"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "100 229",
+      "valor" : "100229"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "102 984",
+      "valor" : "102984"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "106 438",
+      "valor" : "106438"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "157 118",
+      "valor" : "157118"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "466 250",
+      "valor" : "466250"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "476 869",
+      "valor" : "476869"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "557 619",
+      "valor" : "557619"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "820 417",
+      "valor" : "820417"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "977 535",
+      "valor" : "977535"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "2 674 778",
+      "valor" : "2674778"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 141 028",
+      "valor" : "3141028"
+    } ],
+    "2016" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "3 118",
+      "valor" : "3118"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "6 241",
+      "valor" : "6241"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "6 940",
+      "valor" : "6940"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 766",
+      "valor" : "7766"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "9 172",
+      "valor" : "9172"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "9 392",
+      "valor" : "9392"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "15 511",
+      "valor" : "15511"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "18 629",
+      "valor" : "18629"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "20 347",
+      "valor" : "20347"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "20 434",
+      "valor" : "20434"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "20 915",
+      "valor" : "20915"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "20 935",
+      "valor" : "20935"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "27 156",
+      "valor" : "27156"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "31 553",
+      "valor" : "31553"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "34 698",
+      "valor" : "34698"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "38 493",
+      "valor" : "38493"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "42 464",
+      "valor" : "42464"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "51 085",
+      "valor" : "51085"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "58 211",
+      "valor" : "58211"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "60 257",
+      "valor" : "60257"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "67 603",
+      "valor" : "67603"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "85 888",
+      "valor" : "85888"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "89 726",
+      "valor" : "89726"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "91 429",
+      "valor" : "91429"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "93 936",
+      "valor" : "93936"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "106 823",
+      "valor" : "106823"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "111 863",
+      "valor" : "111863"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "114 283",
+      "valor" : "114283"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "175 840",
+      "valor" : "175840"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "501 436",
+      "valor" : "501436"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "515 258",
+      "valor" : "515258"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "591 162",
+      "valor" : "591162"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "879 108",
+      "valor" : "879108"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 054 948",
+      "valor" : "1054948"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "2 859 724",
+      "valor" : "2859724"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 374 982",
+      "valor" : "3374982"
+    } ],
+    "2017" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "3 317",
+      "valor" : "3317"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "6 987",
+      "valor" : "6987"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 137",
+      "valor" : "7137"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "8 706",
+      "valor" : "8706"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "9 997",
+      "valor" : "9997"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "10 051",
+      "valor" : "10051"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "16 287",
+      "valor" : "16287"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "19 604",
+      "valor" : "19604"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "21 986",
+      "valor" : "21986"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "22 148",
+      "valor" : "22148"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "22 462",
+      "valor" : "22462"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "22 485",
+      "valor" : "22485"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "29 449",
+      "valor" : "29449"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "32 143",
+      "valor" : "32143"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "37 765",
+      "valor" : "37765"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "39 280",
+      "valor" : "39280"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "46 471",
+      "valor" : "46471"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "54 655",
+      "valor" : "54655"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "59 137",
+      "valor" : "59137"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "64 706",
+      "valor" : "64706"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "69 134",
+      "valor" : "69134"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "89 119",
+      "valor" : "89119"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "95 730",
+      "valor" : "95730"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "97 913",
+      "valor" : "97913"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "99 497",
+      "valor" : "99497"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "111 604",
+      "valor" : "111604"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "117 716",
+      "valor" : "117716"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "121 645",
+      "valor" : "121645"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "191 816",
+      "valor" : "191816"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "522 507",
+      "valor" : "522507"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "571 235",
+      "valor" : "571235"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "620 420",
+      "valor" : "620420"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "923 443",
+      "valor" : "923443"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 115 259",
+      "valor" : "1115259"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "3 002 478",
+      "valor" : "3002478"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 573 713",
+      "valor" : "3573713"
+    } ],
+    "2018" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "3 332",
+      "valor" : "3332"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 369",
+      "valor" : "7369"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 538",
+      "valor" : "7538"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "9 030",
+      "valor" : "9030"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "10 454",
+      "valor" : "10454"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "10 732",
+      "valor" : "10732"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "17 418",
+      "valor" : "17418"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "20 750",
+      "valor" : "20750"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "22 650",
+      "valor" : "22650"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "23 501",
+      "valor" : "23501"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "24 048",
+      "valor" : "24048"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "24 756",
+      "valor" : "24756"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "32 294",
+      "valor" : "32294"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "34 051",
+      "valor" : "34051"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "40 689",
+      "valor" : "40689"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "41 420",
+      "valor" : "41420"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "49 719",
+      "valor" : "49719"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "57 659",
+      "valor" : "57659"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "61 027",
+      "valor" : "61027"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "68 391",
+      "valor" : "68391"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "71 481",
+      "valor" : "71481"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "91 786",
+      "valor" : "91786"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "102 038",
+      "valor" : "102038"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "103 211",
+      "valor" : "103211"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "106 982",
+      "valor" : "106982"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "115 834",
+      "valor" : "115834"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "125 861",
+      "valor" : "125861"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "130 483",
+      "valor" : "130483"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "200 768",
+      "valor" : "200768"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "546 278",
+      "valor" : "546278"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "615 559",
+      "valor" : "615559"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "648 316",
+      "valor" : "648316"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "978 812",
+      "valor" : "978812"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 179 580",
+      "valor" : "1179580"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "3 168 302",
+      "valor" : "3168302"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 783 861",
+      "valor" : "3783861"
+    } ],
+    "2019" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "3 286",
+      "valor" : "3286"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 222",
+      "valor" : "7222"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 533",
+      "valor" : "7533"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "8 838",
+      "valor" : "8838"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "11 005",
+      "valor" : "11005"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "11 183",
+      "valor" : "11183"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "18 176",
+      "valor" : "18176"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "21 462",
+      "valor" : "21462"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "22 384",
+      "valor" : "22384"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "23 641",
+      "valor" : "23641"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "25 354",
+      "valor" : "25354"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "26 911",
+      "valor" : "26911"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "34 133",
+      "valor" : "34133"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "35 378",
+      "valor" : "35378"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "42 488",
+      "valor" : "42488"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "42 911",
+      "valor" : "42911"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "51 326",
+      "valor" : "51326"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "60 574",
+      "valor" : "60574"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "62 406",
+      "valor" : "62406"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "71 757",
+      "valor" : "71757"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "73 411",
+      "valor" : "73411"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "94 525",
+      "valor" : "94525"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "105 115",
+      "valor" : "105115"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "108 381",
+      "valor" : "108381"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "114 048",
+      "valor" : "114048"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "119 879",
+      "valor" : "119879"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "130 765",
+      "valor" : "130765"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "137 689",
+      "valor" : "137689"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "201 161",
+      "valor" : "201161"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "569 019",
+      "valor" : "569019"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "622 221",
+      "valor" : "622221"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "674 134",
+      "valor" : "674134"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "1 033 344",
+      "valor" : "1033344"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 234 505",
+      "valor" : "1234505"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "3 344 536",
+      "valor" : "3344536"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 966 757",
+      "valor" : "3966757"
+    } ],
+    "2020" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "3 417",
+      "valor" : "3417"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 274",
+      "valor" : "7274"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 612",
+      "valor" : "7612"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "9 086",
+      "valor" : "9086"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "11 191",
+      "valor" : "11191"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "11 555",
+      "valor" : "11555"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "19 150",
+      "valor" : "19150"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 567",
+      "valor" : "22567"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "22 910",
+      "valor" : "22910"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "24 263",
+      "valor" : "24263"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "25 913 *",
+      "valor" : "25913"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "29 264",
+      "valor" : "29264"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "36 538",
+      "valor" : "36538"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "37 790",
+      "valor" : "37790"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "44 809",
+      "valor" : "44809"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "45 402",
+      "valor" : "45402"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "53 895",
+      "valor" : "53895"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "63 388",
+      "valor" : "63388"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "64 129",
+      "valor" : "64129"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "74 943",
+      "valor" : "74943"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "75 320",
+      "valor" : "75320"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "96 664 *",
+      "valor" : "96664"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "107 714 *",
+      "valor" : "107714"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "115 812",
+      "valor" : "115812"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "121 757",
+      "valor" : "121757"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "122 577",
+      "valor" : "122577"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "138 722",
+      "valor" : "138722"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "146 020",
+      "valor" : "146020"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "206 555 *",
+      "valor" : "206555"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "590 923 *",
+      "valor" : "590923"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "639 666 *",
+      "valor" : "639666"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "698 637",
+      "valor" : "698637"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "1 092 027 *",
+      "valor" : "1092027"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 298 582",
+      "valor" : "1298582"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "3 519 846 *",
+      "valor" : "3519846"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 159 512",
+      "valor" : "4159512"
+    } ],
+    "2021" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "3 623",
+      "valor" : "3623"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 349",
+      "valor" : "7349"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 878",
+      "valor" : "7878"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "9 316",
+      "valor" : "9316"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "11 521",
+      "valor" : "11521"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "11 857",
+      "valor" : "11857"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "19 659",
+      "valor" : "19659"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "23 282",
+      "valor" : "23282"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "23 705",
+      "valor" : "23705"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "25 141",
+      "valor" : "25141"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "27 215 *",
+      "valor" : "27215"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "30 562",
+      "valor" : "30562"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "37 911",
+      "valor" : "37911"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "39 120",
+      "valor" : "39120"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "46 610",
+      "valor" : "46610"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "46 998",
+      "valor" : "46998"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "55 926",
+      "valor" : "55926"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "65 143",
+      "valor" : "65143"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "65 243",
+      "valor" : "65243"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "76 664",
+      "valor" : "76664"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "77 100",
+      "valor" : "77100"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "98 696 *",
+      "valor" : "98696"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "112 227 *",
+      "valor" : "112227"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "121 114",
+      "valor" : "121114"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "125 911",
+      "valor" : "125911"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "126 683",
+      "valor" : "126683"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "144 819",
+      "valor" : "144819"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "151 824",
+      "valor" : "151824"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "216 105 *",
+      "valor" : "216105"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "607 238 *",
+      "valor" : "607238"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "667 386 *",
+      "valor" : "667386"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "719 465",
+      "valor" : "719465"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "1 134 533 *",
+      "valor" : "1134533"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 350 638",
+      "valor" : "1350638"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "3 644 272 *",
+      "valor" : "3644272"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 311 658",
+      "valor" : "4311658"
+    } ],
+    "2022" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "3 733",
+      "valor" : "3733"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "7 792",
+      "valor" : "7792"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "8 220",
+      "valor" : "8220"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "9 662",
+      "valor" : "9662"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "11 996",
+      "valor" : "11996"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "12 476",
+      "valor" : "12476"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "20 265",
+      "valor" : "20265"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "23 998",
+      "valor" : "23998"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "24 699",
+      "valor" : "24699"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "26 607",
+      "valor" : "26607"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "28 785 *",
+      "valor" : "28785"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "31 694",
+      "valor" : "31694"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "39 486",
+      "valor" : "39486"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "40 512",
+      "valor" : "40512"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "48 364",
+      "valor" : "48364"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "48 732",
+      "valor" : "48732"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "58 026",
+      "valor" : "58026"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "66 672",
+      "valor" : "66672"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "67 794",
+      "valor" : "67794"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "78 668",
+      "valor" : "78668"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "80 270",
+      "valor" : "80270"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "102 621 *",
+      "valor" : "102621"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "117 486 *",
+      "valor" : "117486"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "126 000",
+      "valor" : "126000"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "131 406",
+      "valor" : "131406"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "132 248",
+      "valor" : "132248"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "150 699",
+      "valor" : "150699"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "158 855",
+      "valor" : "158855"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "226 409 *",
+      "valor" : "226409"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "624 320 *",
+      "valor" : "624320"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "697 303 *",
+      "valor" : "697303"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "741 806",
+      "valor" : "741806"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "1 173 750 *",
+      "valor" : "1173750"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 400 159",
+      "valor" : "1400159"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "3 772 081 *",
+      "valor" : "3772081"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 469 384",
+      "valor" : "4469384"
+    } ],
+    "2023" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "3 849",
+      "valor" : "3849"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "8 085",
+      "valor" : "8085"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "8 499",
+      "valor" : "8499"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "10 021",
+      "valor" : "10021"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "12 384",
+      "valor" : "12384"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "13 140 *",
+      "valor" : "13140"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "20 714",
+      "valor" : "20714"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "24 563",
+      "valor" : "24563"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "25 719",
+      "valor" : "25719"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "27 956 *",
+      "valor" : "27956"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "30 256 *",
+      "valor" : "30256"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "32 588",
+      "valor" : "32588"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 673",
+      "valor" : "40673"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "41 679",
+      "valor" : "41679"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "49 546",
+      "valor" : "49546"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "50 178",
+      "valor" : "50178"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "59 567",
+      "valor" : "59567"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "67 702",
+      "valor" : "67702"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "69 208 *",
+      "valor" : "69208"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "80 086",
+      "valor" : "80086"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "82 348",
+      "valor" : "82348"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "104 074 *",
+      "valor" : "104074"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "123 089 *",
+      "valor" : "123089"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "129 592",
+      "valor" : "129592"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "134 330",
+      "valor" : "134330"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "136 092 *",
+      "valor" : "136092"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "155 311",
+      "valor" : "155311"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "164 048",
+      "valor" : "164048"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "237 283 *",
+      "valor" : "237283"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "635 328 *",
+      "valor" : "635328"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "731 712 *",
+      "valor" : "731712"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "758 417",
+      "valor" : "758417"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "1 202 456 *",
+      "valor" : "1202456"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 439 739",
+      "valor" : "1439739"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "3 865 067 *",
+      "valor" : "3865067"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 596 779",
+      "valor" : "4596779"
+    } ],
+    "2024" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "3 923",
+      "valor" : "3923"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "8 349 *",
+      "valor" : "8349"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "8 728 *",
+      "valor" : "8728"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "10 406 *",
+      "valor" : "10406"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "12 611",
+      "valor" : "12611"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "13 460",
+      "valor" : "13460"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "21 263",
+      "valor" : "21263"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "25 186",
+      "valor" : "25186"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "26 601 *",
+      "valor" : "26601"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "28 838 *",
+      "valor" : "28838"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "31 229",
+      "valor" : "31229"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "33 757 *",
+      "valor" : "33757"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "42 106 *",
+      "valor" : "42106"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "42 770 *",
+      "valor" : "42770"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "50 860 *",
+      "valor" : "50860"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "51 498 *",
+      "valor" : "51498"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "61 266 *",
+      "valor" : "61266"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "68 675",
+      "valor" : "68675"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "70 904",
+      "valor" : "70904"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "81 286",
+      "valor" : "81286"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "84 364",
+      "valor" : "84364"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "104 990",
+      "valor" : "104990"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "126 567 *",
+      "valor" : "126567"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "133 524 *",
+      "valor" : "133524"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "136 219",
+      "valor" : "136219"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "140 378 *",
+      "valor" : "140378"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "160 125 *",
+      "valor" : "160125"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "169 216 *",
+      "valor" : "169216"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "244 417 *",
+      "valor" : "244417"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "646 750 *",
+      "valor" : "646750"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "752 226 *",
+      "valor" : "752226"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "773 317",
+      "valor" : "773317"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "1 232 483 *",
+      "valor" : "1232483"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "1 476 900 *",
+      "valor" : "1476900"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "3 959 456 *",
+      "valor" : "3959456"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "4 711 682 *",
+      "valor" : "4711682"
+    } ],
+    "2025" : [ {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "4 007",
+      "valor" : "4007"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "8 478",
+      "valor" : "8478"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "8 807",
+      "valor" : "8807"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "10 448",
+      "valor" : "10448"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "12 577",
+      "valor" : "12577"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "13 477",
+      "valor" : "13477"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "21 714",
+      "valor" : "21714"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "25 721",
+      "valor" : "25721"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "26 774",
+      "valor" : "26774"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "29 184",
+      "valor" : "29184"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "31 851",
+      "valor" : "31851"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "34 654",
+      "valor" : "34654"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "43 132",
+      "valor" : "43132"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "43 983",
+      "valor" : "43983"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "51 969",
+      "valor" : "51969"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "52 790",
+      "valor" : "52790"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "62 417",
+      "valor" : "62417"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "70 071",
+      "valor" : "70071"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "72 285",
+      "valor" : "72285"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "82 648",
+      "valor" : "82648"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "85 762",
+      "valor" : "85762"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "106 482",
+      "valor" : "106482"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "128 072",
+      "valor" : "128072"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "137 348",
+      "valor" : "137348"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "138 333",
+      "valor" : "138333"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "144 037",
+      "valor" : "144037"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "164 122",
+      "valor" : "164122"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "173 221",
+      "valor" : "173221"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "247 640",
+      "valor" : "247640"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "660 193",
+      "valor" : "660193"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Não residencial",
+      "ind_string" : "763 906",
+      "valor" : "763906"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "788 265",
+      "valor" : "788265"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "1 263 581",
+      "valor" : "1263581"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 511 221",
+      "valor" : "1511221"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Residencial",
+      "ind_string" : "4 047 693",
+      "valor" : "4047693"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 811 599",
+      "valor" : "4811599"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]
