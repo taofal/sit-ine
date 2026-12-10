@@ -1,0 +1,131 @@
+# Entrega — INE — 2026-12-10
+
+- **Enviado por:** API JSON do INE (extração própria, script 3_scripts/extrair_ine.py)
+- **Recebido em:** 2026-12-10
+- **Data de extração (da fonte):** campo `DataExtracao` de cada ficheiro
+- **Âmbito:** ver extrações abaixo
+- **Contrato / base legal:** 
+- **Ficheiros:** `<varcd>_dados_<hash>.json` (resposta de dados, exatamente como devolvida) e `<varcd>_meta.json` (metadados)
+- **Notas da ficha técnica:** ver `MetaInfUrl` em cada ficheiro de dados
+- **Restrições de reutilização:** 
+
+## Extração — 2026-12-10 05:56 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0009600** Água distribuída por habitante (Série 2011 - m³/ hab.) — 156 valores, 1 ficheiros novos
+    - `0009600_dados_c7798e995b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009600&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009598** Água captada (Série 2011 - m³) — 624 valores, 1 ficheiros novos
+    - `0009598_dados_0f6d5e1066.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009598&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009601** Águas residuais drenadas (Série 2011 - m³) — 624 valores, 1 ficheiros novos
+    - `0009601_dados_5d6618a807.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009601&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009602** Águas residuais drenadas por habitante (Série 2011 - m³/ hab.) — 156 valores, 1 ficheiros novos
+    - `0009602_dados_200bf4abe0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009602&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009603** Águas residuais tratadas em estações de tratamento de águas residuais (m³) — 540 valores, 1 ficheiros novos
+    - `0009603_dados_4c893675eb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009603&lang=PT&Dim1=S7A2014,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009607** Estações de tratamento de águas residuais (N.º) — 780 valores, 1 ficheiros novos
+    - `0009607_dados_e0bebdee41.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009607&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009609** Perdas nos sistemas de abastecimento de água (Série 2011 - m³) — 156 valores, 1 ficheiros novos
+    - `0009609_dados_9f90469f46.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009609&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013558** Água captada (Série 2011 - m³) — 96 valores, 1 ficheiros novos
+    - `0013558_dados_f3601f55c6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013558&lang=PT&Dim1=S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013561** Águas residuais drenadas (Série 2011 - m³) — 96 valores, 1 ficheiros novos
+    - `0013561_dados_7fd0ff785d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013561&lang=PT&Dim1=S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013562** Águas residuais drenadas por habitante (Série 2011 - m³/ hab.) — 24 valores, 1 ficheiros novos
+    - `0013562_dados_65bbe2527e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013562&lang=PT&Dim1=S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013563** Águas residuais tratadas em estações de tratamento de águas residuais (m³) — 120 valores, 1 ficheiros novos
+    - `0013563_dados_ea4b804339.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013563&lang=PT&Dim1=S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013567** Estações de tratamento de águas residuais (N.º) — 120 valores, 1 ficheiros novos
+    - `0013567_dados_a6a63f0147.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013567&lang=PT&Dim1=S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013568** Perdas nos sistemas de abastecimento de água (Série 2011 - m³) — 24 valores, 1 ficheiros novos
+    - `0013568_dados_6c237e2ad6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013568&lang=PT&Dim1=S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012561** Óbitos de 16 e mais anos de idade de empregados e de desempregados à procura de novo emprego (N.º) — 20736 valores, 1 ficheiros novos
+    - `0012561_dados_868c615d27.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012561&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012562** Óbitos de menos de 1 ano (N.º) — 20736 valores, 1 ficheiros novos
+    - `0012562_dados_3b3459ea22.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012562&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014620** Edifícios (N.º) — 660 valores, 1 ficheiros novos
+    - `0014620_dados_1fdb53de04.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014620&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014621** Edifícios (N.º) — 384 valores, 1 ficheiros novos
+    - `0014621_dados_ce37a5bf93.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014621&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014622** Alojamentos familiares clássicos de residência habitual (N.º) — 48 valores, 1 ficheiros novos
+    - `0014622_dados_42d6d726eb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014622&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014623** Alojamentos (N.º) — 168 valores, 1 ficheiros novos
+    - `0014623_dados_32f7e64773.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014623&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014624** Alojamentos familiares clássicos (N.º) — 660 valores, 1 ficheiros novos
+    - `0014624_dados_065e79e0b6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014624&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014625** Alojamentos familiares clássicos de residência habitual (N.º) — 1452 valores, 1 ficheiros novos
+    - `0014625_dados_8706ea1e71.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014625&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014626** Alojamentos familiares clássicos de residência habitual (N.º) — 96 valores, 1 ficheiros novos
+    - `0014626_dados_2871a6871c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014626&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014627** Agregados domésticos privados (N.º) — 23040 valores, 1 ficheiros novos
+    - `0014627_dados_ca303d8f2c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014627&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014628** Agregados domésticos privados (N.º) — 6120 valores, 1 ficheiros novos
+    - `0014628_dados_1a382c2a57.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014628&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014629** Núcleos familiares (N.º) — 180 valores, 1 ficheiros novos
+    - `0014629_dados_c3a3bb65a2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014629&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014630** População residente (N.º) — 180 valores, 1 ficheiros novos
+    - `0014630_dados_397d4b3aaa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014630&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014631** População residente (N.º) — 3240 valores, 1 ficheiros novos
+    - `0014631_dados_a5099991c9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014631&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014632** População residente (N.º) — 43776 valores, 12 ficheiros novos
+    - `0014632_dados_758953fd2a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0014632_dados_cb6ef4f8c0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0014632_dados_8b272eda86.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0014632_dados_a8b9c719c6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0014632_dados_7e860d09b6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0014632_dados_38b63a37b8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0014632_dados_d6be543567.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0014632_dados_e2df640d16.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0014632_dados_e6ac64c4d0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0014632_dados_01a48aef5d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0014632_dados_2a7f95ae35.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0014632_dados_6c862e225e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014632&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0014633** População residente (N.º) — 43776 valores, 12 ficheiros novos
+    - `0014633_dados_199235b6da.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0014633_dados_1e8cf4b661.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0014633_dados_16697fe4e7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0014633_dados_86d1ee29a5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0014633_dados_950a05fdc6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0014633_dados_275faf1383.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0014633_dados_2d22fa28b5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0014633_dados_c04027810e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0014633_dados_221a08e12a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0014633_dados_fe29aef97e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0014633_dados_3989044e1d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0014633_dados_d64befc34b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014633&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0014634** População residente (N.º) — 7128 valores, 1 ficheiros novos
+    - `0014634_dados_30f457385d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014634&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014635** População ativa (N.º) — 13320 valores, 1 ficheiros novos
+    - `0014635_dados_a739198513.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014635&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014636** População empregada (N.º) — 1080 valores, 1 ficheiros novos
+    - `0014636_dados_0827672d0e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014636&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014637** População residente (N.º) — 8100 valores, 1 ficheiros novos
+    - `0014637_dados_9429457525.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014637&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0013914** Superfície das áreas protegidas (ha) — 624 valores, 1 ficheiros novos
+    - `0013914_dados_03bfa6aa36.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013914&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013927** Superfície da Rede Natura 2000 (ha) — 48 valores, 1 ficheiros novos
+    - `0013927_dados_49d2bd45a9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013927&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013928** Superfície dos Sítios (ha) da Rede Natura 2000 — 48 valores, 1 ficheiros novos
+    - `0013928_dados_f33724b5db.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013928&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013929** Superfície das Zonas de Proteção Especial (ha) da Rede Natura 2000 — 48 valores, 1 ficheiros novos
+    - `0013929_dados_8d1b50d108.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013929&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013930** Superfície dos Sítios (ha) da Convenção de Ramsar — 48 valores, 1 ficheiros novos
+    - `0013930_dados_6051b41677.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013930&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013931** Proporção de superfície da Rede Natura 2000 (%) — 48 valores, 1 ficheiros novos
+    - `0013931_dados_d3ca87b4a1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013931&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013932** Proporção de superfície dos sítios (%) da Rede Natura 2000 — 48 valores, 1 ficheiros novos
+    - `0013932_dados_07cef777f3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013932&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013933** Proporção de superfície de zonas de proteção especial (%) da Rede Natura 2000 — 48 valores, 1 ficheiros novos
+    - `0013933_dados_997c9786c2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013933&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013934** Proporção de superfície dos sítios (%) da Convenção de Ramsar — 48 valores, 1 ficheiros novos
+    - `0013934_dados_9288dcc78b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013934&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013935** Proporção de superfície das áreas protegidas (%) — 48 valores, 1 ficheiros novos
+    - `0013935_dados_7dbbf73bb2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013935&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014458** Vendas de combustíveis líquidos e gasosos (t) das empresas — 900 valores, 1 ficheiros novos
+    - `0014458_dados_80617f90fa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014458&lang=PT&Dim1=S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014156** Consumo de energia elétrica (kWh) — 480 valores, 1 ficheiros novos
+    - `0014156_dados_d47152ff23.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014156&lang=PT&Dim1=S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014157** Consumidores de energia elétrica (N.º) — 480 valores, 1 ficheiros novos
+    - `0014157_dados_5618477875.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014157&lang=PT&Dim1=S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014158** Consumo total de energia elétrica por consumidor (kWh/ cons.) — 60 valores, 1 ficheiros novos
+    - `0014158_dados_3208f3f850.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014158&lang=PT&Dim1=S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014159** Consumo doméstico de energia elétrica por consumidor (kWh/ cons.) — 0 valores, 0 ficheiros novos; FALHAS: S7A2020…S7A2024: orçamento da volta esgotado
