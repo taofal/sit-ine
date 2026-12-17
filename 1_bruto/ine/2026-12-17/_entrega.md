@@ -253,3 +253,8 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0008280** Despesas em atividades e equipamentos desportivos (€) das câmaras municipais — 2376 valores, 1 ficheiros novos
     - `0008280_dados_af239dafd6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008280&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
 - **0010322** Despesas das câmaras municipais em cultura e desporto no total de despesas (%) — 0 valores, 0 ficheiros novos; FALHAS: metadados: orçamento da volta esgotado
+
+## Extração — 2026-12-17 19:08 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0010322** Despesas das câmaras municipais em cultura e desporto no total de despesas (%) — 0 valores, 0 ficheiros novos; FALHAS: metadados: INE recusou: HTTP Error 403: Forbidden
