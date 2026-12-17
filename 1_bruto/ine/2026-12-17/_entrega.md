@@ -130,3 +130,126 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0008187** Óbitos fetais (N.º) — 2028 valores, 1 ficheiros novos
     - `0008187_dados_000ef109c1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008187&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
 - **0008190** Óbitos de menos de 1 ano (N.º) — 0 valores, 0 ficheiros novos; FALHAS: metadados: orçamento da volta esgotado
+
+## Extração — 2026-12-17 13:30 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0008190** Óbitos de menos de 1 ano (N.º) — 2028 valores, 1 ficheiros novos
+    - `0008190_dados_d66f4db933.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008190&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008195** Óbitos de 16 e mais anos de idade de empregados e de desempregados à procura de novo emprego (N.º) — 67392 valores, 3 ficheiros novos
+    - `0008195_dados_06db05603a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008195&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008195_dados_e74887386a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008195&lang=PT&Dim1=S7A2016,S7A2017,S7A2018,S7A2019,S7A2020&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008195_dados_76a10739a4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008195&lang=PT&Dim1=S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008196** Óbitos de 16 e mais anos de idade de empregados e de desempregados à procura de novo emprego (N.º) — 5184 valores, 1 ficheiros novos
+    - `0008196_dados_cf7fa2526b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008196&lang=PT&Dim1=S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008235** Óbitos (N.º) — 360 valores, 1 ficheiros novos
+    - `0008235_dados_07c71f7554.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008235&lang=PT&Dim1=S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009617** Proporção de massas de água com bom estado/ potencial ecológico (%) — 55 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Portugal
+    - `0009617_dados_44e293859a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009617&lang=PT&Dim1=S7A2012,S7A2015,S7A2018,S7A2021,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11
+- **0009642** Proporção da superfície das massas de água com bom estado/ potencial ecológico (% da área total) — 55 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Portugal
+    - `0009642_dados_495b697f05.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009642&lang=PT&Dim1=S7A2012,S7A2015,S7A2018,S7A2021,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11
+- **0010041** Proporção da superfície das massas de água superficiais (% da área total) — 132 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Portugal
+    - `0010041_dados_bc234c4d50.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010041&lang=PT&Dim1=S7A2015,S7A2018,S7A2021,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11
+- **0014417** Edifícios (N.º) — 72 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014417_dados_e6d372a0cc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014417&lang=PT&Dim1=S7A1940,S7A1950,S7A1960,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0011613** Densidade populacional (N.º/ km²) — 72 valores, 1 ficheiros novos
+    - `0011613_dados_1cdbc428df.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011613&lang=PT&Dim1=S7A2011,S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0014380** População (N.º) — 972 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014380_dados_670a812bdb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014380&lang=PT&Dim1=S7A1940,S7A1950,S7A1960,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0014406** Agregados domésticos privados/ famílias clássicas (N.º) — 144 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014406_dados_6eee226b0e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014406&lang=PT&Dim1=S7A1864,S7A1878,S7A1890,S7A1900,S7A1911,S7A1920,S7A1930,S7A1940,S7A1950,S7A1960,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0014407** População de nacionalidade estrangeira (N.º) — 378 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014407_dados_923f016176.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014407&lang=PT&Dim1=S7A1890,S7A1900,S7A1911,S7A1920,S7A1930,S7A1940,S7A1950,S7A1960,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0013041** Rendas de novos contratos de arrendamento de alojamentos familiares (Metodologia 2021 - €/ m²) — 180 valores, 1 ficheiros novos
+    - `0013041_dados_b0b787128b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013041&lang=PT&Dim1=S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014377** Alojamentos ocupados (N.º) — 189 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014377_dados_b364440622.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014377&lang=PT&Dim1=S7A1960,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0014376** Alojamentos ocupados como residência habitual (N.º) — 144 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014376_dados_3bac2ca290.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014376&lang=PT&Dim1=S7A1864,S7A1878,S7A1890,S7A1900,S7A1911,S7A1920,S7A1930,S7A1940,S7A1950,S7A1960,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0014379** População (N.º) — 1215 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014379_dados_ef5220f90b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014379&lang=PT&Dim1=S7A1878,S7A1890,S7A1900,S7A1911,S7A1920,S7A1930,S7A1940,S7A1950,S7A1960,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0008565** Museus (N.º) — 144 valores, 1 ficheiros novos
+    - `0008565_dados_a869fc5a49.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008565&lang=PT&Dim1=S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008566** Visitantes (N.º) de museus — 144 valores, 1 ficheiros novos
+    - `0008566_dados_e8ff676e83.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008566&lang=PT&Dim1=S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008567** Visitantes inseridos em grupos escolares (N.º) de museus — 144 valores, 1 ficheiros novos
+    - `0008567_dados_23df8aa12f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008567&lang=PT&Dim1=S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008568** Visitantes estrangeiros (N.º) de museus — 144 valores, 1 ficheiros novos
+    - `0008568_dados_5263a42f0e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008568&lang=PT&Dim1=S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008569** Bens dos museus (N.º) — 144 valores, 1 ficheiros novos
+    - `0008569_dados_b24f9772c2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008569&lang=PT&Dim1=S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010314** Visitantes por museu (N.º) — 120 valores, 1 ficheiros novos
+    - `0010314_dados_ee549ccf71.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010314&lang=PT&Dim1=S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010315** Proporção de visitantes inseridos em grupos escolares de museus (%) — 120 valores, 1 ficheiros novos
+    - `0010315_dados_6c396777b3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010315&lang=PT&Dim1=S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010327** Museus em atividade (N.º) — 120 valores, 1 ficheiros novos
+    - `0010327_dados_6a2f979d44.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010327&lang=PT&Dim1=S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014354** População presente (N.º) — 378 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014354_dados_7fbb16d0a9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014354&lang=PT&Dim1=S7A1864,S7A1878,S7A1890,S7A1900,S7A1911,S7A1920,S7A1930,S7A1940,S7A1950,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0014353** População residente (N.º) — 432 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014353_dados_8e752ca89a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014353&lang=PT&Dim1=S7A1864,S7A1878,S7A1890,S7A1900,S7A1911,S7A1920,S7A1930,S7A1940,S7A1950,S7A1960,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0014358** População (N.º) — 1182 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014358_dados_0345f38976.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014358&lang=PT&Dim1=S7A1864,S7A1878&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0014359** Índice de envelhecimento (N.º) — 144 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014359_dados_728155c172.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014359&lang=PT&Dim1=S7A1864,S7A1878,S7A1890,S7A1900,S7A1911,S7A1920,S7A1930,S7A1940,S7A1950,S7A1960,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0014360** População (N.º) — 3024 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014360_dados_b0c7f4a953.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014360&lang=PT&Dim1=S7A1864,S7A1878,S7A1890,S7A1900,S7A1911,S7A1920,S7A1930,S7A1940,S7A1950,S7A1960,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0014362** Relação de masculinidade (N.º) — 144 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014362_dados_c9d79db323.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014362&lang=PT&Dim1=S7A1864,S7A1878,S7A1890,S7A1900,S7A1911,S7A1920,S7A1930,S7A1940,S7A1950,S7A1960,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0014164** População (N.º) — 6885 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Área Metropolitana do Porto, Norte
+    - `0014164_dados_fe912a51ce.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014164&lang=PT&Dim1=S7A1890,S7A1900,S7A1911,S7A1920,S7A1930,S7A1940,S7A1950,S7A1960,S7A1970,S7A1981,S7A1991,S7A2001,S7A2011,S7A2021&Dim2=10308,112,10302,11314,10312,10303,11308,11312,PT
+- **0014136** Edifícios de habitação familiar clássica (Parque habitacional - N.º) — 12 valores, 1 ficheiros novos
+    - `0014136_dados_f981d3701e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014136&lang=PT&Dim1=S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014137** Alojamentos familiares clássicos (Parque habitacional - N.º) — 12 valores, 1 ficheiros novos
+    - `0014137_dados_25afdd0290.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014137&lang=PT&Dim1=S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008231** Bombeiros (N.º) — 300 valores, 1 ficheiros novos
+    - `0008231_dados_7bd389fdb1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008231&lang=PT&Dim1=S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009155** Receitas das operações não financeiras das câmaras municipais por habitante (€/ hab.) — 132 valores, 1 ficheiros novos
+    - `0009155_dados_d57225f888.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009155&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009157** Relação entre receitas e despesas das operações não financeiras (%) das câmaras municipais — 132 valores, 1 ficheiros novos
+    - `0009157_dados_cc650f7c4b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009157&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009158** Relação entre receitas e despesas correntes das operações não financeiras (%) das câmaras municipais — 132 valores, 1 ficheiros novos
+    - `0009158_dados_651275aec2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009158&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009159** Proporção de receitas próprias no total de receitas (%) das câmaras municipais — 132 valores, 1 ficheiros novos
+    - `0009159_dados_77302acc87.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009159&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009160** Proporção dos impostos nas receitas das operações não financeiras (%) das câmaras municipais — 132 valores, 1 ficheiros novos
+    - `0009160_dados_aa4a2be663.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009160&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009161** Proporção de fundos municipais nas receitas das operações não financeiras (%) das câmaras municipais — 132 valores, 1 ficheiros novos
+    - `0009161_dados_78ef22a217.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009161&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009162** Proporção de participação comunitária em projetos cofinanciados nas receitas de capital das operações não financeiras (%) das câmaras municipais — 132 valores, 1 ficheiros novos
+    - `0009162_dados_58bcd32962.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009162&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009163** Proporção de despesas com pessoal no total de despesas (%) das câmaras municipais — 132 valores, 1 ficheiros novos
+    - `0009163_dados_9efb6816be.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009163&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009165** Proporção de aquisições de bens de capital no total de despesas (%) das câmaras municipais — 132 valores, 1 ficheiros novos
+    - `0009165_dados_293262c59b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009165&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009480** Receitas (€) das câmaras municipais — 2904 valores, 1 ficheiros novos
+    - `0009480_dados_8faafaf5cb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009480&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009481** Despesas (€) das câmaras municipais — 1980 valores, 1 ficheiros novos
+    - `0009481_dados_a6ff001810.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009481&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013569** Nados-vivos (N.º) — 624 valores, 1 ficheiros novos
+    - `0013569_dados_e90f03e3f5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013569&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0007985** Despesas em atividades culturais e criativas (€) das câmaras municipais — 396 valores, 1 ficheiros novos
+    - `0007985_dados_928330ce9d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007985&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008057** Despesas em património cultural (€) das câmaras municipais — 2376 valores, 1 ficheiros novos
+    - `0008057_dados_38205a507a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008057&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008058** Despesas em bibliotecas e arquivos (€) das câmaras municipais — 1584 valores, 1 ficheiros novos
+    - `0008058_dados_13feddaabb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008058&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008059** Despesas em livros e publicações periódicas (€) das câmaras municipais — 1584 valores, 1 ficheiros novos
+    - `0008059_dados_ee29278fc5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008059&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008060** Despesas em artes visuais (€) das câmaras municipais — 1980 valores, 1 ficheiros novos
+    - `0008060_dados_d801adf77c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008060&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008061** Despesas em artes do espetáculo (€) das câmaras municipais — 3168 valores, 1 ficheiros novos
+    - `0008061_dados_8cad845492.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008061&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008062** Despesas em audiovisual e multimédia (€) das câmaras municipais — 1980 valores, 1 ficheiros novos
+    - `0008062_dados_c8e82b2d4d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008062&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008063** Despesas em arquitetura (€) das câmaras municipais — 1188 valores, 1 ficheiros novos
+    - `0008063_dados_2b82609605.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008063&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008064** Despesas em atividades interdisciplinares (€) das câmaras municipais — 1584 valores, 1 ficheiros novos
+    - `0008064_dados_093f266174.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008064&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008278** Despesas em publicidade (€) das câmaras municipais — 1188 valores, 1 ficheiros novos
+    - `0008278_dados_e0df0373e9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008278&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008279** Despesas em artesanato (€) das câmaras municipais — 1188 valores, 1 ficheiros novos
+    - `0008279_dados_ae0618aed4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008279&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008280** Despesas em atividades e equipamentos desportivos (€) das câmaras municipais — 2376 valores, 1 ficheiros novos
+    - `0008280_dados_af239dafd6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008280&lang=PT&Dim1=S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010322** Despesas das câmaras municipais em cultura e desporto no total de despesas (%) — 0 valores, 0 ficheiros novos; FALHAS: metadados: orçamento da volta esgotado
