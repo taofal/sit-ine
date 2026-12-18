@@ -253,3 +253,126 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
     - `0008085_dados_7acd706caa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008085&lang=PT&Dim1=S7A2017&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
     - `0008085_dados_34d19b6540.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008085&lang=PT&Dim1=S7A2018&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
     - `0008085_dados_fdba3e9815.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008085&lang=PT&Dim1=S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+
+## Extração — 2026-12-18 16:31 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0008085** Nados-vivos (N.º) — 112320 valores, 4 ficheiros novos
+    - `0008085_dados_36f650e5a4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008085&lang=PT&Dim1=S7A2020&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008085_dados_1985a50c86.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008085&lang=PT&Dim1=S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008085_dados_f839895787.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008085&lang=PT&Dim1=S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008085_dados_229d29e39b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008085&lang=PT&Dim1=S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008086** Nados-vivos (N.º) — 6084 valores, 1 ficheiros novos
+    - `0008086_dados_959aacb0b0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008086&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008087** Nados-vivos (N.º) — 936 valores, 1 ficheiros novos
+    - `0008087_dados_e213471d7c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008087&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008088** Nados-vivos (N.º) — 91260 valores, 4 ficheiros novos
+    - `0008088_dados_1cead3d981.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008088&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008088_dados_10482fc583.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008088&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008088_dados_17d9d3ad23.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008088&lang=PT&Dim1=S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008088_dados_259c7ddd8b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008088&lang=PT&Dim1=S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008089** Nados-vivos (N.º) — 105456 valores, 5 ficheiros novos
+    - `0008089_dados_0d4a94bd96.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008089&lang=PT&Dim1=S7A2011,S7A2012,S7A2013&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008089_dados_bb011f4cf5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008089&lang=PT&Dim1=S7A2014,S7A2015,S7A2016&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008089_dados_8776c81a88.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008089&lang=PT&Dim1=S7A2017,S7A2018,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008089_dados_1bbd0f64d0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008089&lang=PT&Dim1=S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008089_dados_7bf2ae5067.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008089&lang=PT&Dim1=S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008090** Nados-vivos (N.º) — 170352 valores, 7 ficheiros novos
+    - `0008090_dados_50f53caf06.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008090&lang=PT&Dim1=S7A2011,S7A2012&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008090_dados_8ea6ff1fb2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008090&lang=PT&Dim1=S7A2013,S7A2014&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008090_dados_59ae04c05c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008090&lang=PT&Dim1=S7A2015,S7A2016&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008090_dados_6622e61f9f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008090&lang=PT&Dim1=S7A2017,S7A2018&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008090_dados_b5aa6376d1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008090&lang=PT&Dim1=S7A2019,S7A2020&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008090_dados_c917eeee91.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008090&lang=PT&Dim1=S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008090_dados_1b18251312.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008090&lang=PT&Dim1=S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008091** Nados-vivos (N.º) — 77220 valores, 3 ficheiros novos
+    - `0008091_dados_07927c9a77.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008091&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008091_dados_78845ef345.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008091&lang=PT&Dim1=S7A2016,S7A2017,S7A2018,S7A2019,S7A2020&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008091_dados_fa3d53ee3f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008091&lang=PT&Dim1=S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008092** Nados-vivos (N.º) — 365040 valores, 13 ficheiros novos
+    - `0008092_dados_c4174d4642.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2011&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_cb346fff1b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2012&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_f13944c158.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2013&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_4d71f649a4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2014&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_41a8c4f378.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_e60d7016fb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2016&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_6a9c282883.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2017&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_aa89fa1a2c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2018&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_2a7351fed5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_246476112e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2020&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_d7a827ceff.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_01172bfc7e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008092_dados_ba122a24dc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008092&lang=PT&Dim1=S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008093** Nados-vivos (N.º) — 25740 valores, 1 ficheiros novos
+    - `0008093_dados_1e267e73af.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008093&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008094** Nados-vivos (N.º) — 18720 valores, 1 ficheiros novos
+    - `0008094_dados_55f61d252a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008094&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008095** Nados-vivos (N.º) — 18876 valores, 1 ficheiros novos
+    - `0008095_dados_333afe5755.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008095&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008096** Nados-vivos (N.º) — 13728 valores, 1 ficheiros novos
+    - `0008096_dados_90748f8a12.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008096&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008097** Nados-vivos (N.º) — 12168 valores, 1 ficheiros novos
+    - `0008097_dados_bd4e547fa1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008097&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008098** Nados-vivos (N.º) — 12168 valores, 1 ficheiros novos
+    - `0008098_dados_d7fa318605.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008098&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008099** Nados-vivos (N.º) — 28080 valores, 1 ficheiros novos
+    - `0008099_dados_4df87fa80d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008099&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008122** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 19968 valores, 1 ficheiros novos
+    - `0008122_dados_67f72269f7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008122&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008123** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 34944 valores, 2 ficheiros novos
+    - `0008123_dados_dd5e7f1f36.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008123&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008123_dados_07791d40d7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008123&lang=PT&Dim1=S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008124** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 24960 valores, 1 ficheiros novos
+    - `0008124_dados_4acea17f06.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008124&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008125** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 14976 valores, 1 ficheiros novos
+    - `0008125_dados_93c2c62577.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008125&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008126** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 4992 valores, 1 ficheiros novos
+    - `0008126_dados_96695b36df.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008126&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008127** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 8736 valores, 1 ficheiros novos
+    - `0008127_dados_51abbbcc41.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008127&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008128** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 6240 valores, 1 ficheiros novos
+    - `0008128_dados_c84f6f99a6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008128&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008129** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 3744 valores, 1 ficheiros novos
+    - `0008129_dados_c76076e927.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008129&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008130** Casamentos celebrados (Entre pessoas de sexo oposto, cônjuges viúvos e divorciados - N.º) — 22464 valores, 1 ficheiros novos
+    - `0008130_dados_2f0ad2afb8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008130&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008131** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 18876 valores, 1 ficheiros novos
+    - `0008131_dados_332043b15c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008131&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008132** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 5616 valores, 1 ficheiros novos
+    - `0008132_dados_27561ac690.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008132&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008133** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 9984 valores, 1 ficheiros novos
+    - `0008133_dados_8b896571f2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008133&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008134** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 468 valores, 1 ficheiros novos
+    - `0008134_dados_cf1b96bfa6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008134&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008135** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 468 valores, 1 ficheiros novos
+    - `0008135_dados_cba397269a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008135&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008136** Casamentos celebrados (Entre pessoas de sexo oposto, cônjuges viúvas e divorciadas - N.º) — 22464 valores, 1 ficheiros novos
+    - `0008136_dados_1cbc89ae3c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008136&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008137** Casamentos celebrados (N.º) — 2028 valores, 1 ficheiros novos
+    - `0008137_dados_37a8d72f75.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008137&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008138** Casamentos celebrados (N.º) — 624 valores, 1 ficheiros novos
+    - `0008138_dados_3a7d23cb2a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008138&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008139** Casamentos celebrados entre pessoas do mesmo sexo (Masculino - N.º) — 39936 valores, 2 ficheiros novos
+    - `0008139_dados_376e0c9aef.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008139&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008139_dados_009ad64510.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008139&lang=PT&Dim1=S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008140** Casamentos celebrados entre pessoas do mesmo sexo (Masculino - N.º) — 2496 valores, 1 ficheiros novos
+    - `0008140_dados_2892a48627.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008140&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008141** Casamentos celebrados entre pessoas do mesmo sexo (Feminino - N.º) — 39936 valores, 2 ficheiros novos
+    - `0008141_dados_a6898bad98.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008141&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008141_dados_0243ade70d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008141&lang=PT&Dim1=S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008142** Casamentos celebrados entre pessoas do mesmo sexo (Feminino - N.º) — 2496 valores, 1 ficheiros novos
+    - `0008142_dados_c76bbebe1e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008142&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008143** Casamentos celebrados entre pessoas do mesmo sexo (Masculino - N.º) — 5616 valores, 1 ficheiros novos
+    - `0008143_dados_97a812c397.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008143&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008144** Casamentos celebrados entre pessoas do mesmo sexo (Feminino - N.º) — 5616 valores, 1 ficheiros novos
+    - `0008144_dados_0a63d2e45b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008144&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008145** Casamentos celebrados de cônjuges empregados (Entre pessoas de sexo oposto - N.º) — 20736 valores, 1 ficheiros novos
+    - `0008145_dados_787f63c6a9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008145&lang=PT&Dim1=S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008146** Cônjuges empregados (Nos casamentos, entre pessoas de sexo oposto - N.º) — 31104 valores, 2 ficheiros novos
+    - `0008146_dados_8314927c34.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008146&lang=PT&Dim1=S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008146_dados_978049734f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008146&lang=PT&Dim1=S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008147** Cônjuges empregados (Nos casamentos, entre pessoas de sexo oposto - N.º) — 67392 valores, 3 ficheiros novos
+    - `0008147_dados_a8dee39545.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008147&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008147_dados_c865f7b1a1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008147&lang=PT&Dim1=S7A2016,S7A2017,S7A2018,S7A2019,S7A2020&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0008147_dados_5a0fbc86ea.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008147&lang=PT&Dim1=S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008209** Proporção de casamentos católicos (Entre pessoas de sexo oposto - %) — 0 valores, 0 ficheiros novos; FALHAS: S7A2011…S7A2023: orçamento da volta esgotado
