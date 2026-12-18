@@ -376,3 +376,8 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
     - `0008147_dados_c865f7b1a1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008147&lang=PT&Dim1=S7A2016,S7A2017,S7A2018,S7A2019,S7A2020&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
     - `0008147_dados_5a0fbc86ea.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008147&lang=PT&Dim1=S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
 - **0008209** Proporção de casamentos católicos (Entre pessoas de sexo oposto - %) — 0 valores, 0 ficheiros novos; FALHAS: S7A2011…S7A2023: orçamento da volta esgotado
+
+## Extração — 2026-12-18 21:16 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0008209** Proporção de casamentos católicos (Entre pessoas de sexo oposto - %) — 0 valores, 0 ficheiros novos; FALHAS: S7A2011…S7A2023: INE recusou: HTTP Error 403: Forbidden
