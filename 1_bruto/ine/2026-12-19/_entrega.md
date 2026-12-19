@@ -379,3 +379,129 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0012342** População residente (N.º) nos alojamentos familiares clássicos de residência habitual propriedade dos ocupantes — 2520 valores, 1 ficheiros novos
     - `0012342_dados_99df258b77.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012342&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
 - **0012343** População residente (N.º) nos alojamentos familiares clássicos arrendados de residência habitual — 0 valores, 0 ficheiros novos; FALHAS: S7A2021…S7A2021: orçamento da volta esgotado
+
+## Extração — 2026-12-19 18:42 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0012343** População residente (N.º) nos alojamentos familiares clássicos arrendados de residência habitual — 2184 valores, 1 ficheiros novos
+    - `0012343_dados_55a6a38f71.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012343&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012344** População empregada (N.º) — 8712 valores, 1 ficheiros novos
+    - `0012344_dados_bbc8e70da3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012344&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012354** População empregada (N.º) — 1080 valores, 1 ficheiros novos
+    - `0012354_dados_2f4451e707.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012354&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012355** População residente (N.º) — 432 valores, 1 ficheiros novos
+    - `0012355_dados_9db0c86c46.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012355&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012356** População residente de nacionalidade portuguesa que já residiu no estrangeiro (N.º) — 26352 valores, 1 ficheiros novos
+    - `0012356_dados_e969962d0f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012356&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012357** Taxa de emprego (%) — 504 valores, 1 ficheiros novos
+    - `0012357_dados_5a0ab9a4d8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012357&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012358** População residente com pelo menos uma dificuldade (N.º) — 4788 valores, 1 ficheiros novos
+    - `0012358_dados_00a7579df9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012358&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012359** Dificuldades (N.º) da população residente com dificuldades — 114912 valores, 12 ficheiros novos
+    - `0012359_dados_15e3295d4f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012359_dados_928a4e75ed.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012359_dados_fdbcd1d59a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012359_dados_a29f5e5306.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012359_dados_40bba80671.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012359_dados_62fc4f7f06.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0012359_dados_5517f67391.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0012359_dados_bff0442416.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0012359_dados_a41e77f408.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0012359_dados_81159bd6e2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0012359_dados_a334fdab2d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0012359_dados_ce123ca617.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012359&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0012360** População residente com 15 e mais anos de idade com pelo menos uma dificuldade (N.º) — 5040 valores, 1 ficheiros novos
+    - `0012360_dados_d08b138bc0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012360&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012361** Proporção da população residente com 5 ou mais anos de idade com pelo menos uma dificuldade (%) — 36 valores, 1 ficheiros novos
+    - `0012361_dados_7d0e834b20.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012361&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012362** População residente com 5 ou mais anos de idade com dificuldades (N.º de dificuldades) — 16416 valores, 1 ficheiros novos
+    - `0012362_dados_25f38cadb9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012362&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012363** População residente com 15 e mais anos de idade com pelo menos uma dificuldade (N.º) — 4536 valores, 1 ficheiros novos
+    - `0012363_dados_7818a75803.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012363&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012364** População residente (N.º) — 7560 valores, 1 ficheiros novos
+    - `0012364_dados_92a54193af.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012364&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012365** População empregada (N.º) — 7056 valores, 1 ficheiros novos
+    - `0012365_dados_d2a278cddc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012365&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012366** População residente com 15 e mais anos de idade (N.º) — 70560 valores, 12 ficheiros novos
+    - `0012366_dados_d10ee45b22.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012366_dados_0975f2cd8e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012366_dados_4a40f7a623.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012366_dados_97fb8e8b51.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012366_dados_49753e52af.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012366_dados_6c9ff48a61.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0012366_dados_5ff1bec6b4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0012366_dados_0f280d7b89.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0012366_dados_f3ef43bdac.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0012366_dados_633de56d92.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0012366_dados_0fdfdcb617.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0012366_dados_b1ed7b9630.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012366&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0012367** População desempregada (N.º) — 6048 valores, 1 ficheiros novos
+    - `0012367_dados_9654a313b8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012367&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012368** População residente que entrou em Portugal após 2010 (N.º) — 4860 valores, 1 ficheiros novos
+    - `0012368_dados_4399f0b35b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012368&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012369** População residente empregada ou estudante (N.º) — 34020 valores, 12 ficheiros novos
+    - `0012369_dados_5815b45a00.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012369_dados_03265ae70d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012369_dados_d8b2e968ea.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012369_dados_3de18f3737.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012369_dados_f6cb159078.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012369_dados_cbfbb8fe5d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0012369_dados_7ce1cfe2d2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0012369_dados_4ce75b8c6c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0012369_dados_71d44a4d6e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0012369_dados_48e4799ef8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0012369_dados_10873fbc3e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0012369_dados_a6314e7dcc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012369&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0012370** População empregada (N.º) — 249480 valores, 12 ficheiros novos
+    - `0012370_dados_9a87887ece.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012370_dados_a7fef271cd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012370_dados_d78c3ce470.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012370_dados_84003b420a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012370_dados_01ad6f0ec1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012370_dados_b2b2698b4b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0012370_dados_f8714b91b9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0012370_dados_95dd3810e2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0012370_dados_73ec470d74.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0012370_dados_fb1822fed6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0012370_dados_29d12521ab.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0012370_dados_1bb5433427.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012370&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0012371** População residente que vive no alojamento a maior parte do ano (N.º) — 405648 valores, 12 ficheiros novos
+    - `0012371_dados_549f3be7aa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012371_dados_8e711e22b4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012371_dados_90011fcbfd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012371_dados_b0256cf9ec.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012371_dados_e87a5166c1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012371_dados_867c35b0b0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0012371_dados_9a0bd6c172.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0012371_dados_f5962ddc6d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0012371_dados_2a12ad6508.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0012371_dados_5d5973a732.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0012371_dados_30fcfca18e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0012371_dados_8535b130f3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012371&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0012372** População residente que vive no alojamento a maior parte do ano (e utiliza um segundo meio de transporte - N.º) — 33804 valores, 12 ficheiros novos
+    - `0012372_dados_28811ec08c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012372_dados_58e34cd3cc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012372_dados_f897a706d1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012372_dados_b7f5b6a711.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012372_dados_7a90f420eb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012372_dados_1de85af90c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0012372_dados_1017bc279f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0012372_dados_0db01d11e6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0012372_dados_d6874a6398.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0012372_dados_76e743365e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0012372_dados_10101e08ee.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0012372_dados_17bb462f9f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012372&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0012373** População residente que vive no alojamento a maior parte do ano (N.º) — 202824 valores, 12 ficheiros novos
+    - `0012373_dados_881e426682.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012373_dados_4d170351bb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012373_dados_5135ae9417.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012373_dados_33ed30377b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012373_dados_575e717699.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012373_dados_273ed2a416.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0012373_dados_af87a2b863.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0012373_dados_a18fee110a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0012373_dados_97d7dc9362.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0012373_dados_2fdc7c97e0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0012373_dados_d39769038a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0012373_dados_f49c2d1480.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0012374** Idade média (Ano) da população residente — 0 valores, 0 ficheiros novos; FALHAS: metadados: orçamento da volta esgotado
