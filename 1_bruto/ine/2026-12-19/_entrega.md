@@ -505,3 +505,128 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
     - `0012373_dados_d39769038a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=11
     - `0012373_dados_f49c2d1480.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012373&lang=PT&Dim1=S7A2021&Dim2=PT
 - **0012374** Idade média (Ano) da população residente — 0 valores, 0 ficheiros novos; FALHAS: metadados: orçamento da volta esgotado
+
+## Extração — 2026-12-19 22:25 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0012374** Idade média (Ano) da população residente — 12 valores, 1 ficheiros novos
+    - `0012374_dados_55a8b5d32d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012374&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012375** População residente em situação de união de facto (N.º) — 288 valores, 1 ficheiros novos
+    - `0012375_dados_f327dd16bc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012375&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012376** Dificuldades (N.º) da população residente com 15 e mais anos de idade com dificuldades — 120960 valores, 12 ficheiros novos
+    - `0012376_dados_5b9fe845c8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012376_dados_755170ea4e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012376_dados_2ce132826f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012376_dados_5a35676480.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012376_dados_c5771dcc74.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012376_dados_635246b10c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0012376_dados_e35ac1067e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0012376_dados_a1acb81b86.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0012376_dados_edd8883ae2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0012376_dados_6582a07410.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0012376_dados_36f5be2208.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0012376_dados_5a9b11be0b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012376&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0012377** Dificuldades (N.º) da população residente com 15 e mais anos de idade com dificuldades — 108864 valores, 12 ficheiros novos
+    - `0012377_dados_8bdd99958b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012377_dados_492fa38d9c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012377_dados_764f29ea7b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012377_dados_328eb57b4c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012377_dados_6f4f99e8c7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012377_dados_948a8db972.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0012377_dados_98d548e616.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0012377_dados_b922c014f9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0012377_dados_515801f692.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0012377_dados_12f59081d8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0012377_dados_0b85177145.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0012377_dados_aa50562e45.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012377&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0012378** População residente em alojamentos familiares clássicos, com 5 ou mais anos de idade com dificuldades em andar ou subir degraus (N.º) — 432 valores, 1 ficheiros novos
+    - `0012378_dados_c4d3867496.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012378&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012379** População residente (N.º) nos alojamentos familiares clássicos — 1296 valores, 1 ficheiros novos
+    - `0012379_dados_450e6accd3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012379&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012380** População residente (N.º) — 720 valores, 1 ficheiros novos
+    - `0012380_dados_b1ae28ae83.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012380&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012386** Alojamentos familiares clássicos de residência habitual (N.º) — 48 valores, 1 ficheiros novos
+    - `0012386_dados_a3464384d1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012386&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012387** Alojamentos familiares clássicos (N.º) — 48 valores, 1 ficheiros novos
+    - `0012387_dados_f153cfa307.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012387&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012388** Agregados domésticos privados (N.º) — 48 valores, 1 ficheiros novos
+    - `0012388_dados_a3735133b7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012388&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012389** População residente (N.º) — 180 valores, 1 ficheiros novos
+    - `0012389_dados_3be70ef337.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012389&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012390** População residente (N.º) — 8712 valores, 1 ficheiros novos
+    - `0012390_dados_850eefc7a7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012390&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012391** População residente (N.º) — 7128 valores, 1 ficheiros novos
+    - `0012391_dados_a51926929b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012391&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012392** População residente (N.º) — 10692 valores, 1 ficheiros novos
+    - `0012392_dados_a49fa6caed.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012392&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012393** Duração média dos movimentos pendulares (min) da população residente empregada ou estudante que utiliza modo de transporte coletivo — 12 valores, 1 ficheiros novos
+    - `0012393_dados_fe855c0f9e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012393&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012394** Duração média dos movimentos pendulares (min) da população residente empregada ou estudante que utiliza modo de transporte individual — 12 valores, 1 ficheiros novos
+    - `0012394_dados_5563e0b313.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012394&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012395** População residente (N.º) — 5940 valores, 1 ficheiros novos
+    - `0012395_dados_a1dc31ccf5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012395&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012396** Núcleos familiares (N.º) — 1368 valores, 1 ficheiros novos
+    - `0012396_dados_2702715a62.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012396&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012397** Filhos (N.º) nos núcleos familiares — 228 valores, 1 ficheiros novos
+    - `0012397_dados_6c87b62cdc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012397&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012398** Núcleos familiares (N.º) — 1500 valores, 1 ficheiros novos
+    - `0012398_dados_c319a0602e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012398&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012399** Filhos (N.º) nos núcleos familiares — 300 valores, 1 ficheiros novos
+    - `0012399_dados_2a7d0f40d2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012399&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012400** Crianças (N.º) nos núcleos familiares — 300 valores, 1 ficheiros novos
+    - `0012400_dados_1eeeb6f1ab.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012400&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012401** Filhos (N.º) nos Núcleos familiares com filhos — 204 valores, 1 ficheiros novos
+    - `0012401_dados_3f9a40a29c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012401&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012402** Núcleos familiares com filhos (N.º) — 1428 valores, 1 ficheiros novos
+    - `0012402_dados_3986fe8ebc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012402&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012403** Núcleos familiares com filhos com menos de 6 anos de idade (N.º) — 300 valores, 1 ficheiros novos
+    - `0012403_dados_e09014d156.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012403&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012404** Filhos (N.º) nos Núcleos familiares com filhos com menos de 6 anos de idade — 60 valores, 1 ficheiros novos
+    - `0012404_dados_9e77dacf09.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012404&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012405** Núcleos familiares monoparentais (N.º) — 6048 valores, 1 ficheiros novos
+    - `0012405_dados_52115fa3fa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012405&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012406** Núcleos familiares reconstituídos (N.º) — 2268 valores, 1 ficheiros novos
+    - `0012406_dados_9e86e83e2f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012406&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012407** Proporção de núcleos familiares monoparentais (%) — 12 valores, 1 ficheiros novos
+    - `0012407_dados_27ba03faae.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012407&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012408** Proporção de núcleos familiares reconstituídos (%) — 12 valores, 1 ficheiros novos
+    - `0012408_dados_f301e54e4c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012408&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012409** Proporção de núcleos familiares com filhos a estudar de 23 ou mais anos de idade (%) — 12 valores, 1 ficheiros novos
+    - `0012409_dados_5f10489029.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012409&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012410** Proporção de núcleos familiares com filhos empregados (%) — 12 valores, 1 ficheiros novos
+    - `0012410_dados_f902c6e28b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012410&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012411** Proporção de núcleos familiares de casais, ambos empregados, com filhos com menos de 6 anos de idade (%) — 12 valores, 1 ficheiros novos
+    - `0012411_dados_9c0ff69779.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012411&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012412** Proporção de núcleos familiares de casais com 1 elemento do casal desempregado (%) — 12 valores, 1 ficheiros novos
+    - `0012412_dados_056760bac0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012412&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012413** Proporção de núcleos familiares de casais ambos desempregados (%) — 12 valores, 1 ficheiros novos
+    - `0012413_dados_75d035ac67.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012413&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012414** Proporção de núcleos familiares com filhos desempregados (%) — 12 valores, 1 ficheiros novos
+    - `0012414_dados_c429d1a70e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012414&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012415** Proporção de núcleos familiares de casais com filhos (%) — 12 valores, 1 ficheiros novos
+    - `0012415_dados_b2be459779.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012415&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012416** Núcleos familiares (N.º) — 5640 valores, 1 ficheiros novos
+    - `0012416_dados_17c838813a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012416&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012417** Filhos (N.º) nos núcleos familiares de casais com filhos — 324 valores, 1 ficheiros novos
+    - `0012417_dados_fc111de495.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012417&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012418** Núcleos familiares reconstituídos (N.º) — 432 valores, 1 ficheiros novos
+    - `0012418_dados_2391be53fd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012418&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012419** Filhos (Menores de 6 anos - N.º) nos Núcleos familiares com filhos com menos de 6 anos de idade — 60 valores, 1 ficheiros novos
+    - `0012419_dados_ce75b4345e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012419&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012420** Núcleos familiares (N.º) — 180 valores, 1 ficheiros novos
+    - `0012420_dados_7eaf32d12e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012420&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012421** Núcleos familiares (N.º) de casais — 48 valores, 1 ficheiros novos
+    - `0012421_dados_d4e1f194a7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012421&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012455** Agregados domésticos privados (N.º) nos alojamentos familiares clássicos de residência habitual propriedade dos ocupantes — 4860 valores, 1 ficheiros novos
+    - `0012455_dados_5e0ff1c880.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012455&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012456** Agregados domésticos privados (N.º) — 2520 valores, 1 ficheiros novos
+    - `0012456_dados_f644e6094c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012456&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012457** Agregados domésticos privados (N.º) — 23040 valores, 1 ficheiros novos
+    - `0012457_dados_dc1d181a64.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012457&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012458** Agregados domésticos privados (N.º) nos alojamentos familiares em edifícios clássicos — 2400 valores, 1 ficheiros novos
+    - `0012458_dados_f619d08c55.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012458&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012459** Agregados domésticos privados (N.º) — 25704 valores, 1 ficheiros novos
+    - `0012459_dados_254714f0dd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012459&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012460** Agregados domésticos privados (N.º) — 18360 valores, 1 ficheiros novos
+    - `0012460_dados_8eb1221a22.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012460&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012461** Agregados domésticos privados (N.º) — 0 valores, 0 ficheiros novos; FALHAS: metadados: orçamento da volta esgotado
