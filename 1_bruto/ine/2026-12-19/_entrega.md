@@ -1,0 +1,132 @@
+# Entrega — INE — 2026-12-19
+
+- **Enviado por:** API JSON do INE (extração própria, script 3_scripts/extrair_ine.py)
+- **Recebido em:** 2026-12-19
+- **Data de extração (da fonte):** campo `DataExtracao` de cada ficheiro
+- **Âmbito:** ver extrações abaixo
+- **Contrato / base legal:** 
+- **Ficheiros:** `<varcd>_dados_<hash>.json` (resposta de dados, exatamente como devolvida) e `<varcd>_meta.json` (metadados)
+- **Notas da ficha técnica:** ver `MetaInfUrl` em cada ficheiro de dados
+- **Restrições de reutilização:** 
+
+## Extração — 2026-12-19 00:48 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0014102** Proporção do produto interno bruto face ao total de Portugal (Base 2021 - %) — 155 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto
+    - `0014102_dados_b1702b8cd0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014102&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=119,112,11A,11,PT
+- **0014103** Produto interno bruto (B.1*g) por habitante a preços correntes (Base 2021 - €) — 150 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto
+    - `0014103_dados_8663317dde.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014103&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024&Dim2=119,112,11A,11,PT
+- **0014104** Produto interno bruto por habitante (PT=100) (Base 2021 - %) — 155 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto
+    - `0014104_dados_316917d7bb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014104&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=119,112,11A,11,PT
+- **0014105** Produto interno bruto por habitante em PPC (UE27=100) (Base 2021 - %) — 155 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto
+    - `0014105_dados_00e0a85303.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014105&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=119,112,11A,11,PT
+- **0014130** Produtividade aparente do trabalho (Base 2021 - €) — 155 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto
+    - `0014130_dados_d930b695f6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014130&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=119,112,11A,11,PT
+- **0014131** Produto interno bruto (B.1*g) a preços correntes (Base 2021 - €) — 155 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto
+    - `0014131_dados_db2879e64f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014131&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=119,112,11A,11,PT
+- **0008209** Proporção de casamentos católicos (Entre pessoas de sexo oposto - %) — 156 valores, 1 ficheiros novos
+    - `0008209_dados_c1acab5ff5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008209&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008210** Proporção de casamentos civis (Entre pessoas de sexo oposto - %) — 156 valores, 1 ficheiros novos
+    - `0008210_dados_21b5ec6a1a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008210&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008211** Proporção de primeiros casamentos (%) — 156 valores, 1 ficheiros novos
+    - `0008211_dados_357f3b8c27.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008211&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008212** Proporção de casamentos com residência anterior comum (%) — 156 valores, 1 ficheiros novos
+    - `0008212_dados_70a95d3851.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008212&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008216** Nados-vivos fora do casamento (%) — 156 valores, 1 ficheiros novos
+    - `0008216_dados_ea0f05203b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008216&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008217** Casamentos celebrados (N.º) — 1248 valores, 1 ficheiros novos
+    - `0008217_dados_69ee21377a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008217&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008218** Proporção de casamentos celebrados entre indivíduos de nacionalidade portuguesa e nacionalidade estrangeira (países extracomunitários) (%) — 156 valores, 1 ficheiros novos
+    - `0008218_dados_6da8fc7def.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008218&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008234** Nados-vivos (N.º) — 360 valores, 1 ficheiros novos
+    - `0008234_dados_6ef0c57cba.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008234&lang=PT&Dim1=S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008282** Nados-vivos fora do casamento com coabitação dos pais (%) — 156 valores, 1 ficheiros novos
+    - `0008282_dados_ebc9ff28c7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008282&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010245** Proporção de casamentos celebrados entre indivíduos de nacionalidade portuguesa e nacionalidade estrangeira (%) — 156 valores, 1 ficheiros novos
+    - `0010245_dados_b70bcb08f9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010245&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012381** Indivíduos (N.º) nos agregados institucionais — 7200 valores, 1 ficheiros novos
+    - `0012381_dados_b4112de285.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012381&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0011359** Valor mediano das vendas de alojamentos familiares nos últimos 12 meses (Metodologia 2022 - €/ m²) — 102 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Matosinhos, Área Metropolitana do Porto, Norte, Portugal
+    - `0011359_dados_c092d6c11c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011359&lang=PT&Dim1=S5A20194,S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234&Dim2=1120003,11A0016
+- **0011360** Valor mediano das vendas de alojamentos familiares em apartamentos nos últimos 12 meses (Metodologia 2022 - €/ m²) — 34 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Matosinhos, Área Metropolitana do Porto, Norte, Portugal
+    - `0011360_dados_fa9f33239e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011360&lang=PT&Dim1=S5A20194,S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234&Dim2=1120003,11A0016
+- **0011364** Valor mediano das vendas de alojamentos familiares nos últimos 12 meses (Metodologia 2022 - €/ m²) — 612 valores, 1 ficheiros novos
+    - `0011364_dados_5f64381cda.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011364&lang=PT&Dim1=S5A20194,S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0011365** Valor mediano das vendas de alojamentos familiares em apartamentos nos últimos 12 meses (Metodologia 2022 - €/ m²) — 204 valores, 1 ficheiros novos
+    - `0011365_dados_b514b11651.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011365&lang=PT&Dim1=S5A20194,S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0011366** Valor mediano das vendas de alojamentos familiares nos últimos 12 meses (Metodologia 2022 - €/ m²) — 612 valores, 1 ficheiros novos
+    - `0011366_dados_73bc08f7b6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011366&lang=PT&Dim1=S5A20194,S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0011367** Valor mediano das vendas de alojamentos familiares nos últimos 12 meses (Metodologia 2022 - €/ m²) — 1020 valores, 1 ficheiros novos
+    - `0011367_dados_8b352aec76.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011367&lang=PT&Dim1=S5A20194,S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0011368** Valor mediano das vendas de alojamentos familiares nos últimos 12 meses (Metodologia 2022 - €/ m²) — 1020 valores, 1 ficheiros novos
+    - `0011368_dados_41b07ade65.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011368&lang=PT&Dim1=S5A20194,S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012851** Alojamentos familiares clássicos de residência habitual (N.º) — 84 valores, 1 ficheiros novos
+    - `0012851_dados_745a13cb37.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012851&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012852** Alojamentos familiares clássicos de residência habitual, cujos residentes são apenas pessoas com 65 ou mais anos (N.º) — 48 valores, 1 ficheiros novos
+    - `0012852_dados_bdb3eab1e9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012852&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012853** Alojamentos familiares clássicos de residência habitual (N.º) — 1320 valores, 1 ficheiros novos
+    - `0012853_dados_03c42f277f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012853&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012854** Alojamentos familiares clássicos arrendados de residência habitual (N.º) — 396 valores, 1 ficheiros novos
+    - `0012854_dados_36c11ba7d5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012854&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012855** Divisões dos alojamentos familiares clássicos de residência habitual (N.º) — 120 valores, 1 ficheiros novos
+    - `0012855_dados_c9ff821b99.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012855&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012856** Agregados domésticos privados (N.º) — 2520 valores, 1 ficheiros novos
+    - `0012856_dados_0eaf2e0179.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012856&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012857** Núcleos familiares com filhos com menos de 6 anos de idade (N.º) — 300 valores, 1 ficheiros novos
+    - `0012857_dados_6b194ff2da.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012857&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012858** Núcleos familiares conjugais (N.º) — 420 valores, 1 ficheiros novos
+    - `0012858_dados_5c7c44c2c7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012858&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012868** População residente com 12 e mais anos de idade (N.º) — 19440 valores, 1 ficheiros novos
+    - `0012868_dados_f691db9a06.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012868&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012869** População residente (N.º) — 3420 valores, 1 ficheiros novos
+    - `0012869_dados_70d3fa53e2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012869&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012870** Indivíduos (N.º) nos núcleos familiares — 1800 valores, 1 ficheiros novos
+    - `0012870_dados_33e207b615.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012870&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012871** População residente (N.º) nos alojamentos familiares clássicos — 120 valores, 1 ficheiros novos
+    - `0012871_dados_391783fd85.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012871&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012872** População residente que entrou em Portugal após 2010 (N.º) — 19764 valores, 1 ficheiros novos
+    - `0012872_dados_fdab60dec5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012872&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012873** Indivíduos (N.º) nos agregados domésticos privados — 2484 valores, 1 ficheiros novos
+    - `0012873_dados_db9b6ba000.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012873&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012874** Indivíduos (N.º) nos agregados domésticos privados — 4140 valores, 1 ficheiros novos
+    - `0012874_dados_10455b3401.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012874&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012875** Indivíduos (N.º) nos agregados domésticos privados — 23040 valores, 1 ficheiros novos
+    - `0012875_dados_81e6ee7076.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012875&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012876** Indivíduos ativos com 15 e mais anos de idade (N.º) nos agregados domésticos privados — 828 valores, 1 ficheiros novos
+    - `0012876_dados_b42073c76c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012876&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012877** População residente com pelo menos uma dificuldade (N.º) — 4284 valores, 1 ficheiros novos
+    - `0012877_dados_a7058dc64c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012877&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012878** População residente com 5 ou mais anos de idade com dificuldades (N.º de dificuldades) — 14688 valores, 1 ficheiros novos
+    - `0012878_dados_403eab89de.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012878&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012879** Dificuldades (N.º) da população residente com 15 e mais anos de idade com dificuldades — 169344 valores, 12 ficheiros novos
+    - `0012879_dados_80530f3428.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012879_dados_f8ffde61df.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012879_dados_38be28cc17.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012879_dados_2ea1473edb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012879_dados_cd6bcd0e77.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012879_dados_069f14fef4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0012879_dados_eaa05b2521.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0012879_dados_16947b1aed.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0012879_dados_74d9e77a83.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0012879_dados_a2872ca2a5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0012879_dados_db9abcd9e1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0012879_dados_e5ff9ecde3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012879&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0012880** População residente com 15 e mais anos de idade (N.º) — 6048 valores, 1 ficheiros novos
+    - `0012880_dados_84172f7135.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012880&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012881** Indivíduos a residir sozinhos (N.º) — 504 valores, 1 ficheiros novos
+    - `0012881_dados_8395e38447.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012881&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012882** População empregada ou a frequentar o sistema de ensino que vive a maior parte do ano no alojamento e que utiliza transporte nas deslocações casa/trabalho/escola (N.º) — 864 valores, 1 ficheiros novos
+    - `0012882_dados_8f925a2417.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012882&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012883** População com 15 ou mais anos empregada ou estudante que vive a maior parte do ano no seu alojamento e que utiliza transporte nas deslocações casa/trabalho/escola (N.º) — 2592 valores, 1 ficheiros novos
+    - `0012883_dados_9e6c52dea5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012883&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0009631** Valor mediano das rendas de novos contratos de arrendamento de alojamentos familiares (Metodologia 2021 - €/ m²) — 84 valores, 1 ficheiros novos
+    - `0009631_dados_904b1dc718.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009631&lang=PT&Dim1=S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009632** Novos contratos de arrendamento de alojamentos familiares (Metodologia 2021 - N.º) — 84 valores, 1 ficheiros novos
+    - `0009632_dados_88b3d396f3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009632&lang=PT&Dim1=S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009817** Valor mediano das rendas de novos contratos de arrendamento de alojamentos familiares nos últimos 12 meses (Metodologia 2021 - €/ m²) — 156 valores, 1 ficheiros novos
+    - `0009817_dados_b20e5d2ca9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009817&lang=PT&Dim1=S6A20172,S6A20181,S6A20182,S6A20191,S6A20192,S6A20201,S6A20202,S6A20211,S6A20212,S6A20221,S6A20222,S6A20231,S6A20232&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009818** Novos contratos de arrendamento de alojamentos familiares nos últimos 12 meses (Metodologia 2021 - N.º) — 132 valores, 1 ficheiros novos
+    - `0009818_dados_70cd031d4b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009818&lang=PT&Dim1=S6A20172,S6A20191,S6A20192,S6A20201,S6A20202,S6A20211,S6A20212,S6A20221,S6A20222,S6A20231,S6A20232&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010731** Novos contratos de arrendamento de alojamentos familiares (Metodologia 2021 - N.º) — 96 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Santo Tirso, Área Metropolitana do Porto, Norte, Portugal
+    - `0010731_dados_b64830e1d7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010731&lang=PT&Dim1=S5A20201,S5A20202,S5A20203,S5A20204,S5A20211,S5A20212,S5A20213,S5A20214,S5A20221,S5A20222,S5A20223,S5A20224,S5A20231,S5A20232,S5A20233,S5A20234&Dim2=1190308,1120302,1190312,1120303,11A1308,11A1312
+- **0010732** Valor mediano das rendas de novos contratos de arrendamento de alojamentos familiares (Metodologia 2021 - €/ m²) — 0 valores, 0 ficheiros novos; FALHAS: metadados: orçamento da volta esgotado
