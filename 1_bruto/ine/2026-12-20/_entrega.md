@@ -1,0 +1,131 @@
+# Entrega — INE — 2026-12-20
+
+- **Enviado por:** API JSON do INE (extração própria, script 3_scripts/extrair_ine.py)
+- **Recebido em:** 2026-12-20
+- **Data de extração (da fonte):** campo `DataExtracao` de cada ficheiro
+- **Âmbito:** ver extrações abaixo
+- **Contrato / base legal:** 
+- **Ficheiros:** `<varcd>_dados_<hash>.json` (resposta de dados, exatamente como devolvida) e `<varcd>_meta.json` (metadados)
+- **Notas da ficha técnica:** ver `MetaInfUrl` em cada ficheiro de dados
+- **Restrições de reutilização:** 
+
+## Extração — 2026-12-20 01:18 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0012461** Agregados domésticos privados (N.º) — 9720 valores, 1 ficheiros novos
+    - `0012461_dados_6d07867fd8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012461&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012462** Agregados domésticos privados (N.º) — 3600 valores, 1 ficheiros novos
+    - `0012462_dados_4938c94eeb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012462&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012463** Agregados domésticos privados (N.º) — 3240 valores, 1 ficheiros novos
+    - `0012463_dados_8f06562982.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012463&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012464** Agregados domésticos privados (N.º) — 3312 valores, 1 ficheiros novos
+    - `0012464_dados_0bf099f817.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012464&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012465** Agregados institucionais (N.º) nos alojamentos coletivos — 1440 valores, 1 ficheiros novos
+    - `0012465_dados_55641d19a1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012465&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012466** Agregados domésticos privados (N.º) — 72 valores, 1 ficheiros novos
+    - `0012466_dados_edbe5285a9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012466&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012467** Agregados domésticos privados (N.º) nos alojamentos de residência habitual — 192 valores, 1 ficheiros novos
+    - `0012467_dados_5b19743c0d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012467&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012468** Agregados domésticos privados (N.º) nos alojamentos de residência habitual — 168 valores, 1 ficheiros novos
+    - `0012468_dados_9f9b0033d0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012468&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012469** Agregados domésticos privados (N.º) nos alojamentos familiares de residência habitual — 132 valores, 1 ficheiros novos
+    - `0012469_dados_ef79c4117e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012469&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012470** Agregados domésticos privados (N.º) nos alojamentos familiares clássicos de residência habitual — 84 valores, 1 ficheiros novos
+    - `0012470_dados_781e73d898.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012470&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012471** Agregados domésticos privados (N.º) nos alojamentos familiares clássicos arrendados de residência habitual — 4212 valores, 1 ficheiros novos
+    - `0012471_dados_f4d82497c7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012471&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012472** Agregados domésticos privados (N.º) nos alojamentos familiares clássicos de residência habitual — 36 valores, 1 ficheiros novos
+    - `0012472_dados_76ecb974ba.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012472&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012473** Agregados domésticos privados (N.º) nos alojamentos familiares clássicos de residência habitual — 108 valores, 1 ficheiros novos
+    - `0012473_dados_a628e101f2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012473&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012474** Agregados domésticos privados (N.º) nos alojamentos familiares clássicos de residência habitual — 108 valores, 1 ficheiros novos
+    - `0012474_dados_dd071931b3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012474&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012475** Agregados domésticos privados (N.º) nos alojamentos familiares clássicos de residência habitual — 480 valores, 1 ficheiros novos
+    - `0012475_dados_1c1672b4ed.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012475&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012476** Agregados domésticos privados (N.º) nos alojamentos familiares clássicos arrendados de residência habitual — 120 valores, 1 ficheiros novos
+    - `0012476_dados_8942e44e3a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012476&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012477** Agregados domésticos privados (N.º) nos alojamentos coletivos — 1200 valores, 1 ficheiros novos
+    - `0012477_dados_6480763833.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012477&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012478** Agregados domésticos privados (N.º) nos alojamentos familiares de residência habitual — 828 valores, 1 ficheiros novos
+    - `0012478_dados_f0c2996ff8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012478&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012479** Agregados domésticos privados (N.º) nos alojamentos familiares clássicos de residência habitual — 1104 valores, 1 ficheiros novos
+    - `0012479_dados_b10544b5d5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012479&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012480** Agregados domésticos privados (N.º) nos alojamentos familiares clássicos sobrelotados — 276 valores, 1 ficheiros novos
+    - `0012480_dados_559f323bd9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012480&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012481** Dimensão média dos agregados domésticos privados (N.º) — 12 valores, 1 ficheiros novos
+    - `0012481_dados_5ed8efe861.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012481&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012482** Proporção (%) de Agregados domésticos privados unipessoais — 12 valores, 1 ficheiros novos
+    - `0012482_dados_c2c66dcfd1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012482&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012483** Proporção (%) de agregados domésticos privados unipessoais com pessoas de 65 ou mais anos — 12 valores, 1 ficheiros novos
+    - `0012483_dados_dba90fcb0a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012483&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012484** Proporção (%) de agregados domésticos privados com todos os indivíduos membros desempregados — 12 valores, 1 ficheiros novos
+    - `0012484_dados_0d526434ca.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012484&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012485** Proporção (%) de agregados domésticos privados com todos os indivíduos membros empregados — 12 valores, 1 ficheiros novos
+    - `0012485_dados_3e939886bf.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012485&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012486** Proporção (%) de agregados domésticos privados com todos os indivíduos membros reformados — 12 valores, 1 ficheiros novos
+    - `0012486_dados_a9bd8be021.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012486&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012487** Dimensão média dos agregados institucionais (N.º) — 12 valores, 1 ficheiros novos
+    - `0012487_dados_0b3dcacb54.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012487&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012488** Taxa de variação dos Agregados Domésticos Privados 2011- 2021 (%) — 12 valores, 1 ficheiros novos
+    - `0012488_dados_286c150364.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012488&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012489** Agregados institucionais (N.º) — 48 valores, 1 ficheiros novos
+    - `0012489_dados_bd32d5d2c6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012489&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012496** Alojamentos familiares clássicos de residência habitual propriedade dos ocupantes (N.º) — 1980 valores, 1 ficheiros novos
+    - `0012496_dados_219cc4b72d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012496&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012498** Alojamentos familiares clássicos de residência habitual (N.º) — 48 valores, 1 ficheiros novos
+    - `0012498_dados_3a6fa42db5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012498&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012499** Alojamentos (N.º) — 192 valores, 1 ficheiros novos
+    - `0012499_dados_d32a75a4f1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012499&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012500** Alojamentos (N.º) — 168 valores, 1 ficheiros novos
+    - `0012500_dados_58cca4a0e6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012500&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012501** Alojamentos familiares clássicos (N.º) — 660 valores, 1 ficheiros novos
+    - `0012501_dados_1409b57887.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012501&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012502** Alojamentos familiares clássicos (N.º) — 1200 valores, 1 ficheiros novos
+    - `0012502_dados_550e1c9949.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012502&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012503** Alojamentos familiares clássicos de residência habitual (N.º) — 1452 valores, 1 ficheiros novos
+    - `0012503_dados_ecfc75d1f6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012503&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012504** Alojamentos familiares clássicos de residência habitual (N.º) — 288 valores, 1 ficheiros novos
+    - `0012504_dados_920d5203a6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012504&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012505** Alojamentos familiares clássicos de residência habitual (N.º) — 960 valores, 1 ficheiros novos
+    - `0012505_dados_717b0471ec.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012505&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012506** Divisões por alojamento familiar clássico de residência habitual (N.º) — 12 valores, 1 ficheiros novos
+    - `0012506_dados_f3194f0526.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012506&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012507** Alojamentos familiares clássicos de residência habitual (N.º) — 96 valores, 1 ficheiros novos
+    - `0012507_dados_415256c316.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012507&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012508** Alojamentos familiares clássicos arrendados de residência habitual (N.º) — 1092 valores, 1 ficheiros novos
+    - `0012508_dados_79faa0f6e4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012508&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012509** Alojamentos familiares clássicos arrendados de residência habitual (N.º) — 1716 valores, 1 ficheiros novos
+    - `0012509_dados_4cf8b01ce7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012509&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012510** Alojamentos familiares clássicos de residência habitual (N.º) — 36 valores, 1 ficheiros novos
+    - `0012510_dados_2c9ad9f89a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012510&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012511** Alojamentos familiares clássicos de residência habitual (N.º) — 108 valores, 1 ficheiros novos
+    - `0012511_dados_620207f0b6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012511&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012512** Alojamentos familiares clássicos de residência habitual (N.º) — 108 valores, 1 ficheiros novos
+    - `0012512_dados_826b81e3bb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012512&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012513** Taxa de variação dos alojamentos (2011 - 2021) (%) — 12 valores, 1 ficheiros novos
+    - `0012513_dados_8012120b53.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012513&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012514** Densidade de alojamentos (N.º/ km²) — 12 valores, 1 ficheiros novos
+    - `0012514_dados_1c8db9efbc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012514&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012515** Alojamentos familiares clássicos por edifício (N.º) — 12 valores, 1 ficheiros novos
+    - `0012515_dados_d3de2dbbef.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012515&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012516** Proporção de alojamentos familiares clássicos de uso sazonal (%) — 12 valores, 1 ficheiros novos
+    - `0012516_dados_51038ee42a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012516&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012517** Proporção de alojamentos familiares clássicos vagos (%) — 12 valores, 1 ficheiros novos
+    - `0012517_dados_1e69df0442.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012517&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012518** Superfície média útil (m²) dos alojamentos familiares clássicos de residência habitual — 12 valores, 1 ficheiros novos
+    - `0012518_dados_39a1e5ef25.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012518&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012519** Proporção de alojamentos familiares clássicos com lugar de estacionamento (%) — 12 valores, 1 ficheiros novos
+    - `0012519_dados_5cc04da279.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012519&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012520** Proporção de alojamentos familiares clássicos do próprio (%) — 12 valores, 1 ficheiros novos
+    - `0012520_dados_f2f1554fa9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012520&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012521** Proporção de alojamentos familiares clássicos arrendados ou subarrendados (%) — 12 valores, 1 ficheiros novos
+    - `0012521_dados_3763db08eb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012521&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012522** Valor médio mensal das rendas dos alojamentos familiares clássicos arrendados (€) — 12 valores, 1 ficheiros novos
+    - `0012522_dados_e8023e95d9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012522&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012523** Alojamentos familiares clássicos de residência habitual propriedade dos ocupantes (N.º) — 26730 valores, 6 ficheiros novos; FALHAS: S7A2021…S7A2021: orçamento da volta esgotado
+    - `0012523_dados_8f5176aedc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012523&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012523_dados_3a9194eb04.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012523&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012523_dados_3c1d04d544.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012523&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012523_dados_5b4e8f1bb9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012523&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012523_dados_09ff4cea2f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012523&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012523_dados_57304a85df.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012523&lang=PT&Dim1=S7A2021&Dim2=0312
