@@ -254,3 +254,128 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0009054** Proporção de superfície das áreas protegidas (%) — 144 valores, 1 ficheiros novos
     - `0009054_dados_d82e469c57.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009054&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
 - **0008232** Corpos de bombeiros (N.º) — 0 valores, 0 ficheiros novos; FALHAS: S7A1998…S7A2022: orçamento da volta esgotado
+
+## Extração — 2026-12-20 13:39 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0008232** Corpos de bombeiros (N.º) — 300 valores, 1 ficheiros novos
+    - `0008232_dados_d3565dc749.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008232&lang=PT&Dim1=S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008976** Superfície das Zonas de Intervenção Florestal (ha) — 132 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Portugal
+    - `0008976_dados_8a80b4b98d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008976&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11
+- **0008977** Proporção de superfície das zonas de intervenção florestal (%) — 132 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Portugal
+    - `0008977_dados_7ce6ec27c1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008977&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11
+- **0009034** Superfície dos Sítios (ha) da Convenção de Ramsar — 144 valores, 1 ficheiros novos
+    - `0009034_dados_efe2e24cfd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009034&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009035** Proporção de superfície dos sítios (%) da Convenção de Ramsar — 144 valores, 1 ficheiros novos
+    - `0009035_dados_ba980eab7a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009035&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009042** Superfície das Zonas de Proteção Especial (ha) da Rede Natura 2000 — 144 valores, 1 ficheiros novos
+    - `0009042_dados_b99ef65ee6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009042&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009043** Proporção de superfície de zonas de proteção especial (%) da Rede Natura 2000 — 144 valores, 1 ficheiros novos
+    - `0009043_dados_50eb976b54.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009043&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009044** Superfície dos Sítios (ha) da Rede Natura 2000 — 144 valores, 1 ficheiros novos
+    - `0009044_dados_8c18dd0f4e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009044&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009045** Proporção de superfície dos sítios (%) da Rede Natura 2000 — 144 valores, 1 ficheiros novos
+    - `0009045_dados_7c632e95b9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009045&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009055** Superfície da Rede Natura 2000 (ha) — 144 valores, 1 ficheiros novos
+    - `0009055_dados_24c90d2de3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009055&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009056** Proporção de superfície da Rede Natura 2000 (%) — 144 valores, 1 ficheiros novos
+    - `0009056_dados_851b261d86.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009056&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008757** Comprimento máximo Este/ Oeste (km) das unidades territoriais — 144 valores, 1 ficheiros novos
+    - `0008757_dados_7e815c404f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008757&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008758** Comprimento máximo Norte/ Sul (km) das unidades territoriais — 144 valores, 1 ficheiros novos
+    - `0008758_dados_936d7e1bd4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008758&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008759** Perímetro (km) das unidades territoriais — 144 valores, 1 ficheiros novos
+    - `0008759_dados_ca57687cc2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008759&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008787** Altitude máxima (m) das unidades territoriais — 108 valores, 1 ficheiros novos
+    - `0008787_dados_b03a6633d3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008787&lang=PT&Dim1=S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008788** Altitude mínima (m) das unidades territoriais — 108 valores, 1 ficheiros novos
+    - `0008788_dados_9775772350.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008788&lang=PT&Dim1=S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010168** Amplitude altimétrica (m) das unidades territoriais — 108 valores, 1 ficheiros novos
+    - `0010168_dados_75e2898d97.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010168&lang=PT&Dim1=S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008296** Investimentos em gestão de resíduos dos municípios (€) — 1440 valores, 1 ficheiros novos
+    - `0008296_dados_86c09ac253.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008296&lang=PT&Dim1=S7A1993,S7A1994,S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008297** Investimentos na proteção da biodiversidade e paisagem dos municípios (€) — 1440 valores, 1 ficheiros novos
+    - `0008297_dados_7507591c83.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008297&lang=PT&Dim1=S7A1993,S7A1994,S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012044** Localização geográfica (Portugal) da empresa — 4284 valores, 1 ficheiros novos
+    - `0012044_dados_82996499e2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012044&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012045** População residente com 5 ou mais anos de idade com dificuldades (N.º de dificuldades) — 14688 valores, 1 ficheiros novos
+    - `0012045_dados_9a8dcb53e5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012045&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0012046** Dificuldades (N.º) da população residente com 15 e mais anos de idade com dificuldades — 169344 valores, 12 ficheiros novos
+    - `0012046_dados_acbb1bbccb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=0308
+    - `0012046_dados_c2bd15530d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=119
+    - `0012046_dados_eb0c80eff2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=112
+    - `0012046_dados_50e1e4daa7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=0302
+    - `0012046_dados_5050a0db7d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=1314
+    - `0012046_dados_3c8f0ded0e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=0312
+    - `0012046_dados_0b5d67cd4d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=0303
+    - `0012046_dados_bb91f250de.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=1308
+    - `0012046_dados_34e64c0509.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=1312
+    - `0012046_dados_61c007375c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=11A
+    - `0012046_dados_ac0b82346d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=11
+    - `0012046_dados_3e3a0db6fb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012046&lang=PT&Dim1=S7A2021&Dim2=PT
+- **0008289** Organizações não governamentais de ambiente (N.º) — 300 valores, 1 ficheiros novos
+    - `0008289_dados_90ffb4d5aa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008289&lang=PT&Dim1=S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0011768** Agregados domésticos privados (N.º) — 2400 valores, 1 ficheiros novos
+    - `0011768_dados_2dc5e79f89.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011768&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0008301** Lagares de azeite (N.º) — 6160 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Portugal
+    - `0008301_dados_23a7e0a78d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008301&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11
+- **0008302** Produção de azeitona (t) — 308 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Portugal
+    - `0008302_dados_d2a3719898.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008302&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11
+- **0008239** Galerias de arte e outros espaços de exposições temporárias (N.º) — 144 valores, 1 ficheiros novos
+    - `0008239_dados_e3108a57aa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008239&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008240** Exposições realizadas (N.º) nas Galerias de arte e outros espaços de exposições temporárias — 144 valores, 1 ficheiros novos
+    - `0008240_dados_c666eb94c0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008240&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008241** Obras expostas (N.º) nas galerias de arte e outros espaços de exposições temporárias — 144 valores, 1 ficheiros novos
+    - `0008241_dados_b957023ae1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008241&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008242** Autores representados (N.º) nas galerias de arte e outros espaços de exposições temporárias — 144 valores, 1 ficheiros novos
+    - `0008242_dados_10a940c982.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008242&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009988** Obras expostas (N.º) nas galerias de arte e outros espaços de exposições temporárias — 1824 valores, 1 ficheiros novos
+    - `0009988_dados_7a000a1543.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009988&lang=PT&Dim1=S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0011755** População residente (N.º) — 3420 valores, 1 ficheiros novos
+    - `0011755_dados_a146171e8d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011755&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0010169** Área média das freguesias (ha) — 144 valores, 1 ficheiros novos
+    - `0010169_dados_fb63cab321.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010169&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0011585** Núcleos familiares (N.º) — 5640 valores, 1 ficheiros novos
+    - `0011585_dados_27592ecdcf.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011585&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0008350** Superfície (km²) das unidades territoriais — 228 valores, 1 ficheiros novos
+    - `0008350_dados_987ee7c981.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008350&lang=PT&Dim1=S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0011829** Espaços florestais (ha) — 48 valores, 1 ficheiros novos
+    - `0011829_dados_2d8d8bd2db.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011829&lang=PT&Dim1=S7A1995,S7A2005,S7A2010,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0011830** Proporção de espaços florestais (%) — 48 valores, 1 ficheiros novos
+    - `0011830_dados_d04c3ef59e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011830&lang=PT&Dim1=S7A1995,S7A2005,S7A2010,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009039** Proporção da população residente empregada ou estudante que utiliza o modo pedonal nas deslocações pendulares (%) — 24 valores, 1 ficheiros novos
+    - `0009039_dados_36e6101fc1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009039&lang=PT&Dim1=S7A2011,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009040** Proporção da população residente empregada ou estudante que utiliza modo de transporte individual nas deslocações pendulares (%) — 24 valores, 1 ficheiros novos
+    - `0009040_dados_d4ab08f2ca.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009040&lang=PT&Dim1=S7A2011,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009041** Proporção da população residente empregada ou estudante que utiliza modo de transporte coletivo nas deslocações pendulares (%) — 24 valores, 1 ficheiros novos
+    - `0009041_dados_2b1d3c385d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009041&lang=PT&Dim1=S7A2011,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009085** População residente em lugares censitários (N.º) — 216 valores, 1 ficheiros novos
+    - `0009085_dados_db6f2ce7a7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009085&lang=PT&Dim1=S7A2011,S7A2021&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0011827** População residente com 15 e mais anos de idade (N.º) — 6048 valores, 1 ficheiros novos
+    - `0011827_dados_b0453e8111.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011827&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0000001** Casamentos dissolvidos por divórcio (Entre pessoas de sexo oposto - N.º) — 17765 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000001_dados_80a11a90f0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000001&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0004722** Casamentos dissolvidos por divórcio (Entre pessoas de sexo oposto - N.º) — 31350 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0004722_dados_e2722bbaed.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004722&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004722_dados_09ec072ad1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004722&lang=PT&Dim1=S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0011753** Alojamentos familiares clássicos arrendados de residência habitual (N.º) — 396 valores, 1 ficheiros novos
+    - `0011753_dados_c4092db7ce.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011753&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0011754** Núcleos familiares com filhos com menos de 6 anos de idade (N.º) — 300 valores, 1 ficheiros novos
+    - `0011754_dados_1d2d69d205.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011754&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0011756** Indivíduos (N.º) nos núcleos familiares — 1800 valores, 1 ficheiros novos
+    - `0011756_dados_1c1eb37126.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011756&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0011757** População residente (N.º) nos alojamentos familiares clássicos — 120 valores, 1 ficheiros novos
+    - `0011757_dados_fc1c26b9c9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011757&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0011759** População residente que entrou em Portugal após 2010 (N.º) — 19764 valores, 1 ficheiros novos
+    - `0011759_dados_0c05fbd4ec.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011759&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0011760** Indivíduos (N.º) nos agregados domésticos privados — 2484 valores, 1 ficheiros novos
+    - `0011760_dados_7d2f476a1b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011760&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0011761** Indivíduos (N.º) nos agregados domésticos privados — 4140 valores, 1 ficheiros novos
+    - `0011761_dados_032a59b09d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011761&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0011762** Indivíduos (N.º) nos agregados domésticos privados — 23040 valores, 1 ficheiros novos
+    - `0011762_dados_ebddffa1f2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011762&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0011763** Agregados domésticos privados em alojamentos familiares não clássicos de residência habitual (N.º) — 120 valores, 1 ficheiros novos
+    - `0011763_dados_2417a00d7d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011763&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0011764** Agregados domésticos privados (N.º) — 8568 valores, 1 ficheiros novos
+    - `0011764_dados_3c41e1952f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011764&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
+- **0011765** Agregados domésticos privados (N.º) — 0 valores, 0 ficheiros novos; FALHAS: S7A2021…S7A2021: orçamento da volta esgotado
