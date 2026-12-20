@@ -504,3 +504,8 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0011552** Agregados domésticos privados (N.º) nos alojamentos familiares clássicos sobrelotados — 276 valores, 1 ficheiros novos
     - `0011552_dados_56b7a2efaf.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011552&lang=PT&Dim1=S7A2021&Dim2=0308,119,112,0302,1314,0312,0303,1308,1312,11A,11,PT
 - **0011553** Dimensão média dos agregados domésticos privados (N.º) — 0 valores, 0 ficheiros novos; FALHAS: S7A2011…S7A2021: orçamento da volta esgotado
+
+## Extração — 2026-12-20 22:34 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0011553** Dimensão média dos agregados domésticos privados (N.º) — 0 valores, 0 ficheiros novos; FALHAS: S7A2011…S7A2021: INE recusou: HTTP Error 403: Forbidden
