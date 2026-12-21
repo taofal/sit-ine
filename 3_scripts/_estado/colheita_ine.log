@@ -4512,3 +4512,45 @@
 2026-12-21 09:12:33  --- volta: até 120 pedidos / 50 min · erro: 12 · feito: 2452 · pendente: 1818 · sem_geografia: 1
 2026-12-21 09:16:04  pendente      0011627 População residente (N.º)                                           0 valores  (interrompido a meio; retoma na próxima volta)
 2026-12-21 09:16:04  --- INE recusou — pára até à próxima volta: 2 pedidos · erro: 12 · feito: 2452 · pendente: 1818 · sem_geografia: 1
+2026-12-21 19:08:53  --- volta: até 120 pedidos / 50 min · erro: 12 · feito: 2452 · pendente: 1818 · sem_geografia: 1
+2026-12-21 19:08:53  a descarregar o catálogo do INE catalogo.xml — releitura depois das publicações do INE de hoje (3) (1 pedido, pode demorar)
+2026-12-21 19:08:55  catálogo catalogo_1908.xml integrado: 309 indicadores no catálogo, 0 novos com nível municipal, 0 reabertos por atualização do INE
+2026-12-21 19:08:55  a descarregar o catálogo do INE catalogo_opc2.xml — releitura depois das publicações do INE de hoje (3) (1 pedido, pode demorar)
+2026-12-21 19:09:14  catálogo catalogo_opc2_1908.xml integrado: 13330 indicadores no catálogo, 0 novos com nível municipal, 0 reabertos por atualização do INE
+2026-12-21 19:09:14  publicações do INE hoje: 3 no calendário · 0 séries colhidas reabertas pelo catálogo
+2026-12-21 19:09:51  feito         0011627 População residente (N.º)                                       58368 valores
+2026-12-21 19:10:55  feito         0011628 População residente (N.º)                                       43776 valores
+2026-12-21 19:12:00  feito         0011629 População residente (Portuguesa nascida no estrangeiro - N.º    41724 valores
+2026-12-21 19:12:12  feito         0011630 População residente (Que residiu no estrangeiro por período     26352 valores
+2026-12-21 19:12:20  feito         0011631 População residente (N.º)                                         576 valores
+2026-12-21 19:12:33  feito         0011632 População residente (N.º) nos alojamentos familiares clássic    19440 valores
+2026-12-21 19:13:35  feito         0011633 População residente (N.º)                                       73728 valores
+2026-12-21 19:13:45  feito         0011634 População residente (N.º) nos alojamentos familiares clássic      132 valores
+2026-12-21 19:13:56  feito         0011635 População residente com 15 e mais anos de idade (N.º)            4536 valores
+2026-12-21 19:14:06  feito         0011636 População residente com 15 e mais anos de idade (N.º)            3888 valores
+2026-12-21 19:14:15  feito         0011644 População residente com 15 e mais anos de idade (N.º)             144 valores
+2026-12-21 19:14:25  feito         0011646 Índice de renovação da população em idade ativa (N.º)              36 valores
+2026-12-21 19:14:35  feito         0011647 Proporção da população residente de nacionalidade estrangeir       72 valores
+2026-12-21 19:14:45  feito         0011651 Proporção da população residente com 65 ou mais anos de idad       12 valores
+2026-12-21 19:14:54  feito         0011652 Proporção da população residente com 14 ou menos anos de ida       12 valores
+2026-12-21 19:15:04  feito         0011653 Índice de longevidade (N.º)                                        36 valores
+2026-12-21 19:15:14  feito         0011654 Proporção da população residente que entra na unidade territ       12 valores
+2026-12-21 19:15:25  feito         0011655 Proporção da população residente que sai da unidade territor       12 valores
+2026-12-21 19:15:34  feito         0011669 Proporção da população residente em alojamentos familiares n       12 valores
+2026-12-21 19:15:46  feito         0011670 População residente (N.º) nos alojamentos familiares clássic     4860 valores
+2026-12-21 19:15:56  feito         0011672 População residente (N.º)                                        4860 valores
+2026-12-21 19:16:07  feito         0011673 População residente (N.º)                                       14580 valores
+2026-12-21 19:16:33  feito         0011674 População residente (N.º)                                        8100 valores
+2026-12-21 19:16:38  feito         0011675 Movimentos pendulares (Interacções na unidade territorial -      4128 valores
+2026-12-21 19:16:49  feito         0011677 População residente (N.º) nos alojamentos familiares clássic     2520 valores
+2026-12-21 19:16:59  feito         0011678 População residente (N.º) nos alojamentos familiares clássic     2184 valores
+2026-12-21 19:17:10  feito         0011679 População empregada (N.º)                                       17424 valores
+2026-12-21 19:17:19  feito         0011680 População residente com o ensino superior completo (N.º)         4752 valores
+2026-12-21 19:17:28  feito         0011682 Proporção da população residente que um ano antes residia no       24 valores
+2026-12-21 19:17:38  feito         0011683 Indivíduos com dificuldades (N.º) nos agregados  domésticos       156 valores
+2026-12-21 19:17:48  feito         0011684 Indivíduos (N.º) nos agregados domésticos privados                180 valores
+2026-12-21 19:17:59  feito         0011688 População residente (N.º)                                         864 valores
+2026-12-21 19:18:10  feito         0011689 População residente de nacionalidade portuguesa que já resid    26352 valores
+2026-12-21 19:18:19  feito         0011691 População residente com pelo menos uma dificuldade (N.º)         4788 valores
+2026-12-21 19:19:15  pendente      0011692 Dificuldades (N.º) da população residente com dificuldades      95760 valores  (interrompido a meio; retoma na próxima volta)
+2026-12-21 19:19:15  --- fim da volta (limite de pedidos/tempo): 120 pedidos · erro: 12 · feito: 2486 · pendente: 1784 · sem_geografia: 1
