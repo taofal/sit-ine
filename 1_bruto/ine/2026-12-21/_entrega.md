@@ -129,3 +129,8 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
     - `0011627_dados_7e2e8481e8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011627&lang=PT&Dim1=S7A2011,S7A2021&Dim2=119
     - `0011627_dados_a3d38098b2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011627&lang=PT&Dim1=S7A2011,S7A2021&Dim2=112
     - `0011627_dados_9b63380aca.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011627&lang=PT&Dim1=S7A2011,S7A2021&Dim2=0302
+
+## Extração — 2026-12-21 09:16 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0011627** População residente (N.º) — 0 valores, 0 ficheiros novos; FALHAS: S7A2011…S7A2021: INE recusou: <urlopen error timed out>
