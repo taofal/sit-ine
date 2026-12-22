@@ -377,3 +377,8 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
     - `0011518_dados_347f3e8a17.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011518&lang=PT&Dim1=S7A2021&Dim2=11
     - `0011518_dados_c05692f10b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011518&lang=PT&Dim1=S7A2021&Dim2=PT
 - **0011519** Alojamentos familiares clássicos arrendados de residência habitual (N.º) — 0 valores, 0 ficheiros novos; FALHAS: S7A2021…S7A2021: orçamento da volta esgotado
+
+## Extração — 2026-12-22 22:10 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0011519** Alojamentos familiares clássicos arrendados de residência habitual (N.º) — 0 valores, 0 ficheiros novos; FALHAS: S7A2021…S7A2021: INE recusou: <urlopen error timed out>
