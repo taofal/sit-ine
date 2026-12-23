@@ -378,3 +378,128 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0010470** Efetivo ovino (N.º) — 528 valores, 1 ficheiros novos
     - `0010470_dados_9d168ca920.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010470&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
 - **0010471** Cabeças normais (ovinos - N.º) — 0 valores, 0 ficheiros novos; FALHAS: metadados: orçamento da volta esgotado
+
+## Extração — 2026-12-23 23:18 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0010471** Cabeças normais (ovinos - N.º) — 528 valores, 1 ficheiros novos
+    - `0010471_dados_1db58e1689.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010471&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010472** Suínos por exploração (N.º) — 48 valores, 1 ficheiros novos
+    - `0010472_dados_9ec05a95d9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010472&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010473** Porcas reprodutoras por exploração agrícola (N.º) — 48 valores, 1 ficheiros novos
+    - `0010473_dados_ed47428918.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010473&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010474** Explorações agrícolas com suínos (N.º) — 2640 valores, 1 ficheiros novos
+    - `0010474_dados_b3dbd8f9cc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010474&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010475** Efetivo suíno (N.º) — 2640 valores, 1 ficheiros novos
+    - `0010475_dados_cba839041b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010475&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010476** Explorações agrícolas com suínos (N.º) — 480 valores, 1 ficheiros novos
+    - `0010476_dados_f3d546cb6d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010476&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010477** Efetivo suíno (N.º) — 480 valores, 1 ficheiros novos
+    - `0010477_dados_7fab91b407.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010477&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010478** Cabeças normais (suínos - N.º) — 480 valores, 1 ficheiros novos
+    - `0010478_dados_222959e42e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010478&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010479** Explorações agrícolas com suínos (N.º) — 528 valores, 1 ficheiros novos
+    - `0010479_dados_8dee8d3c09.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010479&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010480** Efetivo suíno (N.º) — 528 valores, 1 ficheiros novos
+    - `0010480_dados_8a41500ff1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010480&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010481** Cabeças normais (suínos - N.º) — 528 valores, 1 ficheiros novos
+    - `0010481_dados_5cb3fcca69.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010481&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010482** Explorações agrícolas com atividades lucrativas não agrícolas (N.º) — 360 valores, 1 ficheiros novos
+    - `0010482_dados_76841c5dab.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010482&lang=PT&Dim1=S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010483** Proporção das explorações agrícolas com atividades lucrativas não agrícolas (%) — 36 valores, 1 ficheiros novos
+    - `0010483_dados_b7186713ce.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010483&lang=PT&Dim1=S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010484** Produtores agrícolas singulares com 65 e mais anos de idade (N.º) — 32 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010484_dados_0d98e79a9c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010484&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010485** Produtores agrícolas singulares com 65 e mais anos de idade (N.º) — 48 valores, 1 ficheiros novos
+    - `0010485_dados_77d69e5b78.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010485&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010486** Produtores agrícolas singulares com atividades remuneradas exteriores à exploração agrícola (N.º) — 16 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010486_dados_141cc264cd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010486&lang=PT&Dim1=S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010487** Produtores agrícolas singulares com atividades remuneradas exteriores à exploração agrícola (N.º) — 24 valores, 1 ficheiros novos
+    - `0010487_dados_41d63fbdac.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010487&lang=PT&Dim1=S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010488** Produtores agrícolas singulares do sexo feminino (N.º) — 32 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010488_dados_3f78c4559b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010488&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010489** Produtores agrícolas singulares do sexo feminino (N.º) — 48 valores, 1 ficheiros novos
+    - `0010489_dados_45b349814a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010489&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010490** Proporção de produtores agrícolas singulares (%) — 448 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010490_dados_b7bb9270be.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010490&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010491** Proporção de produtores agrícolas singulares (%) — 672 valores, 1 ficheiros novos
+    - `0010491_dados_24a493bb56.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010491&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010492** Proporção de produtores agrícolas singulares (%) — 256 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010492_dados_8202314684.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010492&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010493** Proporção de produtores agrícolas singulares (%) — 384 valores, 1 ficheiros novos
+    - `0010493_dados_0414e42b66.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010493&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010495** Produtores agrícolas singulares (N.º) — 224 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010495_dados_95ba3b72c6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010495&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010497** Explorações agrícolas com culturas permanentes (N.º) — 256 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010497_dados_d61273533a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010497&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010499** Superfície das culturas permanentes (ha) — 256 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010499_dados_67f13dbcbf.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010499&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010505** Explorações agrícolas com culturas temporárias (N.º) — 352 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010505_dados_bc5c6c0d5b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010505&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010509** Explorações agrícolas com culturas temporárias (N.º) — 5760 valores, 1 ficheiros novos
+    - `0010509_dados_539284d104.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010509&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010510** Superfície das culturas temporárias (ha) — 5760 valores, 1 ficheiros novos
+    - `0010510_dados_14db35d69c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010510&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010511** Explorações agrícolas com culturas temporárias (N.º) — 5760 valores, 1 ficheiros novos
+    - `0010511_dados_9a76929189.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010511&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010512** Superfície das culturas temporárias (ha) — 5760 valores, 1 ficheiros novos
+    - `0010512_dados_9343ff2494.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010512&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010514** Superfície das culturas temporárias (ha) — 4752 valores, 1 ficheiros novos
+    - `0010514_dados_3184bda65b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010514&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010515** Explorações agrícolas (N.º) — 288 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010515_dados_5a48f21c5f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010515&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010516** Explorações agrícolas (N.º) — 432 valores, 1 ficheiros novos
+    - `0010516_dados_aaa48d14dc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010516&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010517** Explorações agrícolas (N.º) — 128 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010517_dados_5b3e79466d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010517&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010519** Explorações agrícolas (N.º) — 160 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010519_dados_2513827faa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010519&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010521** Superfície agrícola utilizada (ha) — 1260 valores, 1 ficheiros novos
+    - `0010521_dados_6a0b4b5157.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010521&lang=PT&Dim1=S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010522** Explorações agrícolas (N.º) — 2016 valores, 1 ficheiros novos
+    - `0010522_dados_c377ccc801.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010522&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010523** Explorações agrícolas (N.º) — 1260 valores, 1 ficheiros novos
+    - `0010523_dados_a36a547a52.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010523&lang=PT&Dim1=S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010524** Explorações agrícolas (N.º) — 192 valores, 1 ficheiros novos
+    - `0010524_dados_789ecf4b0b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010524&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010526** Explorações agrícolas (N.º) — 3360 valores, 1 ficheiros novos
+    - `0010526_dados_1cf7315272.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010526&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010528** Explorações agrícolas (N.º) — 864 valores, 1 ficheiros novos
+    - `0010528_dados_52217c1bbf.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010528&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010529** Explorações agrícolas com máquinas agrícolas (N.º) — 192 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010529_dados_872d06f79f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010529&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010530** Explorações agrícolas com máquinas agrícolas (N.º) — 288 valores, 1 ficheiros novos
+    - `0010530_dados_f5b88b6a58.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010530&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010531** Máquinas agrícolas (N.º) — 192 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010531_dados_6dc67bf6cd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010531&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010532** Máquinas agrícolas (N.º) — 288 valores, 1 ficheiros novos
+    - `0010532_dados_e98d353820.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010532&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010533** Explorações agrícolas com tratores (N.º) — 288 valores, 1 ficheiros novos
+    - `0010533_dados_8e9a77561a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010533&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010534** Superfície agrícola utilizada (ha) das explorações agrícolas com tratores — 288 valores, 1 ficheiros novos
+    - `0010534_dados_6ace7f8b77.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010534&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010535** Tratores (N.º) das explorações agrícolas — 336 valores, 1 ficheiros novos
+    - `0010535_dados_b57ef60a52.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010535&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010536** Proporção das explorações agrícolas com tratores (%) — 288 valores, 1 ficheiros novos
+    - `0010536_dados_d352269732.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010536&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010537** Rácio de tratores por 100 ha de superfície agrícola utilizada (N.º) — 48 valores, 1 ficheiros novos
+    - `0010537_dados_2da8d69283.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010537&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010538** Explorações agrícolas que utilizam tratores não pertencentes à exploração (N.º) — 48 valores, 1 ficheiros novos
+    - `0010538_dados_d28dabe0d7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010538&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010539** Proporção das explorações agrícolas que utilizam tratores não pertencentes à exploração (%) — 48 valores, 1 ficheiros novos
+    - `0010539_dados_05e4695089.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010539&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010540** Tratores por exploração agrícola (N.º) — 48 valores, 1 ficheiros novos
+    - `0010540_dados_94d609236f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010540&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010541** Explorações agrícolas com prados e pastagens permanentes (N.º) — 32 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010541_dados_c2bd953fbe.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010541&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010543** Superfície de prados e pastagens permanentes (ha) — 32 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte
+    - `0010543_dados_05dc1bd96e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010543&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1010308,1010302,1011314,1010312,1010303,1011308,1011312,PT
+- **0010545** Explorações agrícolas com prados e pastagens permanentes (N.º) — 528 valores, 1 ficheiros novos
+    - `0010545_dados_98737edeb2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010545&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010546** Superfície de prados e pastagens permanentes (ha) — 528 valores, 1 ficheiros novos
+    - `0010546_dados_faf600468f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010546&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010547** Explorações agrícolas com prados e pastagens permanentes (N.º) — 432 valores, 1 ficheiros novos
+    - `0010547_dados_30af7325fb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010547&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010548** Superfície de prados e pastagens permanentes (ha) — 432 valores, 1 ficheiros novos
+    - `0010548_dados_485aabf7d5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010548&lang=PT&Dim1=S7A1989,S7A1999,S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0010549** Superfície das explorações agrícolas (ha) — 0 valores, 0 ficheiros novos; FALHAS: metadados: orçamento da volta esgotado
