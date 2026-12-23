@@ -7,3 +7,5 @@
 - **Restrições de reutilização:** 
 - `catalogo.xml` ← https://www.ine.pt/ine/xml_indic.jsp?opc=3&lang=PT (02:31 de Lisboa; leitura diária)
 - `catalogo_opc2.xml` ← https://www.ine.pt/ine/xml_indic.jsp?opc=2&lang=PT (02:31 de Lisboa; leitura diária)
+- `catalogo_1756.xml` ← https://www.ine.pt/ine/xml_indic.jsp?opc=3&lang=PT (17:56 de Lisboa; releitura depois das publicações do INE de hoje (2))
+- `catalogo_opc2_1756.xml` ← https://www.ine.pt/ine/xml_indic.jsp?opc=2&lang=PT (17:56 de Lisboa; releitura depois das publicações do INE de hoje (2))
