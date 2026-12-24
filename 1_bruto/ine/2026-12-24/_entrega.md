@@ -129,3 +129,8 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0010633** Efetivo animal (N.º) das explorações agrícolas — 168 valores, 1 ficheiros novos
     - `0010633_dados_1c2a83573c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0010633&lang=PT&Dim1=S7A2009,S7A2019&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
 - **0010808** Explorações agrícolas com atividades lucrativas não agrícolas (N.º) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte; FALHAS: S7A1999…S7A2019: orçamento da volta esgotado
+
+## Extração — 2026-12-24 11:42 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0010808** Explorações agrícolas com atividades lucrativas não agrícolas (N.º) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte; FALHAS: S7A1999…S7A2019: INE recusou: <urlopen error timed out>
