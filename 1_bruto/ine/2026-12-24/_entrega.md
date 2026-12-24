@@ -134,3 +134,8 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
 
 - **0010808** Explorações agrícolas com atividades lucrativas não agrícolas (N.º) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte; FALHAS: S7A1999…S7A2019: INE recusou: <urlopen error timed out>
+
+## Extração — 2026-12-24 18:56 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0010808** Explorações agrícolas com atividades lucrativas não agrícolas (N.º) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte; FALHAS: S7A1999…S7A2019: INE recusou: <urlopen error timed out>
