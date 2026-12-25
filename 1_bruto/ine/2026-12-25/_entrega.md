@@ -130,3 +130,127 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0005364** Proporção de superfície ardida (do incêndio rural ha) — 187 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
     - `0005364_dados_552e6f3df0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005364&lang=PT&Dim1=S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017&Dim2=101030308,10103,10102,101020302,101031314,101030312,101020303,101041308,101041312,101,PT
 - **0009684** Proporção da população residente em alojamentos familiares não clássicos de residência habitual (%) — 0 valores, 0 ficheiros novos; FALHAS: metadados: orçamento da volta esgotado
+
+## Extração — 2026-12-25 15:01 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0009684** Proporção da população residente em alojamentos familiares não clássicos de residência habitual (%) — 12 valores, 1 ficheiros novos
+    - `0009684_dados_73fa5e1361.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009684&lang=PT&Dim1=S7A2011&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009608** Proporção de águas residuais tratadas (Série 2014 ) ( %) — 24 valores, 1 ficheiros novos
+    - `0009608_dados_297bef1354.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009608&lang=PT&Dim1=S7A2014,S7A2016&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0004723** Casamentos dissolvidos por divórcio (Entre pessoas de sexo oposto - N.º) — 37620 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0004723_dados_08daee25cd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004723&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004723_dados_05356f0bb9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004723&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0004894** Casamentos dissolvidos por divórcio (Entre pessoas de sexo oposto - N.º) — 42636 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0004894_dados_b399314cea.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004894&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004894_dados_904dd505d6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004894&lang=PT&Dim1=S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005144** Casamentos dissolvidos por divórcio (Entre pessoas de sexo oposto - N.º) — 53295 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005144_dados_ec9288efb4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005144&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005144_dados_69acc12c03.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005144&lang=PT&Dim1=S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005145** Casamentos dissolvidos por divórcio (Entre pessoas de sexo oposto - N.º) — 53295 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005145_dados_c8ae0e50bf.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005145&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005145_dados_c609a2596b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005145&lang=PT&Dim1=S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000553** Estações de correio (N.º) das empresas de serviços postais nacionais — 528 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000553_dados_1c98eb0ee7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000553&lang=PT&Dim1=S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2015,S7A2016&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0002501** Despesas em ambiente dos municípios por 1000 habitantes (€/ hab.) — 2640 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0002501_dados_bba7a6f68b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0002501&lang=PT&Dim1=S7A1993,S7A1994,S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005604** Óbitos (N.º) — 594 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005604_dados_f5dd5a353d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005604&lang=PT&Dim1=S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,113131422,113031248,1120303,114130806,1141312,11,PT
+- **0006239** Nados-vivos (N.º) — 594 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006239_dados_6c60be15a5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006239&lang=PT&Dim1=S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,113131422,113031248,1120303,114130806,1141312,11,PT
+- **0009091** População residente (N.º) — 36 valores, 1 ficheiros novos
+    - `0009091_dados_c624821aa8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009091&lang=PT&Dim1=S7A2011&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009002** Edifícios de habitação social (N.º) — 72 valores, 1 ficheiros novos
+    - `0009002_dados_7002cf4567.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009002&lang=PT&Dim1=S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009003** Fogos de habitação social (N.º) — 96 valores, 1 ficheiros novos
+    - `0009003_dados_4a0859b68b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009003&lang=PT&Dim1=S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009004** Fogos de habitação social com certificação energética (N.º) — 24 valores, 1 ficheiros novos
+    - `0009004_dados_a3c41f9bb8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009004&lang=PT&Dim1=S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009005** Fogos de habitação social atribuídos (N.º) — 72 valores, 1 ficheiros novos
+    - `0009005_dados_26e690b906.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009005&lang=PT&Dim1=S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009006** Fogos de habitação social arrendados (N.º) — 144 valores, 1 ficheiros novos
+    - `0009006_dados_7e82faa3c7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009006&lang=PT&Dim1=S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009007** Fogos de habitação social com novos contratos de arrendamento (N.º) — 144 valores, 1 ficheiros novos
+    - `0009007_dados_9f87463435.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009007&lang=PT&Dim1=S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009008** Valor médio das rendas de habitação social (€) — 84 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Ave, Cávado, Área Metropolitana do Porto, Norte, Portugal
+    - `0009008_dados_c05a988704.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009008&lang=PT&Dim1=S7A2012,S7A2015&Dim2=0308,0302,1314,0312,0303,1308,1312
+- **0009009** Fogos de habitação social com rendas em dívida (N.º) — 144 valores, 1 ficheiros novos
+    - `0009009_dados_7957708171.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009009&lang=PT&Dim1=S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009010** Despesa orçamentada em obras de conservação e/ou reabilitação do parque de habitação social (€) — 192 valores, 1 ficheiros novos
+    - `0009010_dados_415879cd70.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009010&lang=PT&Dim1=S7A2009,S7A2011,S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009011** Despesa efetuada em obras de conservação e/ou reabilitação do parque de habitação social (€) — 192 valores, 1 ficheiros novos
+    - `0009011_dados_12564388aa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009011&lang=PT&Dim1=S7A2009,S7A2011,S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009012** Edifícios de habitação social (N.º) — 144 valores, 1 ficheiros novos
+    - `0009012_dados_c2e7f871dc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009012&lang=PT&Dim1=S7A2009,S7A2011,S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009013** Edifícios de habitação social objecto de obras de conservação (N.º) — 48 valores, 1 ficheiros novos
+    - `0009013_dados_80ece42739.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009013&lang=PT&Dim1=S7A2009,S7A2011,S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009014** Encargos fixos com o parque de habitação social (€) — 48 valores, 1 ficheiros novos
+    - `0009014_dados_d887c36683.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009014&lang=PT&Dim1=S7A2009,S7A2011,S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009015** Famílias realojadas ao abrigo de programas públicos de realojamento (N.º) — 48 valores, 1 ficheiros novos
+    - `0009015_dados_f6e4cb2a22.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009015&lang=PT&Dim1=S7A2009,S7A2011,S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009016** Fogos de habitação social (N.º) — 192 valores, 1 ficheiros novos
+    - `0009016_dados_59192f3e87.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009016&lang=PT&Dim1=S7A2009,S7A2011,S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009017** Fogos de habitação social reabilitados (N.º) — 48 valores, 1 ficheiros novos
+    - `0009017_dados_d298d15c5a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009017&lang=PT&Dim1=S7A2009,S7A2011,S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009018** Receita da cobrança de rendas de habitação social (€) — 48 valores, 1 ficheiros novos
+    - `0009018_dados_7215aaf952.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009018&lang=PT&Dim1=S7A2009,S7A2011,S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009019** Receita de venda de fogos de habitação social (€) — 48 valores, 1 ficheiros novos
+    - `0009019_dados_c1a27cfb06.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009019&lang=PT&Dim1=S7A2009,S7A2011,S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0009020** Receita prevista de rendas de habitação social (€) — 48 valores, 1 ficheiros novos
+    - `0009020_dados_9df42bfc84.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009020&lang=PT&Dim1=S7A2009,S7A2011,S7A2012,S7A2015&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0007254** Água segura (%) — 110 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0007254_dados_44e762cefc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007254&lang=PT&Dim1=S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=101030308,10103,10102,101020302,101031314,101030312,101020303,101041308,101041312,101,PT
+- **0004891** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 7524 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0004891_dados_4e5a2155f6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004891&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0004225** Proporção de casamentos católicos (Entre pessoas de sexo oposto - %) — 396 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0004225_dados_b8234a90e6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004225&lang=PT&Dim1=S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0004226** Casamentos celebrados (Entre pessoas de sexo oposto - N.º) — 1584 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0004226_dados_9cac3d3621.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004226&lang=PT&Dim1=S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0002144** Proporção de casamentos celebrados entre indivíduos de nacionalidade portuguesa e nacionalidade estrangeira (países extracomunitários) (%) — 154 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0002144_dados_3e6f508813.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0002144&lang=PT&Dim1=S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005901** Casamentos dissolvidos por morte (Entre pessoas de sexo oposto - N.º) — 44550 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005901_dados_2b5293728f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005901&lang=PT&Dim1=S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005901_dados_6c16e36427.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005901&lang=PT&Dim1=S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005902** Casamentos dissolvidos por morte (Entre pessoas de sexo oposto - N.º) — 356400 valores, 18 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005902_dados_8a4e70707e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A1996&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_64db83164b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A1997&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_0b61b70974.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A1998&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_f46a0cb423.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A1999&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_a7758043df.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2000&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_809086d733.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2001&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_bcc3e754eb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2002&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_5ed6e4372b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2003&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_207244f15b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2004&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_7a94a28245.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2005&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_83aff106bf.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2006&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_cdc17171e5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2007&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_7e769a0ee2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_eba1978882.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2009&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_9292c97e56.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2010&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_0b2b9bded2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2011&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_9fb1d95085.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2012&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005902_dados_74de2f39aa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005902&lang=PT&Dim1=S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005903** Casamentos dissolvidos por morte (Entre pessoas de sexo oposto - N.º) — 356400 valores, 18 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005903_dados_ee6a0dc53d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A1996&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_34604fa1ce.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A1997&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_0fb8962695.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A1998&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_933d0a4ef5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A1999&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_4ce5dca431.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2000&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_de33b20a4d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2001&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_c76e48b57e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2002&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_79038d7b8f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2003&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_5374b47c78.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2004&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_97998adf09.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2005&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_5ed204d901.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2006&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_9dd34a5b87.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2007&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_e19c7952c4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_5a576e4485.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2009&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_3c508a5610.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2010&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_6dd71ebb2f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2011&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_ab442c1cd4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2012&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005903_dados_0a1672ba57.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005903&lang=PT&Dim1=S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005904** Casamentos dissolvidos (Entre pessoas de sexo oposto - N.º) — 7722 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005904_dados_c8dfffe87f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005904&lang=PT&Dim1=S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0006633** Casamentos dissolvidos por morte (N.º) — 132 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006633_dados_81836a8506.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006633&lang=PT&Dim1=S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000004** Óbitos (N.º) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto; FALHAS: S7A1996…S7A1996: orçamento da volta esgotado
