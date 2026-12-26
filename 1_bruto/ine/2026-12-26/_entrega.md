@@ -1,0 +1,132 @@
+# Entrega — INE — 2026-12-26
+
+- **Enviado por:** API JSON do INE (extração própria, script 3_scripts/extrair_ine.py)
+- **Recebido em:** 2026-12-26
+- **Data de extração (da fonte):** campo `DataExtracao` de cada ficheiro
+- **Âmbito:** ver extrações abaixo
+- **Contrato / base legal:** 
+- **Ficheiros:** `<varcd>_dados_<hash>.json` (resposta de dados, exatamente como devolvida) e `<varcd>_meta.json` (metadados)
+- **Notas da ficha técnica:** ver `MetaInfUrl` em cada ficheiro de dados
+- **Restrições de reutilização:** 
+
+## Extração — 2026-12-26 01:27 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0004767** Óbitos de menos de 1 ano (N.º) — 12474 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0004767_dados_8bbdd53414.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004767&lang=PT&Dim1=S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0004768** Óbitos fetais (N.º) — 5610 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0004768_dados_22c42839c2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004768&lang=PT&Dim1=S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0004995** Óbitos fetais (N.º) — 364320 valores, 18 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0004995_dados_4652f80f4c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A1996&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_7fd4d46922.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A1997&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_8b6093af1a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A1998&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_6d0fdfa68b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A1999&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_76b9d297d2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2000&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_ae259be0d5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2001&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_5a2034dbc6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2002&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_92949d1211.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2003&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_d8a5e78777.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2004&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_c21090d94e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2005&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_ebac8334d6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2006&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_dffcc35a0a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2007&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_5f3f800312.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_71a8be192e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2009&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_e68f3987e1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2010&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_df6a6c5b7e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2011&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_11a77f13a0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2012&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0004995_dados_6c766581e4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0004995&lang=PT&Dim1=S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005105** Óbitos de menos de 1 ano (N.º) — 39204 valores, 2 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005105_dados_3818ec9414.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005105&lang=PT&Dim1=S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005105_dados_fe331d6d34.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005105&lang=PT&Dim1=S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005106** Óbitos fetais tardios (N.º) — 5610 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005106_dados_6366e838fc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005106&lang=PT&Dim1=S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005138** Óbitos fetais (N.º) — 2431 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005138_dados_a5928c7fa5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005138&lang=PT&Dim1=S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005139** Óbitos fetais tardios (N.º) — 364320 valores, 18 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005139_dados_df56d40cfe.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A1996&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_0c2681d499.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A1997&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_c44b4f75eb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A1998&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_ea77547738.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A1999&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_5406583beb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2000&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_f183c2959c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2001&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_74c27cb290.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2002&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_8036edde8a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2003&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_71847488f1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2004&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_c4998684b2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2005&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_0879da4168.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2006&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_647af08406.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2007&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_5c8f1edb3a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_88a97e4453.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2009&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_62197ffcad.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2010&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_64cdf02c72.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2011&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_bcbdd2e72e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2012&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005139_dados_4419fea69c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005139&lang=PT&Dim1=S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005386** Óbitos de 7 e mais dias e de menos de 1 ano (N.º) — 594 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005386_dados_02dcb24ef7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005386&lang=PT&Dim1=S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005387** Óbitos de menos de 1 ano (N.º) — 2574 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005387_dados_f4ed2ed818.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005387&lang=PT&Dim1=S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005606** Óbitos fetais do casamento (N.º) — 344080 valores, 17 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005606_dados_290146c901.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A1997&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_fd12ce76a2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A1998&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_f446e85b02.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A1999&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_316fbfdc1a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2000&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_b5a3c31691.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2001&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_b3005bb078.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2002&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_a38315e316.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2003&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_4dbaa80d6b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2004&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_1c2511e5c7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2005&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_146806b493.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2006&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_da03cdfb4e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2007&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_bccda038e9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_a325c0e443.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2009&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_b2b777a9c1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2010&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_d0d1777c52.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2011&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_c8de06b319.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2012&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005606_dados_8af023bee2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005606&lang=PT&Dim1=S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005607** Óbitos fetais fora do casamento (N.º) — 344080 valores, 17 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005607_dados_c74103e0f4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A1997&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_276830c377.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A1998&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_23a27efbba.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A1999&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_bab6c02340.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2000&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_226dfb0b71.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2001&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_3d6e3a4dd4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2002&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_b09502c142.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2003&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_0e97c9c9ca.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2004&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_3555ce4f88.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2005&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_e0f87f5ca3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2006&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_51a055b9e5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2007&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_d34acce9d6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2008&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_18f06618a6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2009&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_e3f1b58a2e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2010&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_5480d96e3e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2011&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_06734378b6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2012&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+    - `0005607_dados_d68fa24ea6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005607&lang=PT&Dim1=S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005608** Óbitos fetais tardios (N.º) — 2431 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005608_dados_7c8e4dab95.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005608&lang=PT&Dim1=S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0006106** Óbitos de menos de 1 ano (N.º) — 19008 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006106_dados_4e07ca2719.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006106&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000381** Postos telefónicos principais (N.º) — 462 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000381_dados_d58fadf85d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000381&lang=PT&Dim1=S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000387** Acessos telefónicos por 100 habitantes (N.º) — 154 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000387_dados_6a9c7f184d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000387&lang=PT&Dim1=S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000388** Postos telefónicos residenciais por 100 habitantes (N.º) — 154 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000388_dados_91a9c6b8da.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000388&lang=PT&Dim1=S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000389** Postos telefónicos públicos por 1000 habitantes (N.º) — 154 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000389_dados_79cef59087.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000389&lang=PT&Dim1=S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000691** Organizações não governamentais de ambiente (N.º) — 176 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000691_dados_9d89fa1be5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000691&lang=PT&Dim1=S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0001863** Organizações não governamentais de ambiente (N.º) — 176 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001863_dados_ff9475622f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001863&lang=PT&Dim1=S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=101030308,10103,10102,101020302,101031314,101030312,101020303,101041308,101041312,101,PT
+- **0000480** Resíduos urbanos recolhidos por habitante (kg/ hab.) — 209 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000480_dados_6605705dcb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000480&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000481** Proporção de resíduos urbanos recolhidos seletivamente (%) — 209 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000481_dados_5febd2c85b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000481&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000482** Resíduos urbanos recolhidos (t) — 3135 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000482_dados_26dd0347a4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000482&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0000483** Resíduos urbanos recolhidos seletivamente por habitante (kg/ hab.) — 209 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000483_dados_09e25a7e2f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000483&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0001850** Proporção de resíduos urbanos recolhidos seletivamente (%) — 209 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001850_dados_d756932361.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001850&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=101030308,10103,10102,101020302,101031314,101030312,101020303,101041308,101041312,101,PT
+- **0005385** Resíduos urbanos recolhidos (t) — 3135 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005385_dados_62391b2038.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005385&lang=PT&Dim1=S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=101030308,10103,10102,101020302,101031314,101030312,101020303,101041308,101041312,101,PT
+- **0001290** Relação de masculinidade dos estrangeiros que solicitaram estatuto de residente (N.º) — 0 valores, 0 ficheiros novos; FALHAS: metadados: orçamento da volta esgotado
