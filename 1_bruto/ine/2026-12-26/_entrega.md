@@ -504,3 +504,8 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0007290** Proporção da população estudante que utiliza o modo pedonal nas deslocações pendulares (%) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
     - `0007290_dados_8d4ede283d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007290&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
 - **0007291** Proporção da população residente empregada ou estudante que utiliza modo de transporte individual nas deslocações pendulares (%) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto; FALHAS: S7A2011…S7A2011: orçamento da volta esgotado
+
+## Extração — 2026-12-26 23:48 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0007291** Proporção da população residente empregada ou estudante que utiliza modo de transporte individual nas deslocações pendulares (%) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto; FALHAS: S7A2011…S7A2011: INE recusou: <urlopen error timed out>
