@@ -252,3 +252,128 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0006981** Alojamentos familiares clássicos por edifício (N.º) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
     - `0006981_dados_7eb8d004d8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006981&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
 - **0006982** Pisos por edifício (N.º) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto; FALHAS: S7A2011…S7A2011: orçamento da volta esgotado
+
+## Extração — 2026-12-28 22:47 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0006982** Pisos por edifício (N.º) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006982_dados_c82dd11366.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006982&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006983** Proporção de edifícios muito degradados (%) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006983_dados_114648604a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006983&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006984** Proporção de edifícios com necessidade de reparação (%) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006984_dados_e6213a2391.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006984&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006985** Proporção de edifícios com acessibilidade através de cadeira de rodas (%) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006985_dados_73a91db6b2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006985&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006986** Proporção de alojamentos familiares clássicos de uso sazonal (%) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006986_dados_dfbc77ef23.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006986&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006987** Proporção de alojamentos familiares clássicos vagos (%) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006987_dados_3cc1a23586.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006987&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006988** Superfície média útil (m²) dos alojamentos familiares clássicos de residência habitual — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006988_dados_6e658abb64.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006988&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006989** Proporção de edifícios com acessibilidade através de cadeira de rodas até ao alojamento (%) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006989_dados_c6f8cc76cd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006989&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006990** Proporção de alojamentos familiares clássicos sem pelo menos uma infraestrutura básica (%) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006990_dados_184a758037.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006990&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006991** Proporção de alojamentos familiares clássicos com lugar de estacionamento (%) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006991_dados_a9ae2d4332.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006991&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006992** Proporção de alojamentos familiares clássicos do próprio (%) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006992_dados_ada7e115d6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006992&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006993** Proporção de alojamentos familiares clássicos arrendados ou subarrendados (%) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006993_dados_0d76bf4f84.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006993&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006995** Valor médio mensal das rendas dos alojamentos familiares clássicos arrendados (€) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006995_dados_4f48266d8c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006995&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001092** Visitantes de museus, jardins zoológicos, botânicos e aquários por habitante (N.º) — 77 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001092_dados_2088f5da83.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001092&lang=PT&Dim1=S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0002410** Visitantes de galerias de arte e outros espaços de exposições temporárias por habitante (N.º) — 77 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0002410_dados_f98f9adcc8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0002410&lang=PT&Dim1=S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0006737** Proporção de fogos licenciados (%) face ao stock de fogos em 2001 — 110 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006737_dados_12a11d8ca5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006737&lang=PT&Dim1=10A20022002,10A20022003,10A20022004,10A20022005,10A20022006,10A20022007,10A20022008,10A20022009,10A20022010,10A20022011&Dim2=1130308,113,112,1120302,1131314,1130312,1120303,1141308,1141312,11,PT
+- **0005888** População presente (N.º) — 66 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005888_dados_56bf97ec07.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005888&lang=PT&Dim1=S7A2001,S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005890** Famílias (N.º) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005890_dados_0d8801a61d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005890&lang=PT&Dim1=S7A2001,S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005891** Alojamentos (N.º) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005891_dados_590162d67d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005891&lang=PT&Dim1=S7A2001,S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005892** Edifícios (N.º) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005892_dados_576768d271.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005892&lang=PT&Dim1=S7A2001,S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005967** Edifícios (N.º) — 66 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005967_dados_5aaa147520.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005967&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005968** Edifícios (N.º) — 55 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005968_dados_5f74ad3131.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005968&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005969** Edifícios (N.º) — 44 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005969_dados_70a91c4fd8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005969&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005970** Edifícios (N.º) — 44 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005970_dados_a136cebdac.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005970&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005972** Alojamentos familiares (N.º) — 44 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005972_dados_7035ab641d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005972&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005973** Alojamentos familiares de residência habitual (N.º) — 33 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005973_dados_f6d1e47ee9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005973&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005974** Alojamentos familiares de residência habitual (N.º) — 33 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005974_dados_8a9bd3c5ab.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005974&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005975** Alojamentos familiares de residência habitual (N.º) — 33 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005975_dados_1972ae2c2c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005975&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005976** Alojamentos familiares de residência habitual (N.º) — 33 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005976_dados_3bb9af1efd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005976&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005977** Alojamentos familiares de residência habitual (N.º) — 44 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005977_dados_a202596240.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005977&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005978** Famílias clássicas (N.º) — 66 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005978_dados_b3e73e82f6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005978&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005979** População residente (N.º) — 165 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005979_dados_4d18154820.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005979&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005981** População residente (N.º) — 264 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005981_dados_81eecc1794.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005981&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0005983** População presente (N.º) — 33 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0005983_dados_cb0a0b9f54.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0005983&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006244** Edifícios (N.º) — 1496 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006244_dados_d646712636.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006244&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006245** Edifícios (N.º) — 3520 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006245_dados_802168fc4c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006245&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006246** Edifícios (N.º) — 2057 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006246_dados_083f6c90ab.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006246&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006247** Edifícios (N.º) — 968 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006247_dados_1d29dbdd3f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006247&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006248** Edifícios (N.º) — 2178 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006248_dados_eb362a421f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006248&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006249** Edifícios (N.º) — 847 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006249_dados_bd4f8e95fe.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006249&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006250** Edifícios construídos estruturalmente para possuir 3 ou mais alojamentos familiares (N.º) — 352 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006250_dados_dd33890e55.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006250&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006251** Edifícios construídos estruturalmente para possuir 3 ou mais alojamentos familiares (N.º) — 605 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006251_dados_34fbc19d8e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006251&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006252** Edifícios construídos estruturalmente para possuir 3 ou mais alojamentos familiares, não isolados mais altos do que os adjacentes (N.º) — 121 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006252_dados_602279050f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006252&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006253** Edifícios construídos estruturalmente para possuir 3 ou mais alojamentos familiares (N.º) — 792 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006253_dados_10cbba9803.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006253&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006254** Edifícios (N.º) — 264 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006254_dados_d1208ca44f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006254&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006255** Edifícios (N.º) — 231 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006255_dados_9c227b6307.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006255&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006272** Alojamentos (N.º) — 198 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006272_dados_064594aba6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006272&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006273** Famílias clássicas (N.º) nos alojamentos — 198 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006273_dados_d98c9c200f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006273&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006275** População residente (N.º) nos alojamentos — 198 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006275_dados_98544c96e1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006275&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006276** População presente (N.º) nos alojamentos — 198 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006276_dados_009515684a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006276&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006277** População residente sem abrigo (N.º) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006277_dados_115e7215db.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006277&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006278** Alojamentos (N.º) — 209 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006278_dados_abb43e0ba4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006278&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006279** Famílias clássicas (N.º) nos alojamentos — 209 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006279_dados_0295092222.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006279&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006280** População residente (N.º) nos alojamentos — 209 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006280_dados_c52f058158.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006280&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006281** População presente (N.º) nos alojamentos — 209 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006281_dados_8ba0fcc5ad.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006281&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006282** Famílias institucionais (N.º) nos alojamentos colectivos — 121 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006282_dados_c6158a921d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006282&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006283** Alojamentos familiares de residência habitual (N.º) — 121 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006283_dados_2b9c253f27.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006283&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006284** Famílias clássicas (N.º) nos alojamentos familiares de residência habitual — 121 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006284_dados_a7d3eb8dc1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006284&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006285** População residente (N.º) nos alojamentos familiares de residência habitual — 121 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006285_dados_63c5f37c1d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006285&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006286** Alojamentos familiares de residência habitual (N.º) — 55 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006286_dados_df040d8bc4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006286&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006287** Famílias clássicas (N.º) nos alojamentos familiares de residência habitual — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto; FALHAS: S7A2011…S7A2011: orçamento da volta esgotado
