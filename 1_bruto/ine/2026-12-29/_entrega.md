@@ -129,3 +129,126 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
     - `0006334_dados_a72c4dd4f4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006334&lang=PT&Dim1=S7A2011&Dim2=113
     - `0006334_dados_816c5ec7a8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006334&lang=PT&Dim1=S7A2011&Dim2=112
     - `0006334_dados_f31f9d8dfd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006334&lang=PT&Dim1=S7A2011&Dim2=0302
+
+## Extração — 2026-12-29 13:49 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0012248** Valor mediano de avaliação bancária (€/ m²) — 6876 valores, 2 ficheiros novos
+    - `0012248_dados_2de5e164b3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012248&lang=PT&Dim1=S3A201101,S3A201102,S3A201103,S3A201104,S3A201105,S3A201106,S3A201107,S3A201108,S3A201109,S3A201110,S3A201111,S3A201112,S3A201201,S3A201202,S3A201203,S3A201204,S3A201205,S3A201206,S3A201207,S3A201208,S3A201209,S3A201210,S3A201211,S3A201212,S3A201301,S3A201302,S3A201303,S3A201304,S3A201305,S3A201306,S3A201307,S3A201308,S3A201309,S3A201310,S3A201311,S3A201312,S3A201401,S3A201402,S3A201403,S3A201404,S3A201405,S3A201406,S3A201407,S3A201408,S3A201409,S3A201410,S3A201411,S3A201412,S3A201501,S3A201502,S3A201503,S3A201504,S3A201505,S3A201506,S3A201507,S3A201508,S3A201509,S3A201510,S3A201511,S3A201512,S3A201601,S3A201602,S3A201603,S3A201604,S3A201605,S3A201606,S3A201607,S3A201608,S3A201609,S3A201610,S3A201611,S3A201612,S3A201701,S3A201702,S3A201703,S3A201704,S3A201705,S3A201706,S3A201707,S3A201708,S3A201709,S3A201710,S3A201711,S3A201712,S3A201801,S3A201802,S3A201803,S3A201804,S3A201805,S3A201806,S3A201807,S3A201808,S3A201809,S3A201810,S3A201811,S3A201812,S3A201901,S3A201902,S3A201903,S3A201904,S3A201905,S3A201906,S3A201907,S3A201908,S3A201909,S3A201910,S3A201911,S3A201912,S3A202001,S3A202002,S3A202003,S3A202004,S3A202005,S3A202006,S3A202007,S3A202008,S3A202009,S3A202010,S3A202011,S3A202012&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0012248_dados_17fd52ec5c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012248&lang=PT&Dim1=S3A202101,S3A202102,S3A202103,S3A202104,S3A202105,S3A202106,S3A202107,S3A202108,S3A202109,S3A202110,S3A202111,S3A202112,S3A202201,S3A202202,S3A202203,S3A202204,S3A202205,S3A202206,S3A202207,S3A202208,S3A202209,S3A202210,S3A202211,S3A202212,S3A202301,S3A202302,S3A202303,S3A202304,S3A202305,S3A202306,S3A202307,S3A202308,S3A202309,S3A202310,S3A202311,S3A202312,S3A202401,S3A202402,S3A202403,S3A202404,S3A202405,S3A202406,S3A202407,S3A202408,S3A202409,S3A202410,S3A202411,S3A202412,S3A202501,S3A202502,S3A202503,S3A202504,S3A202505,S3A202506,S3A202507,S3A202508,S3A202509,S3A202510,S3A202511,S3A202512,S3A202601,S3A202602,S3A202603,S3A202604,S3A202605,S3A202606,S3A202607,S3A202608,S3A202609,S3A202610,S3A202611&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012244** Constituição de pessoas coletivas e entidades equiparadas (N.º) — 58092 valores, 2 ficheiros novos
+    - `0012244_dados_2b1483604e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012244&lang=PT&Dim1=S3A202301,S3A202302,S3A202303,S3A202304,S3A202305,S3A202306,S3A202307,S3A202308,S3A202309,S3A202310,S3A202311,S3A202312,S3A202401,S3A202402,S3A202403,S3A202404,S3A202405,S3A202406,S3A202407,S3A202408,S3A202409,S3A202410,S3A202411,S3A202412&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0012244_dados_89bb11a3a1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012244&lang=PT&Dim1=S3A202501,S3A202502,S3A202503,S3A202504,S3A202505,S3A202506,S3A202507,S3A202508,S3A202509,S3A202510,S3A202511,S3A202512,S3A202601,S3A202602,S3A202603,S3A202604,S3A202605,S3A202606,S3A202607,S3A202608,S3A202609,S3A202610,S3A202611&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012245** Dissolução de pessoas coletivas e entidades equiparadas (N.º) — 58092 valores, 2 ficheiros novos
+    - `0012245_dados_c27cf8cb78.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012245&lang=PT&Dim1=S3A202301,S3A202302,S3A202303,S3A202304,S3A202305,S3A202306,S3A202307,S3A202308,S3A202309,S3A202310,S3A202311,S3A202312,S3A202401,S3A202402,S3A202403,S3A202404,S3A202405,S3A202406,S3A202407,S3A202408,S3A202409,S3A202410,S3A202411,S3A202412&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0012245_dados_b05dd1fd7d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012245&lang=PT&Dim1=S3A202501,S3A202502,S3A202503,S3A202504,S3A202505,S3A202506,S3A202507,S3A202508,S3A202509,S3A202510,S3A202511,S3A202512,S3A202601,S3A202602,S3A202603,S3A202604,S3A202605,S3A202606,S3A202607,S3A202608,S3A202609,S3A202610,S3A202611&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014364** Constituição de pessoas coletivas e entidades equiparadas (N.º) — 28428 valores, 1 ficheiros novos
+    - `0014364_dados_f56e4231dc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014364&lang=PT&Dim1=S3A202501,S3A202502,S3A202503,S3A202504,S3A202505,S3A202506,S3A202507,S3A202508,S3A202509,S3A202510,S3A202511,S3A202512,S3A202601,S3A202602,S3A202603,S3A202604,S3A202605,S3A202606,S3A202607,S3A202608,S3A202609,S3A202610,S3A202611&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014365** Dissolução de pessoas coletivas e entidades equiparadas (N.º) — 28428 valores, 1 ficheiros novos
+    - `0014365_dados_5e9bbc2568.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014365&lang=PT&Dim1=S3A202501,S3A202502,S3A202503,S3A202504,S3A202505,S3A202506,S3A202507,S3A202508,S3A202509,S3A202510,S3A202511,S3A202512,S3A202601,S3A202602,S3A202603,S3A202604,S3A202605,S3A202606,S3A202607,S3A202608,S3A202609,S3A202610,S3A202611&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012247** Avaliações bancárias de alojamentos familiares nos últimos 3 meses — 6876 valores, 2 ficheiros novos
+    - `0012247_dados_ea01fcea02.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012247&lang=PT&Dim1=S3A201101,S3A201102,S3A201103,S3A201104,S3A201105,S3A201106,S3A201107,S3A201108,S3A201109,S3A201110,S3A201111,S3A201112,S3A201201,S3A201202,S3A201203,S3A201204,S3A201205,S3A201206,S3A201207,S3A201208,S3A201209,S3A201210,S3A201211,S3A201212,S3A201301,S3A201302,S3A201303,S3A201304,S3A201305,S3A201306,S3A201307,S3A201308,S3A201309,S3A201310,S3A201311,S3A201312,S3A201401,S3A201402,S3A201403,S3A201404,S3A201405,S3A201406,S3A201407,S3A201408,S3A201409,S3A201410,S3A201411,S3A201412,S3A201501,S3A201502,S3A201503,S3A201504,S3A201505,S3A201506,S3A201507,S3A201508,S3A201509,S3A201510,S3A201511,S3A201512,S3A201601,S3A201602,S3A201603,S3A201604,S3A201605,S3A201606,S3A201607,S3A201608,S3A201609,S3A201610,S3A201611,S3A201612,S3A201701,S3A201702,S3A201703,S3A201704,S3A201705,S3A201706,S3A201707,S3A201708,S3A201709,S3A201710,S3A201711,S3A201712,S3A201801,S3A201802,S3A201803,S3A201804,S3A201805,S3A201806,S3A201807,S3A201808,S3A201809,S3A201810,S3A201811,S3A201812,S3A201901,S3A201902,S3A201903,S3A201904,S3A201905,S3A201906,S3A201907,S3A201908,S3A201909,S3A201910,S3A201911,S3A201912,S3A202001,S3A202002,S3A202003,S3A202004,S3A202005,S3A202006,S3A202007,S3A202008,S3A202009,S3A202010,S3A202011,S3A202012&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+    - `0012247_dados_2758864681.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012247&lang=PT&Dim1=S3A202101,S3A202102,S3A202103,S3A202104,S3A202105,S3A202106,S3A202107,S3A202108,S3A202109,S3A202110,S3A202111,S3A202112,S3A202201,S3A202202,S3A202203,S3A202204,S3A202205,S3A202206,S3A202207,S3A202208,S3A202209,S3A202210,S3A202211,S3A202212,S3A202301,S3A202302,S3A202303,S3A202304,S3A202305,S3A202306,S3A202307,S3A202308,S3A202309,S3A202310,S3A202311,S3A202312,S3A202401,S3A202402,S3A202403,S3A202404,S3A202405,S3A202406,S3A202407,S3A202408,S3A202409,S3A202410,S3A202411,S3A202412,S3A202501,S3A202502,S3A202503,S3A202504,S3A202505,S3A202506,S3A202507,S3A202508,S3A202509,S3A202510,S3A202511,S3A202512,S3A202601,S3A202602,S3A202603,S3A202604,S3A202605,S3A202606,S3A202607,S3A202608,S3A202609,S3A202610,S3A202611&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0006334** Alojamentos familiares clássicos arrendados de residência habitual (N.º) — 28028 valores, 7 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006334_dados_d2c25c0c11.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006334&lang=PT&Dim1=S7A2011&Dim2=1314
+    - `0006334_dados_4bda01804b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006334&lang=PT&Dim1=S7A2011&Dim2=0312
+    - `0006334_dados_663f0292c1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006334&lang=PT&Dim1=S7A2011&Dim2=0303
+    - `0006334_dados_a4a0a3adf4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006334&lang=PT&Dim1=S7A2011&Dim2=1308
+    - `0006334_dados_1ab4b4e27f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006334&lang=PT&Dim1=S7A2011&Dim2=1312
+    - `0006334_dados_b1f6a38465.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006334&lang=PT&Dim1=S7A2011&Dim2=11
+    - `0006334_dados_ea65794d49.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006334&lang=PT&Dim1=S7A2011&Dim2=PT
+- **0006335** Famílias clássicas (N.º) nos alojamentos familiares clássicos arrendados de residência habitual — 4004 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006335_dados_184817fa37.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006335&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006336** População residente (N.º) nos alojamentos familiares clássicos arrendados de residência habitual — 4004 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006336_dados_b39a39e53c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006336&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006337** Alojamentos familiares clássicos arrendados de residência habitual (N.º) — 1573 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006337_dados_caffb1d2a0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006337&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006338** Alojamentos familiares clássicos de residência habitual (N.º) — 99 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006338_dados_5150cd78c1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006338&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006347** População residente (N.º) — 40392 valores, 11 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006347_dados_d075798a6b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006347&lang=PT&Dim1=S7A2011&Dim2=0308
+    - `0006347_dados_7afdd252f4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006347&lang=PT&Dim1=S7A2011&Dim2=113
+    - `0006347_dados_43b2572179.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006347&lang=PT&Dim1=S7A2011&Dim2=112
+    - `0006347_dados_a19c805535.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006347&lang=PT&Dim1=S7A2011&Dim2=0302
+    - `0006347_dados_51b1702cbb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006347&lang=PT&Dim1=S7A2011&Dim2=1314
+    - `0006347_dados_9b6b265afe.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006347&lang=PT&Dim1=S7A2011&Dim2=0312
+    - `0006347_dados_1e2968e4e0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006347&lang=PT&Dim1=S7A2011&Dim2=0303
+    - `0006347_dados_f5fb7c294b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006347&lang=PT&Dim1=S7A2011&Dim2=1308
+    - `0006347_dados_3a74aa8437.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006347&lang=PT&Dim1=S7A2011&Dim2=1312
+    - `0006347_dados_70f44d6bdb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006347&lang=PT&Dim1=S7A2011&Dim2=11
+    - `0006347_dados_34b4d35aa2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006347&lang=PT&Dim1=S7A2011&Dim2=PT
+- **0006348** População residente (N.º) — 8712 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006348_dados_7c118a37a2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006348&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006351** População residente (N.º) — 43263 valores, 11 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006351_dados_07c5c2b47e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006351&lang=PT&Dim1=S7A2011&Dim2=0308
+    - `0006351_dados_de473c4319.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006351&lang=PT&Dim1=S7A2011&Dim2=113
+    - `0006351_dados_5ab28d7456.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006351&lang=PT&Dim1=S7A2011&Dim2=112
+    - `0006351_dados_d8930510f4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006351&lang=PT&Dim1=S7A2011&Dim2=0302
+    - `0006351_dados_6a740493c5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006351&lang=PT&Dim1=S7A2011&Dim2=1314
+    - `0006351_dados_8839507e18.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006351&lang=PT&Dim1=S7A2011&Dim2=0312
+    - `0006351_dados_ab4c784249.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006351&lang=PT&Dim1=S7A2011&Dim2=0303
+    - `0006351_dados_08f7f68ece.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006351&lang=PT&Dim1=S7A2011&Dim2=1308
+    - `0006351_dados_8c7e5bb855.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006351&lang=PT&Dim1=S7A2011&Dim2=1312
+    - `0006351_dados_05f264fd9a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006351&lang=PT&Dim1=S7A2011&Dim2=11
+    - `0006351_dados_188f875d1f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006351&lang=PT&Dim1=S7A2011&Dim2=PT
+- **0006352** População residente (N.º) — 39501 valores, 11 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006352_dados_552a8513c9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006352&lang=PT&Dim1=S7A2011&Dim2=0308
+    - `0006352_dados_738a48a672.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006352&lang=PT&Dim1=S7A2011&Dim2=113
+    - `0006352_dados_e0ffb4c0ec.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006352&lang=PT&Dim1=S7A2011&Dim2=112
+    - `0006352_dados_970e461812.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006352&lang=PT&Dim1=S7A2011&Dim2=0302
+    - `0006352_dados_5aa19d0ff5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006352&lang=PT&Dim1=S7A2011&Dim2=1314
+    - `0006352_dados_fe495601a6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006352&lang=PT&Dim1=S7A2011&Dim2=0312
+    - `0006352_dados_2ed546135e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006352&lang=PT&Dim1=S7A2011&Dim2=0303
+    - `0006352_dados_98d40fc9d5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006352&lang=PT&Dim1=S7A2011&Dim2=1308
+    - `0006352_dados_d4f783c04f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006352&lang=PT&Dim1=S7A2011&Dim2=1312
+    - `0006352_dados_1f42ccbb1b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006352&lang=PT&Dim1=S7A2011&Dim2=11
+    - `0006352_dados_855fe78274.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006352&lang=PT&Dim1=S7A2011&Dim2=PT
+- **0006353** População residente (Portuguesa nascida no estrangeiro - N.º) — 38247 valores, 11 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006353_dados_dde8dbbc50.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006353&lang=PT&Dim1=S7A2011&Dim2=0308
+    - `0006353_dados_a253b02568.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006353&lang=PT&Dim1=S7A2011&Dim2=113
+    - `0006353_dados_2f5a73183b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006353&lang=PT&Dim1=S7A2011&Dim2=112
+    - `0006353_dados_73b2eae4de.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006353&lang=PT&Dim1=S7A2011&Dim2=0302
+    - `0006353_dados_e24da4daed.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006353&lang=PT&Dim1=S7A2011&Dim2=1314
+    - `0006353_dados_6f5e295809.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006353&lang=PT&Dim1=S7A2011&Dim2=0312
+    - `0006353_dados_983393bbb2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006353&lang=PT&Dim1=S7A2011&Dim2=0303
+    - `0006353_dados_2eee6b5a4e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006353&lang=PT&Dim1=S7A2011&Dim2=1308
+    - `0006353_dados_c6630a3535.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006353&lang=PT&Dim1=S7A2011&Dim2=1312
+    - `0006353_dados_bce68c5c59.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006353&lang=PT&Dim1=S7A2011&Dim2=11
+    - `0006353_dados_04317df4b2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006353&lang=PT&Dim1=S7A2011&Dim2=PT
+- **0006354** População residente (Que residiu no estrangeiro por período contínuo de pelo menos 1 ano - N.º) — 22143 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006354_dados_d1f3e8e981.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006354&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006355** População residente (N.º) — 264 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006355_dados_dd926978a8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006355&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006356** População residente (N.º) — 264 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006356_dados_9d8fd0aaca.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006356&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006357** População residente (N.º) — 1056 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006357_dados_310bd4e896.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006357&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006358** População residente (N.º) — 1056 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006358_dados_c0656e2375.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006358&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006359** População residente (N.º) — 66528 valores, 11 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006359_dados_2be7250bc1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006359&lang=PT&Dim1=S7A2011&Dim2=0308
+    - `0006359_dados_5b88dbb805.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006359&lang=PT&Dim1=S7A2011&Dim2=113
+    - `0006359_dados_9c52806bf9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006359&lang=PT&Dim1=S7A2011&Dim2=112
+    - `0006359_dados_4729d4ae08.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006359&lang=PT&Dim1=S7A2011&Dim2=0302
+    - `0006359_dados_5706df2b42.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006359&lang=PT&Dim1=S7A2011&Dim2=1314
+    - `0006359_dados_ac32db8e89.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006359&lang=PT&Dim1=S7A2011&Dim2=0312
+    - `0006359_dados_4a60063caf.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006359&lang=PT&Dim1=S7A2011&Dim2=0303
+    - `0006359_dados_1623dc8d0f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006359&lang=PT&Dim1=S7A2011&Dim2=1308
+    - `0006359_dados_0b0b797b6f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006359&lang=PT&Dim1=S7A2011&Dim2=1312
+    - `0006359_dados_d5bf5c22f5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006359&lang=PT&Dim1=S7A2011&Dim2=11
+    - `0006359_dados_a3e8d729a7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006359&lang=PT&Dim1=S7A2011&Dim2=PT
+- **0006360** População residente (N.º) — 66528 valores, 11 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006360_dados_9ce1a59fde.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006360&lang=PT&Dim1=S7A2011&Dim2=0308
+    - `0006360_dados_02fb2db642.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006360&lang=PT&Dim1=S7A2011&Dim2=113
+    - `0006360_dados_78b8999538.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006360&lang=PT&Dim1=S7A2011&Dim2=112
+    - `0006360_dados_3215f9e9d6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006360&lang=PT&Dim1=S7A2011&Dim2=0302
+    - `0006360_dados_f010d671bd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006360&lang=PT&Dim1=S7A2011&Dim2=1314
+    - `0006360_dados_21d6fcc254.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006360&lang=PT&Dim1=S7A2011&Dim2=0312
+    - `0006360_dados_c810908e04.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006360&lang=PT&Dim1=S7A2011&Dim2=0303
+    - `0006360_dados_be03e91375.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006360&lang=PT&Dim1=S7A2011&Dim2=1308
+    - `0006360_dados_942c04e7c5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006360&lang=PT&Dim1=S7A2011&Dim2=1312
+    - `0006360_dados_27a01984e4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006360&lang=PT&Dim1=S7A2011&Dim2=11
+    - `0006360_dados_a6c6943c28.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006360&lang=PT&Dim1=S7A2011&Dim2=PT
+- **0006361** População residente com 12 e mais anos de idade (N.º) — 17820 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0006361_dados_301b385337.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006361&lang=PT&Dim1=S7A2011&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0006362** População residente (N.º) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto; FALHAS: S7A2011…S7A2011: orçamento da volta esgotado
