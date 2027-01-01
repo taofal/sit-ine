@@ -129,3 +129,8 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0000837** População residente (N.º) — 363 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
     - `0000837_dados_cc86e9cb74.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000837&lang=PT&Dim1=S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
 - **0000838** Índice de polarização de emprego (N.º) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto; FALHAS: S7A2001…S7A2001: orçamento da volta esgotado
+
+## Extração — 2027-01-01 19:01 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0000838** Índice de polarização de emprego (N.º) — 0 valores, 0 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto; FALHAS: S7A2001…S7A2001: INE recusou: <urlopen error timed out>
