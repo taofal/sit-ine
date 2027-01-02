@@ -129,3 +129,128 @@ Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova d
 - **0012884** Partos (N.º) nos hospitais — 240 valores, 1 ficheiros novos
     - `0012884_dados_9eaa6f24fa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012884&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
 - **0012885** Hospitais (N.º) — 0 valores, 0 ficheiros novos; FALHAS: S7A2022…S7A2025: orçamento da volta esgotado
+
+## Extração — 2027-01-02 08:00 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0012885** Hospitais (N.º) — 144 valores, 1 ficheiros novos
+    - `0012885_dados_020ec09442.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012885&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012889** Camas (lotação praticada) nos hospitais por 1000 habitantes (N.º) — 48 valores, 1 ficheiros novos
+    - `0012889_dados_d9188f5ca6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012889&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012890** Internamentos nos hospitais por 1000 habitantes (N.º) — 48 valores, 1 ficheiros novos
+    - `0012890_dados_fb2e5c590b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012890&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012891** Consultas médicas na unidade de consulta externa dos hospitais por habitante (N.º) — 48 valores, 1 ficheiros novos
+    - `0012891_dados_b188e6a26c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012891&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012892** Taxa de ocupação das camas nos hospitais (%) — 48 valores, 1 ficheiros novos
+    - `0012892_dados_927c1b000f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012892&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012893** Camas (N.º) dos hospitais públicos de acesso universal e hospitais em parceria público-privada — 144 valores, 1 ficheiros novos
+    - `0012893_dados_b5782a9e2c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012893&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012894** Salas de operação (N.º) dos hospitais públicos de acesso universal e hospitais em parceria público-privada — 48 valores, 1 ficheiros novos
+    - `0012894_dados_29896b22f3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012894&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012895** Internamentos (N.º) nos hospitais públicos de acesso universal e hospitais em parceria público-privada — 48 valores, 1 ficheiros novos
+    - `0012895_dados_764bdf4b00.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012895&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012896** Período de internamento (Dia) nos hospitais públicos de acesso universal e hospitais em parceria público-privada — 48 valores, 1 ficheiros novos
+    - `0012896_dados_b5e6810265.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012896&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012897** Consultas médicas na unidade de consulta externa (N.º) dos hospitais públicos de acesso universal e hospitais em parceria público-privada — 480 valores, 1 ficheiros novos
+    - `0012897_dados_b9707970b4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012897&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012898** Cirurgias (exceto pequenas cirurgias) por dia (N.º) nos hospitais públicos de acesso universal e hospitais em parceria público-privada — 48 valores, 1 ficheiros novos
+    - `0012898_dados_21d1a661a0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012898&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012900** Atendimentos em serviço de urgência (N.º) nos hospitais públicos de acesso universal e hospitais em parceria público-privada — 48 valores, 1 ficheiros novos
+    - `0012900_dados_c24169b742.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012900&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012901** Partos (N.º) nos hospitais públicos de acesso universal e hospitais em parceria público-privada — 240 valores, 1 ficheiros novos
+    - `0012901_dados_0215ab5e47.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012901&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012902** Hospitais públicos de acesso universal e hospitais em parceria público-privada (N.º) — 144 valores, 1 ficheiros novos
+    - `0012902_dados_b6293efb6f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012902&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013420** Beneficiárias/os do rendimento social de inserção, da segurança social por 1000 habitantes em idade ativa (‰) — 36 valores, 1 ficheiros novos
+    - `0013420_dados_e7d984ad8c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013420&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008073** Crimes registados (N.º) pelas autoridades policiais — 2304 valores, 1 ficheiros novos
+    - `0008073_dados_73f9d07459.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008073&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012258** Principais atos notariais celebrados por escritura pública (N.º) nos cartórios notariais — 660 valores, 1 ficheiros novos
+    - `0012258_dados_13b416b362.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012258&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012259** Escrituras públicas celebradas (N.º) nos cartórios notariais — 60 valores, 1 ficheiros novos
+    - `0012259_dados_0cc103a38d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012259&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013578** Taxa quinquenal de mortalidade infantil (‰) — 60 valores, 1 ficheiros novos
+    - `0013578_dados_ed12b6d048.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013578&lang=PT&Dim1=S11A20172021,S11A20182022,S11A20192023,S11A20202024,S11A20212025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013579** Taxa quinquenal de mortalidade neonatal (‰) — 60 valores, 1 ficheiros novos
+    - `0013579_dados_87514575cb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013579&lang=PT&Dim1=S11A20172021,S11A20182022,S11A20192023,S11A20202024,S11A20212025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014855** Farmacêuticos por 1000 habitantes (N.º) — 192 valores, 1 ficheiros novos
+    - `0014855_dados_4662fa380d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014855&lang=PT&Dim1=S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013408** Beneficiárias/os do abono de família para crianças e jovens da segurança social (N.º) — 36 valores, 1 ficheiros novos
+    - `0013408_dados_b059555e83.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013408&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013409** Beneficiárias/os descendentes ou equiparados do abono de família para crianças e jovens da segurança social (N.º) — 36 valores, 1 ficheiros novos
+    - `0013409_dados_b1bb962621.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013409&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013410** Valor processado do abono de família para crianças e jovens da segurança social (€) — 36 valores, 1 ficheiros novos
+    - `0013410_dados_00bd7aadb3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013410&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013411** Beneficiárias/os do subsídio por assistência de terceira pessoa da segurança social (N.º) — 36 valores, 1 ficheiros novos
+    - `0013411_dados_8cb5025bd4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013411&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013412** Beneficiárias/os descendentes ou equiparados do subsídio por assistência de terceira pessoa da segurança social (N.º) — 36 valores, 1 ficheiros novos
+    - `0013412_dados_1e12811cd6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013412&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013413** Valor processado do subsídio de assistência por terceira pessoa da segurança social (€) — 36 valores, 1 ficheiros novos
+    - `0013413_dados_c92b0935d1.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013413&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013381** Valor médio do subsídio de desemprego da segurança social (€/ N.º) — 108 valores, 1 ficheiros novos
+    - `0013381_dados_edbc1a3e68.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013381&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013382** Duração média do subsídio de desemprego da segurança social (Dia) — 108 valores, 1 ficheiros novos
+    - `0013382_dados_8a289706dc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013382&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013383** Beneficiárias/os de subsídios de desemprego, da segurança social (N.º) — 108 valores, 1 ficheiros novos
+    - `0013383_dados_aef85562ee.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013383&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013384** Beneficiárias/os de subsídios de desemprego, da segurança social (N.º) — 252 valores, 1 ficheiros novos
+    - `0013384_dados_8b2f7d448b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013384&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013385** Novas/os beneficiárias/os de subsídios de desemprego da segurança social (N.º) — 108 valores, 1 ficheiros novos
+    - `0013385_dados_45f4bb6ce2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013385&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013386** Valor processado de subsídios de desemprego da segurança social (€) — 108 valores, 1 ficheiros novos
+    - `0013386_dados_93d96757ad.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013386&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013387** Período processado de subsídios de desemprego da segurança social (Dia) — 108 valores, 1 ficheiros novos
+    - `0013387_dados_e236374809.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013387&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013388** Valor médio do subsídio de doença da segurança social (€/ N.º) — 36 valores, 1 ficheiros novos
+    - `0013388_dados_aa7d683870.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013388&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013389** Duração média do subsídio de doença da segurança social (Dia) — 36 valores, 1 ficheiros novos
+    - `0013389_dados_ba5d223b00.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013389&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013390** Beneficiárias/os de subsídios de doença, da segurança social (N.º) — 108 valores, 1 ficheiros novos
+    - `0013390_dados_a1f5f54f43.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013390&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013391** Período processado de subsídios de doença da segurança social (Dia) — 108 valores, 1 ficheiros novos
+    - `0013391_dados_0fc519d562.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013391&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013392** Valor processado de subsídios de doença da segurança social (€) — 108 valores, 1 ficheiros novos
+    - `0013392_dados_736acdef03.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013392&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013402** Relação entre a duração das licenças parentais iniciais do pai e da mãe, da segurança social (%) — 36 valores, 1 ficheiros novos
+    - `0013402_dados_8287637bb0.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013402&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013403** Beneficiárias/os de licença parental inicial, da segurança social (N.º) — 108 valores, 1 ficheiros novos
+    - `0013403_dados_401de7e274.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013403&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013404** Valor processado do subsídio parental inicial, da segurança social (€) — 108 valores, 1 ficheiros novos
+    - `0013404_dados_c18f126d04.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013404&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013405** Beneficiárias/os da prestação social para a inclusão da segurança social (N.º) — 108 valores, 1 ficheiros novos
+    - `0013405_dados_ddba8e3a01.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013405&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013406** Beneficiárias/os da prestação social para a inclusão da segurança social (N.º) — 252 valores, 1 ficheiros novos
+    - `0013406_dados_047faf0cc4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013406&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013407** Valor processado da prestação social para a inclusão da segurança social (€) — 108 valores, 1 ficheiros novos
+    - `0013407_dados_2b530f4a95.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013407&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013414** Beneficiárias/os do subsídio de funeral da segurança social (N.º) — 36 valores, 1 ficheiros novos
+    - `0013414_dados_762987f37c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013414&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013415** Valor processado do subsídio de funeral da segurança social (€) — 36 valores, 1 ficheiros novos
+    - `0013415_dados_de44ccaaad.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013415&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013416** Duração da licença parental inicial, da segurança social (Dia) — 72 valores, 1 ficheiros novos
+    - `0013416_dados_ddaea15587.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013416&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013417** Beneficiárias/os do rendimento social de inserção, da segurança social (N.º) — 36 valores, 1 ficheiros novos
+    - `0013417_dados_badf7abf51.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013417&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013418** Beneficiárias/os do rendimento social de inserção, da segurança social (N.º) — 108 valores, 1 ficheiros novos
+    - `0013418_dados_4005b23d7a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013418&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013419** Beneficiárias/os do rendimento social de inserção, da segurança social (N.º) — 180 valores, 1 ficheiros novos
+    - `0013419_dados_223dd870ae.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013419&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0013421** Valor processado do rendimento social de inserção da segurança social (€) — 36 valores, 1 ficheiros novos
+    - `0013421_dados_cfd4cb9445.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013421&lang=PT&Dim1=S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014532** Valor médio das pensões da segurança social (Série 2017 - €/ N.º) — 432 valores, 1 ficheiros novos
+    - `0014532_dados_2014c79264.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014532&lang=PT&Dim1=S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014533** Pensões da segurança social (Série 2017 - €) — 432 valores, 1 ficheiros novos
+    - `0014533_dados_8b750c438f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014533&lang=PT&Dim1=S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0014534** Pensionistas da segurança social (Série 2017 - N.º) — 432 valores, 1 ficheiros novos
+    - `0014534_dados_099b0a59e3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014534&lang=PT&Dim1=S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008356** Médicas/os por 1000 habitantes (N.º) — 156 valores, 1 ficheiros novos
+    - `0008356_dados_00277bb79d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008356&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012836** Médicas/os especialistas (N.º) — 20700 valores, 1 ficheiros novos
+    - `0012836_dados_bbbb68511b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012836&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012837** Médicas/os por 1000 habitantes (N.º) — 60 valores, 1 ficheiros novos
+    - `0012837_dados_4704ed4903.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012837&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012838** Médicas/os (N.º) — 540 valores, 1 ficheiros novos
+    - `0012838_dados_39c682d772.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012838&lang=PT&Dim1=S7A2021,S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0008277** Enfermeiras/os por 1000 habitantes (N.º) — 156 valores, 1 ficheiros novos
+    - `0008277_dados_671b4d52f2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008277&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022,S7A2023&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012841** Enfermeiras/os (N.º) — 0 valores, 0 ficheiros novos; FALHAS: S7A2021…S7A2025: orçamento da volta esgotado
