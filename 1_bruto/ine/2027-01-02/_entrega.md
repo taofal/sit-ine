@@ -1,0 +1,131 @@
+# Entrega — INE — 2027-01-02
+
+- **Enviado por:** API JSON do INE (extração própria, script 3_scripts/extrair_ine.py)
+- **Recebido em:** 2027-01-02
+- **Data de extração (da fonte):** campo `DataExtracao` de cada ficheiro
+- **Âmbito:** ver extrações abaixo
+- **Contrato / base legal:** 
+- **Ficheiros:** `<varcd>_dados_<hash>.json` (resposta de dados, exatamente como devolvida) e `<varcd>_meta.json` (metadados)
+- **Notas da ficha técnica:** ver `MetaInfUrl` em cada ficheiro de dados
+- **Restrições de reutilização:** 
+
+## Extração — 2027-01-02 00:59 — séries completas
+Geografias pedidas: Guimarães, Ave, Cávado, Barcelos, Santo Tirso, Vila Nova de Famalicão, Braga, Matosinhos, Porto, Área Metropolitana do Porto, Norte, Portugal. Todas as categorias das restantes dimensões.
+
+- **0000838** Índice de polarização de emprego (N.º) — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000838_dados_b5cb097223.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000838&lang=PT&Dim1=S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000839** Famílias clássicas (N.º) — 121 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000839_dados_f703ebb99f.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000839&lang=PT&Dim1=S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000840** Indivíduos (N.º) nas famílias clássicas — 11 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000840_dados_5f9b917c29.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000840&lang=PT&Dim1=S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000841** Unidades territoriais (N.º) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000841_dados_8aa2097d3a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000841&lang=PT&Dim1=S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001120** Núcleos familiares (N.º) — 55 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001120_dados_0718baa900.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001120&lang=PT&Dim1=S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001121** Núcleos familiares (N.º) — 209 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001121_dados_6d419d2ca6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001121&lang=PT&Dim1=S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000965** Alojamentos familiares (N.º) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000965_dados_d1cd954573.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000965&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000966** Densidade populacional (N.º/ km²) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000966_dados_bcf15de538.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000966&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000967** Edifícios (N.º) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000967_dados_a347c2bc1c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000967&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000968** Famílias clássicas (N.º) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000968_dados_4f0f623efc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000968&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000969** Idade média dos edifícios (Ano) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000969_dados_b6803e400c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000969&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000970** Idade média (Anos) da população residente — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000970_dados_d8db4ea4b9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000970&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000971** Pavimentos por edifício com mais de um alojamento (N.º) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000971_dados_7f23692b75.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000971&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000972** População residente (N.º) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000972_dados_1df2fdbd38.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000972&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000974** Proporção de alojamentos não clássicos (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000974_dados_f3f554fcc8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000974&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000976** Proporção da população residente de nacionalidade estrangeira (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000976_dados_36bcc0ac5c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000976&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000977** Proporção de alojamentos clássicos arrendados ou subarrendados (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000977_dados_bff6e59af5.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000977&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000978** Taxa de abandono escolar (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000978_dados_36b6f73d3a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000978&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000980** Taxa de analfabetismo (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000980_dados_78c5da17e9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000980&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000982** Duração média dos movimentos pendulares (min) da População residente empregada ou estudante — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000982_dados_797b882f7c.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000982&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000983** Proporção da população residente que trabalha ou estuda noutro município (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000983_dados_0abc03dbe9.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000983&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000984** Proporção de utilização do automóvel nas deslocações (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000984_dados_d8b21db41d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000984&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000985** Proporção da população residente com ensino superior completo (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0000985_dados_74f425b536.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000985&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001042** Proporção de alojamentos do próprio com encargos (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001042_dados_740bfcd5c8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001042&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001043** Proporção de alojamentos familiares clássicos de uso sazonal (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001043_dados_e80e76eddd.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001043&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001045** Proporção de alojamentos sobrelotados (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001045_dados_225c2db51b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001045&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001046** Proporção de edifícios construídos nos últimos 10 anos (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001046_dados_17d002bf26.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001046&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001047** Proporção de edifícios com um alojamento (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001047_dados_433f8d3895.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001047&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001048** Proporção de edifícios não exclusivamente residenciais (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001048_dados_dbed864466.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001048&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001049** Proporção de famílias clássicas unipessoais de pessoas com 65 ou mais anos de idade (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001049_dados_3525af07bb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001049&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001050** Proporção da população residente com 14 ou menos anos de idade (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001050_dados_98afcc5a2e.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001050&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0001051** Proporção de núcleos familiares de casais com filhos (%) — 22 valores, 1 ficheiros novos; geografias inexistentes neste indicador: Área Metropolitana do Porto
+    - `0001051_dados_ecfff29193.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001051&lang=PT&Dim1=S7A1991,S7A2001&Dim2=0308,113,112,0302,1314,0312,0303,1308,1312,11,PT
+- **0000845** Duração média dos processos findos (Mês) nos tribunais judiciais de 1ª instância — 288 valores, 1 ficheiros novos
+    - `0000845_dados_905918e526.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000845&lang=PT&Dim1=S7A1990,S7A1991,S7A1992,S7A1993,S7A1994,S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130312,1120303
+- **0000846** Evolução anual dos processos (%) nos tribunais judiciais de 1ª instância — 48 valores, 1 ficheiros novos
+    - `0000846_dados_780fc669d6.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000846&lang=PT&Dim1=S7A1990,S7A1991,S7A1992,S7A1993,S7A1994,S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=1130312,1120303
+- **0000857** Principais atos notariais celebrados por escritura pública (N.º) nos cartórios notariais — 726 valores, 1 ficheiros novos
+    - `0000857_dados_4b54529a15.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000857&lang=PT&Dim1=S7A1990,S7A1991,S7A1992,S7A1993,S7A1994,S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190312,1120303
+- **0001980** Duração média dos processos findos (Mês) nos tribunais judiciais de 1ª instância — 288 valores, 1 ficheiros novos
+    - `0001980_dados_9bf41d9843.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001980&lang=PT&Dim1=S7A1990,S7A1991,S7A1992,S7A1993,S7A1994,S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=101030312,101020303
+- **0001981** Evolução anual dos processos (%) nos tribunais judiciais de 1ª instância — 48 valores, 1 ficheiros novos
+    - `0001981_dados_cd0e869708.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001981&lang=PT&Dim1=S7A1990,S7A1991,S7A1992,S7A1993,S7A1994,S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013&Dim2=101030312,101020303
+- **0002665** Taxa de mortalidade por tumores malignos (‰) — 20 valores, 1 ficheiros novos
+    - `0002665_dados_1a3a128bbb.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0002665&lang=PT&Dim1=S7A1992,S7A1993,S7A1994,S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001&Dim2=101030312,101020303
+- **0002666** Taxa de mortalidade por doenças do aparelho circulatório (‰) — 20 valores, 1 ficheiros novos
+    - `0002666_dados_aefe78f98b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0002666&lang=PT&Dim1=S7A1992,S7A1993,S7A1994,S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001&Dim2=101030312,101020303
+- **0002907** Intervenções de grande e média cirurgia por dia (Série 1999-2007 - N.º) nos estabelecimentos de saúde — 20 valores, 1 ficheiros novos
+    - `0002907_dados_493f895009.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0002907&lang=PT&Dim1=S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008&Dim2=101030312,101020303
+- **0007839** Escrituras públicas celebradas (N.º) nos cartórios notariais — 66 valores, 1 ficheiros novos
+    - `0007839_dados_ce3977608a.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007839&lang=PT&Dim1=S7A1990,S7A1991,S7A1992,S7A1993,S7A1994,S7A1995,S7A1996,S7A1997,S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003,S7A2004,S7A2005,S7A2006,S7A2007,S7A2008,S7A2009,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190312,1120303
+- **0008199** Médicas/os dentistas (N.º) — 72 valores, 1 ficheiros novos
+    - `0008199_dados_db8a38bf21.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008199&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190312,1120303
+- **0008463** Médicas/os (N.º) — 216 valores, 1 ficheiros novos
+    - `0008463_dados_823caa702d.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008463&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190312,1120303
+- **0008712** Farmacêuticos (N.º) — 72 valores, 1 ficheiros novos
+    - `0008712_dados_999dbe39c2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008712&lang=PT&Dim1=S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2017,S7A2018,S7A2019,S7A2020,S7A2021,S7A2022&Dim2=1190312,1120303
+- **0013397** Valor médio das pensões da segurança social (Série 1990-2023 - €/ N.º) — 2 valores, 1 ficheiros novos
+    - `0013397_dados_e16585f4a8.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013397&lang=PT&Dim1=S7A2023&Dim2=1190312,1120303
+- **0013398** Valor médio das pensões da segurança social (Série 1990-2023 - €/ N.º) — 8 valores, 1 ficheiros novos
+    - `0013398_dados_39c323a3e4.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013398&lang=PT&Dim1=S7A2023&Dim2=1190312,1120303
+- **0013399** Pensões da segurança social (Série 1990-2023 - €) — 2 valores, 1 ficheiros novos
+    - `0013399_dados_78c01c98f7.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013399&lang=PT&Dim1=S7A2023&Dim2=1190312,1120303
+- **0013400** Pensões da segurança social (Série 1990-2023 - €) — 8 valores, 1 ficheiros novos
+    - `0013400_dados_af07843d98.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013400&lang=PT&Dim1=S7A2023&Dim2=1190312,1120303
+- **0013401** Pensões da segurança social em 31 dezembro (Série 1990-2023 - €) — 8 valores, 1 ficheiros novos
+    - `0013401_dados_3e716cd7d3.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013401&lang=PT&Dim1=S7A2023&Dim2=1190312,1120303
+- **0012859** Camas (N.º) dos hospitais — 144 valores, 1 ficheiros novos
+    - `0012859_dados_edd71e7639.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012859&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012860** Hospitais (N.º) — 192 valores, 1 ficheiros novos
+    - `0012860_dados_55bc3194cc.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012860&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012861** Salas de operação (N.º) dos hospitais — 48 valores, 1 ficheiros novos
+    - `0012861_dados_d529c04f70.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012861&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012862** Internamentos (N.º) nos hospitais — 48 valores, 1 ficheiros novos
+    - `0012862_dados_66a3534392.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012862&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012863** Período de internamento (Dia) nos hospitais — 48 valores, 1 ficheiros novos
+    - `0012863_dados_2ee2844281.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012863&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012864** Consultas médicas na unidade de consulta externa (N.º) dos hospitais — 480 valores, 1 ficheiros novos
+    - `0012864_dados_f0ca177a5b.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012864&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012865** Cirurgias (exceto pequenas cirurgias) por dia (N.º) nos hospitais — 48 valores, 1 ficheiros novos
+    - `0012865_dados_fb8f089703.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012865&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012867** Atendimentos em serviço de urgência (N.º) nos hospitais — 48 valores, 1 ficheiros novos
+    - `0012867_dados_3c9a65dac2.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012867&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012884** Partos (N.º) nos hospitais — 240 valores, 1 ficheiros novos
+    - `0012884_dados_9eaa6f24fa.json` ← https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012884&lang=PT&Dim1=S7A2022,S7A2023,S7A2024,S7A2025&Dim2=1190308,119,112,1120302,11A1314,1190312,1120303,11A1308,11A1312,11A,11,PT
+- **0012885** Hospitais (N.º) — 0 valores, 0 ficheiros novos; FALHAS: S7A2022…S7A2025: orçamento da volta esgotado
